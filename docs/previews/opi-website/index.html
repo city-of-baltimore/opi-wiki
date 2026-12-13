@@ -687,7 +687,14 @@ html {scroll-padding-top:100px} body{margin:0;background:#e5e9ed;color:#1b2c3b;f
 @media(max-width:810px){#control{gap:6px;position:relative}#control .pager{flex-basis:100%;order:2}#control .tools{margin-left:auto}#control .tools button{font-size:13px}#control #view{display:none}#control #status{display:none}}
 @media(max-width:470px){#control #phone{display:none}#control button,#control select{min-height:44px}#control #build{font-size:13px}}
 @media print{#control,#notes{display:none}#screen.phone{max-width:none}#notice{display:block}}
-h1[tabindex="-1"]:focus{outline:none}@media(max-width:470px){#control>div:first-child{display:none}#control .tools{width:100%;justify-content:space-between}} @media(max-width:810px){#control .tools{flex-wrap:wrap}}</style></head>
+h1[tabindex="-1"]:focus{outline:none}@media(max-width:810px){
+ #control>div:first-child strong{display:none}
+ #control>div:first-child small{display:block;font-weight:700;color:#155b56}
+}
+@media(max-width:470px){
+ #control>div:first-child{max-width:68px}
+ #control .tools button{padding-inline:7px}
+} @media(max-width:810px){#control .tools{flex-wrap:wrap}}</style></head>
 <body>
 <header id="control" aria-label="Communications review controls">
 <div><strong>OPI • Preview</strong><small>For review only</small></div>
