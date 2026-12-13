@@ -65,7 +65,9 @@ A process map can help the team compare how the service works today with the pro
 
 For each pilot, record what the team tried, what residents and staff experienced and why the team continued, changed or stopped the test.
 
-In the closing note, name who will train the next shift, maintain the tool and check results. List outstanding work, decisions and any support the agency still needs. Raise gaps with the sponsor before [the receiving lead accepts the work](../../how-we-work/how-work-moves-through-opi.md#accepting-a-handoff).
+In the closing note, distinguish what the team recommended, what the agency put in place and what staff now use in their daily work. Compare the result with the starting point and record when you checked. If it’s too soon to tell, name who will check and when.
+
+Name who will train the next shift, maintain the tool and check results. List outstanding work, decisions and any support the agency still needs. Raise gaps with the sponsor before [the receiving lead accepts the work](../../how-we-work/how-work-moves-through-opi.md#accepting-a-handoff).
 
 ## Roles on a Tiger Team
 
