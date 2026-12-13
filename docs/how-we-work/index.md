@@ -6,7 +6,7 @@ for joining and working at OPI.
 
 [How Work Moves Through OPI](how-work-moves-through-opi.md) explains what each service owns, when to use a Stat, a data review, an Innovation Lab engagement, a Tiger Team, or a decision memo, and how to agree on a handoff.
 
-Our [operating principles](../about-us/operating-principles-and-culture.md) describe how the team works together. The [organization guide](organization/index.md) explains reporting relationships.
+Our [operating principles](../about-us/operating-principles-and-culture.md) describe how the team works together. The [organization chart](../about-us/our-teams/org-structure.md) explains reporting relationships.
 
 The [Staff Guide](handbook/index.md) covers onboarding, everyday working norms,
 performance expectations, and leadership commitments. Personnel records, full

@@ -22,12 +22,12 @@ _ROOT_FIELDS = frozenset(
 )
 _PERSON_FIELDS = frozenset({"name", "title", "summary"})
 _PORTFOLIO_REQUIRED_FIELDS = frozenset({"key", "lead", "primary_value", "staff"})
-_PORTFOLIO_FIELDS = _PORTFOLIO_REQUIRED_FIELDS | {"manager"}
+_PORTFOLIO_FIELDS = _PORTFOLIO_REQUIRED_FIELDS | {"manager", "direct_staff", "executive_staff"}
 _PORTFOLIO_LABELS = MappingProxyType(
     {
         "directors-office": "Director's Office",
         "performance": "Performance",
-        "data-and-analytics": "Data and Analytics",
+        "data-and-analytics": "Data Governance & Analytics",
         "innovation-lab": "Innovation Lab",
     }
 )
@@ -58,14 +58,15 @@ class Portfolio:
     primary_value: str
     staff: tuple[OrgPerson, ...]
     manager: OrgPerson | None = None
+    direct_staff: tuple[OrgPerson, ...] = ()
+    executive_staff: tuple[OrgPerson, ...] = ()
 
     @property
     def people(self) -> tuple[OrgPerson, ...]:
         """Return the portfolio's roles in reporting order, manager included."""
 
-        if self.manager is None:
-            return (self.lead, *self.staff)
-        return (self.lead, self.manager, *self.staff)
+        manager = (self.manager,) if self.manager is not None else ()
+        return (*self.executive_staff, self.lead, *self.direct_staff, *manager, *self.staff)
 
     @property
     def label(self) -> str:
@@ -177,9 +178,20 @@ def _portfolio(raw_portfolio: Any, index: int, source: str) -> Portfolio:
         path=portfolio_path,
     )
 
-    raw_staff = portfolio["staff"]
-    if not isinstance(raw_staff, list):
-        raise ValueError(f"{portfolio_path}.staff: must be a list.")
+    def members(field: str) -> tuple[OrgPerson, ...]:
+        raw_staff = portfolio.get(field, [])
+        if not isinstance(raw_staff, list):
+            raise ValueError(f"{portfolio_path}.{field}: must be a list.")
+        return tuple(
+            _person(member, f"{portfolio_path}.{field}[{i}]", summary_required=True)
+            for i, member in enumerate(raw_staff)
+        )
+
+    key = _text(portfolio, "key", portfolio_path)
+    if "executive_staff" in portfolio and key != "directors-office":
+        raise ValueError(f"{portfolio_path}.executive_staff: only allowed in directors-office.")
+    if "direct_staff" in portfolio and "manager" not in portfolio:
+        raise ValueError(f"{portfolio_path}.direct_staff: requires a manager. Use staff instead.")
 
     manager = (
         _person(portfolio["manager"], f"{portfolio_path}.manager", summary_required=True)
@@ -188,21 +200,16 @@ def _portfolio(raw_portfolio: Any, index: int, source: str) -> Portfolio:
     )
 
     return Portfolio(
-        key=_text(portfolio, "key", portfolio_path),
+        key=key,
         lead=_person(
             portfolio["lead"],
             f"{portfolio_path}.lead",
             summary_required=True,
         ),
         primary_value=_text(portfolio, "primary_value", portfolio_path),
-        staff=tuple(
-            _person(
-                member,
-                f"{portfolio_path}.staff[{member_index}]",
-                summary_required=True,
-            )
-            for member_index, member in enumerate(raw_staff)
-        ),
+        staff=members("staff"),
+        direct_staff=members("direct_staff"),
+        executive_staff=members("executive_staff"),
         manager=manager,
     )
 

@@ -4,7 +4,7 @@
 
 ## What this service does
 
-The Chief of Staff leads AdminOps in the [Director’s Office](../../about-us/our-teams/directors-office/about-admin-ops.md). The service coordinates the office’s budget, purchasing, hiring, onboarding, facilities, access, and records. It also supports partnerships, public communications, Council testimony, and executive briefings.
+The Chief of Staff leads AdminOps in the [Director’s Office](../../about-us/our-teams/directors-office/index.md). The service coordinates the office’s budget, purchasing, hiring, onboarding, facilities, access, and records. It also supports partnerships, public communications, Council testimony, and executive briefings.
 
 ## When an OPI commitment is at risk
 
@@ -16,7 +16,7 @@ Give staff the resources, approvals, records, and support to deliver their work 
 
 ## What this means for people
 
-New staff can find the right person to help with access or equipment. Agency partners and Council staff can follow up on a question and get an answer checked by the team responsible for the work.
+AdminOps helps new OPI staff arrange equipment and request access from the responsible City office. Agency partners and Council staff can follow up on a question and get an answer checked by the team responsible for the work.
 
 ## Priority outcomes
 

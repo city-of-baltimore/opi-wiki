@@ -67,10 +67,11 @@ GLOSSARY_DRIFT_PATTERNS = (
     ),
     (
         re.compile(
-            r"Technical Program Manager \(a Data and Analytics role\)",
+            r"\bTechnical Program Manager\b|"
+            r"\bSenior Portfolio Manager \(a Data and Analytics role\)",
             re.IGNORECASE,
         ),
-        "The Technical Program Manager is a Director's Office role.",
+        "The Senior Portfolio Manager is the current Director's Office role.",
     ),
 )
 

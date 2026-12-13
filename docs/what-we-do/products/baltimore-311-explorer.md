@@ -2,8 +2,6 @@
 
 Use the [Baltimore 311 Explorer](https://balt-311-explorer.fly.dev/) to see where and when people report problems to the City. You can compare service requests by type, neighborhood, date, and status.
 
-**Need service?** Use [Baltimore 311](https://www.baltimorecity.gov/311services) to report a problem or check a request. If the request closed and the problem remains, contact 311 with your request number if you have it.
-
 ## How to compare requests
 
 Select a request type and date range, then choose a neighborhood. Check whether the results include closed requests. Use the map to locate reports and the table to compare their dates and status. Check the last update before drawing conclusions about recent calls.

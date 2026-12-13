@@ -8,6 +8,10 @@ The team works with agencies on data quality, definitions, reporting, and approp
 
 The agency explains how it records the work and corrects source records. OPI can trace how the data reach a report and help resolve differences.
 
+## Considering an AI tool?
+
+Bring the decision your agency needs to make, how staff handle it today, and the consequences of a wrong answer. OPI can help identify what data the idea would need and how to test it. Start with the [responsible AI questions](../programs/data-governance/index.md#responsible-ai) or see examples from the [Baltimore Intelligence Center](../products/baltimore-intelligence-center/products-and-capabilities.md).
+
 ## How to check two reports
 
 1. Compare the definitions, time periods, and geographic areas.

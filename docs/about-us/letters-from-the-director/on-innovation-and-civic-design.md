@@ -90,4 +90,4 @@ A Tiger Team is where civic design becomes operational. The team does not simply
 
 **[Digital Product Methodology](../our-teams/innovation-lab/digital-product-methodology.md):** *how OPI designs, builds, and ships digital products.*
 
-**[About OPI: Innovation Lab](../our-teams/innovation-lab/about-innovation-lab.md):** *who is on the team and how to engage them.*
+**[About OPI: Innovation Lab](../our-teams/innovation-lab/index.md):** *who is on the team and how to engage them.*

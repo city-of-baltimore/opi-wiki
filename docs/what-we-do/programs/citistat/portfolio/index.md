@@ -53,5 +53,5 @@ The owner of an existing commitment keeps the work and review date until a recei
 ## Read alongside
 
 - [CitiStat Strategic Framework](../strategic-framework.md)
-- [About Performance](../../../../about-us/our-teams/performance/about-performance.md)
+- [Performance team](../../../../about-us/our-teams/performance/index.md)
 - [Glossary of OPI Terms](../../../../resources/reference/glossary.md)

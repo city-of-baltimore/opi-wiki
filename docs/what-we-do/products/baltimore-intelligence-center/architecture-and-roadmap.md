@@ -1,21 +1,17 @@
 # Architecture
 
-The Baltimore Intelligence Center (BIC) is designed to build on the [Baltimore City Data Platform](../baltimore-city-data-platform.md). It uses the platform’s approved outputs. The platform remains responsible for bringing in source records and checking them.
+The [Baltimore Intelligence Center](index.md) is designed to use data that the [Baltimore City Data Platform](../baltimore-city-data-platform.md) has already prepared. The platform handles the import and quality checks. BIC adds the definitions, analysis, and interfaces that help staff use the data.
 
 ## The layered architecture
 
-| Layer | What it does |
+| Layer | What it contributes |
 | --- | --- |
-| **Data foundation** | Ingests approved sources, applies governance and quality checks, and publishes trusted data products. |
-| **Definitions and context** | Keeps shared measures, dimensions, and relationships consistent across use cases. |
-| **Analytical services** | Supports reusable analysis and carefully evaluated decision-support methods. |
-| **AI interaction layer** | Supports plain-language questions grounded in approved definitions and sources. |
-| **User experiences** | Presents approved information for specific city-service and performance workflows. |
+| **Data foundation** | The Data Platform supplies approved datasets with a record of their sources and changes. |
+| **Definitions and context** | Shared definitions specify what a measure counts and how records from different systems relate. |
+| **Analytical services** | Staff can reuse calculations and compare results across time periods or places. |
+| **AI interaction** | A language model could answer a question using records the person has permission to see and point back to those records. |
+| **User interfaces** | Maps, search results, and other views present the information for a particular task. |
 
-Shared definitions and access rules need to carry through each layer. If a source or calculation changes, staff should be able to trace which results depend on it.
+Access rules apply throughout. If a source or calculation changes, staff should be able to trace which results depend on it.
 
-## Read alongside
-
-- [Baltimore City Data Platform](../../products/baltimore-city-data-platform.md): the data foundation and its pipeline.
-- [Capabilities](products-and-capabilities.md): what this architecture can support.
-- [Data Governance](../../programs/data-governance/index.md): the governance that runs through every layer.
+See the [six areas of BIC work](products-and-capabilities.md) and the [Data Governance program](../../programs/data-governance/index.md).

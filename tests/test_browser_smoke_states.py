@@ -105,9 +105,9 @@ def test_org_chart_exposes_the_expected_visible_hierarchy() -> None:
                 "mayor": 1,
                 "city": 1,
                 "executive": 1,
-                "seniorLead": 3,
-                "manager": 2,
-                "staff": 16,
+                "seniorLead": 4,
+                "manager": 3,
+                "staff": 14,
             },
         }
     )

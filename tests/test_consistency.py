@@ -154,7 +154,7 @@ def test_glossary_taxonomy_rejects_verified_stale_classifications() -> None:
 
     assert len(issues) == 2
     assert "Data and Analytics is a team" in issues[0]
-    assert "Technical Program Manager is a Director's Office role" in issues[1]
+    assert "Senior Portfolio Manager is the current Director's Office role" in issues[1]
 
 
 def test_glossary_taxonomy_accepts_canonical_language_and_other_pages() -> None:
@@ -164,7 +164,7 @@ def test_glossary_taxonomy_accepts_canonical_language_and_other_pages() -> None:
     canonical = (
         "**Data and Analytics.** OPI’s team that delivers the Citywide Data and "
         "Analytics service.\n"
-        "| **TPM** | Technical Program Manager (a Director's Office role) |\n"
+        "| **SPM** | Senior Portfolio Manager (a Director's Office role) |\n"
     )
 
     assert check_glossary_taxonomy(glossary, canonical) == []
@@ -176,7 +176,7 @@ def test_citistat_narrative_rejects_verified_portfolio_and_ownership_drift() -> 
 
     citistat_page = DOCS / "what-we-do" / "programs" / "citistat" / "index.cards.yml"
     performance_page = DOCS / "about-us" / "our-teams" / "performance" / "index.md"
-    innovation_page = DOCS / "about-us" / "our-teams" / "innovation-lab" / "about-innovation-lab.md"
+    innovation_page = DOCS / "about-us" / "our-teams" / "innovation-lab" / "index.md"
 
     portfolio_issues = check_citistat_narrative(
         citistat_page,

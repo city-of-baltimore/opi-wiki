@@ -5,12 +5,12 @@
   link_label: See office responsibilities
 - meta: Team
   title: "Performance"
-  body: "CitiStat, agency performance plans, stocktakes, and coordination across agencies."
+  body: "The Mayor’s Action Plan, agency performance plans, CitiStat, and follow-up across agencies."
   href: performance/
   link_label: See how reviews work
 - meta: Team
   title: "Data Governance & Analytics"
-  body: "Shared data, governance, analytics, open data, and mapping."
+  body: "The City Data Platform, Baltimore Intelligence Center, open data, mapping, and responsible AI."
   href: data-and-analytics/
   link_label: Explore the data team
 - meta: Team

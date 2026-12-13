@@ -7,6 +7,7 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parents[1]
 
 TEAM_NAV_FILES = [
+    REPO_ROOT / "docs/about-us/our-teams/innovation-lab/.pages",
     REPO_ROOT / "docs/about-us/our-teams/directors-office/.pages",
     REPO_ROOT / "docs/about-us/our-teams/performance/.pages",
     REPO_ROOT / "docs/about-us/our-teams/data-and-analytics/.pages",
@@ -31,7 +32,6 @@ NAV_TITLE_EXPECTATIONS = {
     REPO_ROOT / "docs/about-us/.pages": "About Us",
     REPO_ROOT / "docs/about-us/letters-from-the-director/.pages": "Letters from the Director",
     REPO_ROOT / "docs/how-we-work/.pages": "How We Work",
-    REPO_ROOT / "docs/how-we-work/organization/.pages": "Organization",
     REPO_ROOT / "docs/about-us/our-teams/.pages": "Our Teams",
     REPO_ROOT / "docs/about-us/our-teams/directors-office/.pages": "Director's Office",
     REPO_ROOT / "docs/about-us/our-teams/performance/.pages": "Performance",
@@ -77,6 +77,26 @@ def test_full_position_descriptions_are_not_published() -> None:
 
     assert list((REPO_ROOT / "docs").rglob("pd-*.md")) == []
     assert TEAM_AND_ROLES_PAGE.is_file()
+
+
+def test_teams_include_the_chart_directory_and_merged_introductions() -> None:
+    """The overview, chart and role directory are neighbors and each team opens directly."""
+
+    section = TEAM_AND_ROLES_PAGE.parent
+    navigation = (section / ".pages").read_text(encoding="utf-8")
+    assert "  - index.md\n  - org-structure.md\n  - team-and-roles.md" in navigation
+    for page in TEAM_LANDING_PAGES:
+        assert not list(page.parent.glob("about-*.md"))
+        assert "org-structure.md" in page.read_text(encoding="utf-8")
+
+
+def test_homepage_keeps_311_explorer_separate_from_request_intake() -> None:
+    """Foundations explains the Explorer without sending readers into service intake."""
+
+    home = (REPO_ROOT / "docs/index.md").read_text(encoding="utf-8")
+    template = (REPO_ROOT / "overrides/home.html").read_text(encoding="utf-8")
+    assert "what-we-do/products/baltimore-311-explorer.md" in home
+    assert "/311services" not in home + template
 
 
 def test_major_sections_define_explicit_nav_titles() -> None:

@@ -137,9 +137,9 @@ def _check_org_chart_state(page: Any, scheme: str, navigation: str) -> list[str]
         "mayor": 1,
         "city": 1,
         "executive": 1,
-        "seniorLead": 3,
-        "manager": 2,
-        "staff": 16,
+        "seniorLead": 4,
+        "manager": 3,
+        "staff": 14,
     }
     actual_counts = result["counts"]
     if actual_counts != expected_counts:

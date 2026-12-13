@@ -1,20 +1,13 @@
 # Baltimore Intelligence Center
 
-The Baltimore Intelligence Center (BIC) is designed to help authorized City staff analyze service data, find records behind a measure, and ask questions in plain language.
-
-## The problem it solves
-
-Different systems can use the same word for different things. Staff need to know which source supplied a number, what it counts, when it changed, and whether they can use it for the decision at hand.
+OPI is developing the Baltimore Intelligence Center (BIC) to help City staff make sense of service records across agencies. Staff might want to see what is happening in a particular neighborhood or find the commitments that came out of a CitiStat discussion.
 
 ## How it fits together
 
-The [Baltimore City Data Platform](../baltimore-city-data-platform.md) prepares and checks data with the agencies that own the records. The BIC design uses these approved datasets and definitions for analysis. Access to the underlying records still depends on the user’s role and the intended use.
+OPI works with agencies to prepare data on the [Baltimore City Data Platform](../baltimore-city-data-platform.md). The BIC design uses the platform’s approved datasets and definitions. Staff still need permission to use the underlying information for the question they’re asking.
 
-## What it is designed to do
+## What OPI is developing
 
-The design includes a way to explore City service trends by place, a search assistant for approved CitiStat records, and tools for comparing possible courses of action. Any answer needs to show the supporting sources and their limitations so staff can check it.
+The [six areas of work](products-and-capabilities.md) include neighborhood maps, a way to search CitiStat records, and research on how machine learning might support inspection planning. The projects are at different stages of development.
 
-## In this section
-
-- [Architecture](architecture-and-roadmap.md) explains how information moves from approved datasets to the person asking a question.
-- [Capabilities](products-and-capabilities.md) describes the proposed tools and the checks each would need.
+[Architecture](architecture-and-roadmap.md) explains how a measure gets from an agency record to an analysis. [Responsible AI](../../programs/data-governance/index.md#responsible-ai) describes how to test a proposed use and keep the decision with the person accountable for it.

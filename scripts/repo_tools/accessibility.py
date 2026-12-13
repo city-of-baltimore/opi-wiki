@@ -218,7 +218,7 @@ def find_accessibility_issues(site_dir: Path) -> list[str]:
                 "expected at most one"
             )
 
-        if relative_file == Path("how-we-work/organization/org-structure/index.html"):
+        if relative_file == Path("about-us/our-teams/org-structure/index.html"):
             if len(parser.org_charts) != 1:
                 issues.append(
                     f"{relative_file}: expected one semantic leadership chart, "
@@ -235,8 +235,8 @@ def find_accessibility_issues(site_dir: Path) -> list[str]:
                 "mayor": 1,
                 "city": 1,
                 "executive": 1,
-                "senior-lead": 3,
-                "manager": 2,
+                "senior-lead": 4,
+                "manager": 3,
             }
             for level, expected_count in expected_counts.items():
                 actual_count = levels.count(level)

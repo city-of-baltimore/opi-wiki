@@ -2,4 +2,8 @@ defaults:
   owner: Executive Director and Chief Data Officer
   last_reviewed: 2026-12-13
   next_review: 2027-01-31
-  change_log: Editorial review. Distinguished current team responsibilities from the earlier directory.
+  change_log: Updated the FY27 directory and brought team responsibilities and reporting relationships together.
+
+pages:
+  org-structure.md:
+    owner: OPI Director's Office

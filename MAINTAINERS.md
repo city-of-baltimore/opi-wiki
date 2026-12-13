@@ -199,7 +199,7 @@ mapping in mind when locating content, and keep the `.pages` title, the
 | `about-us/our-teams/performance/` | Performance | The team that delivers **CitiStat and Performance Management**; the **CitiStat** program itself lives in `what-we-do/programs/citistat/`. |
 | `about-us/our-teams/data-and-analytics/` | Data Governance & Analytics | The team that delivers **Citywide Data and Analytics**. |
 | `about-us/our-teams/innovation-lab/` | Innovation Lab | Both a team and a service; the products it builds live in `what-we-do/products/`. |
-| `how-we-work/organization/` | Organization | Leadership chart and team-purpose overview, generated from the limited organization data in `docs/_data/people.yml`. |
+| `about-us/our-teams/org-structure.md` and `team-and-roles.md` | Organization Chart and Team and Roles | Both views use `docs/_data/people.yml`. Each team’s introduction lives on its landing page. |
 | `what-we-do/` | What We Do | OPI's services, programs, and products. |
 | `what-we-do/programs/citistat/` | CitiStat | A **program** supported by all teams — its own section, not a team. |
 | `what-we-do/products/` | Products | Tools and platforms OPI builds, including the Baltimore Intelligence Center. |
@@ -325,6 +325,11 @@ value, and short role summaries. Reader-facing team labels are derived from thos
 identifiers instead of duplicated in source. One immutable typed record drives
 the leadership chart, Team and Roles page, and inline `role_holder(...)`
 references.
+
+In the Director's Office, `executive_staff` report directly to the Executive
+Director. In any portfolio with a `manager`, `direct_staff` report to the lead
+and `staff` report to that manager. Without a manager, `staff` report to the
+lead. The Innovation Program Manager reports to the Deputy Chief Data Officer.
 
 The organization loader is an exact allowlist, not a blacklist. Unknown fields,
 missing or mistyped values, duplicate YAML keys, and drift from the four canonical

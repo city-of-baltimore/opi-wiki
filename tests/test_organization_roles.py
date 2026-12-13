@@ -26,6 +26,14 @@ def test_find_role_holder_returns_the_filled_incumbent() -> None:
 
     assert find_role_holder(structure, "Innovation Program Manager") == "Gabriel Watson"
     assert find_role_holder(structure, "Chief of Staff") == "Rakeim Young"
+    assert find_role_holder(structure, "Senior Portfolio Manager") == "Roberto Herbruger"
+    assert find_role_holder(structure, "Project Manager") == "Mallory Screws"
+    assert (
+        find_role_holder(structure, "Data Governance and Analytics Manager") == "Dr. Dylan Hayden"
+    )
+    assert find_role_holder(structure, "Senior Performance Analyst") == "Dr. Griffin Riddler"
+    # One filled and one open position share this title.
+    assert find_role_holder(structure, "CitiStat Analyst") == "Ethan Buckborough"
     assert (
         find_role_holder(structure, "Executive Director and Chief Data Officer")
         == "Dartanion Swift-Williams"
@@ -38,10 +46,9 @@ def test_find_role_holder_distinguishes_vacant_unknown_and_blank_titles() -> Non
     structure = load_organization(DOCS_DIR, ORGANIZATION_DATA_PATH)
 
     with pytest.raises(ValueError, match="is vacant"):
-        find_role_holder(structure, "Senior Performance Analyst")
-    # An intermediate manager is a lookup-eligible role even while it is vacant.
+        find_role_holder(structure, "Senior Full Stack Engineer")
     with pytest.raises(ValueError, match="is vacant"):
-        find_role_holder(structure, "Data Governance and Analytics Manager")
+        find_role_holder(structure, "Applied Data Scientist")
     with pytest.raises(ValueError, match="Unknown organization role"):
         find_role_holder(structure, "Chief Nonexistent Officer")
     with pytest.raises(ValueError, match="must be a non-empty string"):
@@ -54,11 +61,11 @@ def test_find_role_holder_rejects_ambiguous_filled_titles() -> None:
     structure = load_organization(DOCS_DIR, ORGANIZATION_DATA_PATH)
 
     with pytest.raises(ValueError, match="Multiple filled role holders") as error:
-        find_role_holder(structure, "CitiStat Analyst")
+        find_role_holder(structure, "Senior CitiStat Analyst")
 
     message = str(error.value)
-    assert "Ethan Buckborough" in message
-    assert "Griffin Riddler, PhD" in message
+    assert "Ross Hackett" in message
+    assert "Nelson Gomes Boronat" in message
 
 
 def test_organization_data_finder_reports_clean_and_invalid_sources(
@@ -165,7 +172,7 @@ def test_role_holder_macro_escapes_active_markdown_and_html(
 def test_role_holder_macro_is_registered() -> None:
     """The macros module should expose only the typed role lookup, not raw data."""
 
-    env = register_macros("how-we-work/organization/org-structure.md")
+    env = register_macros("about-us/our-teams/org-structure.md")
 
     assert "people" not in env.macros
     assert "role_holder" in env.macros

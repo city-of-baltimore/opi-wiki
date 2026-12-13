@@ -12,7 +12,7 @@ An agency might ask which team runs CitiStat, which service to request or which 
 
 ### 0-9
 
-**311.** Use [Baltimore 311](https://www.baltimorecity.gov/311services) to request City service. Use the [Baltimore 311 Explorer](../../what-we-do/products/baltimore-311-explorer.md) to study patterns in those requests.
+**311.** Baltimore’s service request system. The [Baltimore 311 Explorer](../../what-we-do/products/baltimore-311-explorer.md) shows patterns in those requests.
 
 ### A
 
@@ -20,15 +20,21 @@ An agency might ask which team runs CitiStat, which service to request or which 
 
 **AdminOps.** Short for [OPI Administration and Operations](../../what-we-do/services/admin-ops.md), the service the Chief of Staff leads for office operations, staffing, purchases and communications.
 
+**Artificial intelligence (AI).** Software that can generate text, recognize patterns, or make predictions. See [how OPI evaluates proposed uses](../../what-we-do/programs/data-governance/index.md#responsible-ai).
+
 **Authorizer.** A person with authority to approve a particular action. For a project, clarify [who can commit resources and who can change the service](tiger-teams-playbook.md#roles-on-a-tiger-team).
 
 ### B
+
+**Baltimore City Data Platform.** The [shared infrastructure](../../what-we-do/products/baltimore-city-data-platform.md) OPI uses to prepare, check, and document data for reuse.
+
+**Baltimore Intelligence Center (BIC).** [OPI’s work](../../what-we-do/products/baltimore-intelligence-center/index.md) to help staff use shared data for mapping, analysis, and AI-assisted research.
 
 **BBMR.** The Bureau of the Budget and Management Research, the City’s [budget office](https://www.baltimorecity.gov/bbmr).
 
 **BCIT.** Baltimore City Information Technology. OPI works with BCIT on City systems, security and [technology decisions](../../about-us/our-teams/innovation-lab/digital-product-methodology.md).
 
-**Book of Business.** The [record of OPI’s commitments](../../about-us/our-teams/directors-office/about-admin-ops.md) that helps the Senior Portfolio Manager identify competing demands on staff time.
+**Book of Business.** The [record of OPI’s commitments](../../about-us/our-teams/directors-office/index.md) that helps the Senior Portfolio Manager identify competing demands on staff time.
 
 ### C
 
@@ -40,7 +46,7 @@ An agency might ask which team runs CitiStat, which service to request or which 
 
 **CitiStat Director.** OPI’s Executive Director, who is accountable for the [CitiStat Program](../../what-we-do/programs/citistat/method-playbook.md#roles-and-decision-rights).
 
-**CitiStat Inspector.** The [Performance team member](../../about-us/our-teams/performance/about-performance.md) who checks conditions in the field when records leave questions open.
+**CitiStat Inspector.** The [Performance team member](../../about-us/our-teams/performance/index.md) who checks conditions in the field when records leave questions open.
 
 **Citywide Data and Analytics.** The [service](../../what-we-do/services/citywide-data-and-analytics.md) that helps people find, interpret, compare and reuse City data.
 
@@ -60,7 +66,7 @@ An agency might ask which team runs CitiStat, which service to request or which 
 
 **Data-driven officer (DDO).** The person who manages a principal agency’s CitiStat process and reports directly to its head under [City Code § 61-5](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/61-5).
 
-**Data Governance & Analytics.** The [OPI team](../../about-us/our-teams/data-and-analytics/about-data-analytics.md) that maintains shared data, investigates differences between reports and runs Open Baltimore.
+**Data Governance & Analytics.** The [OPI team](../../about-us/our-teams/data-and-analytics/index.md) that maintains shared data, investigates differences between reports and runs Open Baltimore.
 
 **Debrief.** A [conversation after a meeting](../../what-we-do/programs/citistat/templates.md#debrief-agenda) to check what participants agreed to and what needs further discussion.
 
@@ -70,15 +76,15 @@ An agency might ask which team runs CitiStat, which service to request or which 
 
 **Delivery review.** A discussion of progress, obstacles and the decisions needed to [complete shared work](../../how-we-work/how-work-moves-through-opi.md#working-across-agencies).
 
-**Deputy Chief Data Officer.** Leads [Citywide Data and Analytics](../../about-us/our-teams/data-and-analytics/about-data-analytics.md) and oversees the Innovation Lab portfolio.
+**Deputy Chief Data Officer.** Leads [Citywide Data and Analytics](../../about-us/our-teams/data-and-analytics/index.md) and oversees the Innovation Lab portfolio.
 
-**Deputy Chief Performance Officer.** Leads [Performance](../../about-us/our-teams/performance/about-performance.md) and guides day-to-day CitiStat work.
+**Deputy Chief Performance Officer.** Leads [Performance](../../about-us/our-teams/performance/index.md) and guides day-to-day CitiStat work.
 
 **Director’s Office.** The [OPI team](../../about-us/our-teams/directors-office/index.md) that includes the Executive Director, the Senior Portfolio Manager and AdminOps staff led by the Chief of Staff.
 
 ### E
 
-**Executive Director.** OPI’s [agency head](../../how-we-work/organization/org-structure.md), responsible for setting priorities and deciding what OPI can commit to.
+**Executive Director.** OPI’s [agency head](../../about-us/our-teams/org-structure.md), responsible for setting priorities and deciding what OPI can commit to.
 
 ### F
 
@@ -98,7 +104,7 @@ An agency might ask which team runs CitiStat, which service to request or which 
 
 **Innovation Lab.** Both the [team](../../about-us/our-teams/innovation-lab/index.md) and the [service](../../what-we-do/services/innovation-lab.md) for investigating problems, testing improvements with people, leading Tiger Teams and building digital services.
 
-**Inspection.** In CitiStat, a [field check](../../about-us/our-teams/performance/about-performance.md) to compare what a report says with what people observe on site.
+**Inspection.** In CitiStat, a [field check](../../about-us/our-teams/performance/index.md) to compare what a report says with what people observe on site.
 
 **Intake.** [Receiving and assessing a request](../../what-we-do/how-to-engage-opi.md). OPI and the agency clarify the problem, the decision needed and who could help.
 
@@ -112,7 +118,7 @@ An agency might ask which team runs CitiStat, which service to request or which 
 
 ### M
 
-**Mayor’s Action Plan.** City priorities and commitments that [Performance monitors with agencies](../../about-us/our-teams/performance/about-performance.md).
+**Mayor’s Action Plan.** City priorities and commitments that [Performance monitors with agencies](../../about-us/our-teams/performance/index.md).
 
 ### N
 
@@ -136,9 +142,9 @@ An agency might ask which team runs CitiStat, which service to request or which 
 
 **Performance.** The [OPI team](../../about-us/our-teams/performance/index.md) that helps agencies plan, review progress and coordinate work. It operates CitiStat day to day.
 
-**PMO.** Project management office. For current responsibility for OPI’s portfolio, see the [Senior Portfolio Manager’s role](../../about-us/our-teams/directors-office/about-admin-ops.md).
+**PMO.** Project management office. For current responsibility for OPI’s portfolio, see the [Senior Portfolio Manager’s role](../../about-us/our-teams/directors-office/index.md).
 
-**Portfolio.** A group of related commitments, programs or products that leaders [review together](../../about-us/our-teams/directors-office/about-admin-ops.md) when deciding how to use resources.
+**Portfolio.** A group of related commitments, programs or products that leaders [review together](../../about-us/our-teams/directors-office/index.md) when deciding how to use resources.
 
 **Pre-memo.** The agency memo covering the data and questions for a CitiStat meeting. [City Code § 61-4(c)](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/61-4) requires the Program to produce it 48 hours before a principal agency’s meeting.
 
@@ -154,7 +160,7 @@ An agency might ask which team runs CitiStat, which service to request or which 
 
 ### S
 
-**Senior Portfolio Manager.** Reports directly to the Executive Director and [reviews commitments across OPI](../../about-us/our-teams/directors-office/about-admin-ops.md) to identify risks and follow up on decisions.
+**Senior Portfolio Manager.** Reports directly to the Executive Director and [reviews commitments across OPI](../../about-us/our-teams/directors-office/index.md) to identify risks and follow up on decisions.
 
 **Senior Responsible Owner (SRO).** A title in some project documents for the person accountable for an agreed result. Check [who has accepted each responsibility](tiger-teams-playbook.md#roles-on-a-tiger-team).
 
@@ -163,6 +169,8 @@ An agency might ask which team runs CitiStat, which service to request or which 
 **Standing topic.** An item that returns to the [meeting agenda](../../what-we-do/programs/citistat/method-playbook.md#the-session-agendas), such as prior commitments.
 
 **Stat.** A [performance review meeting](../../what-we-do/programs/citistat/method-playbook.md) where participants examine evidence, make decisions and agree on follow-up.
+
+**StatGPT.** A [BIC project](../../what-we-do/products/baltimore-intelligence-center/products-and-capabilities.md#statgpt) exploring how staff could find and verify information in CitiStat records using a language model.
 
 **Stocktake.** A [review of progress on a strategy](../../what-we-do/services/citywide-performance-management.md) that helps identify obstacles and decisions for City leaders.
 
@@ -197,4 +205,4 @@ An agency might ask which team runs CitiStat, which service to request or which 
 | MOHS | Mayor’s Office of Homeless Services |
 | PII | Personally identifiable information |
 | RAG | Red, amber and green status rating. Check the report’s key for what each color means. |
-| TPM | Technical Program Manager |
+| SPM | Senior Portfolio Manager |

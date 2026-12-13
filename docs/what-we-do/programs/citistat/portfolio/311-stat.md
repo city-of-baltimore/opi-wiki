@@ -16,6 +16,6 @@ Compare how requests enter the system, which agency receives them, and what a re
 
 ## Related work
 
-[Baltimore 311](https://www.baltimorecity.gov/311services) handles service requests. Use the [311 Explorer](../../../products/baltimore-311-explorer.md) to study patterns in reports. A closed request alone cannot establish that the work was completed.
+The [311 Explorer](../../../products/baltimore-311-explorer.md) shows patterns in reports. A closed request alone cannot establish that the work was completed.
 
 [All Stat briefs](index.md) · [Preparing for a Stat](../index.md#new-to-citistat-start-here) · [Follow-up memo](../templates.md#template-3-follow-up-memo)

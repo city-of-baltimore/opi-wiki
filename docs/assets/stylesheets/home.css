@@ -44,33 +44,6 @@
   margin: 0;
 }
 
-.md-typeset .opi-hero .opi-service-link {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  margin-top: 0.65rem;
-  color: var(--opi-gold);
-  font-weight: 600;
-  text-decoration: underline;
-  text-underline-offset: 0.18em;
-  line-height: 1.4;
-}
-
-.md-typeset .opi-hero .opi-service-link:hover {
-  color: #fff;
-}
-
-.md-typeset .opi-hero .opi-service-link:focus-visible {
-  outline: 3px solid #fff;
-  outline-offset: 3px;
-}
-
-@media (max-width: 40em) {
-  .opi-hero {
-    padding: 1.5rem 1.2rem;
-  }
-}
-
 .opi-page-tools {
   display: flex;
   align-items: center;

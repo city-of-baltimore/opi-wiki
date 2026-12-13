@@ -36,11 +36,11 @@ def test_leadership_chart_renders_the_full_org() -> None:
     assert chart.count('data-org-level="mayor"') == 1
     assert chart.count('data-org-level="city"') == 1
     assert chart.count('data-org-level="executive"') == 1
-    assert chart.count('data-org-level="senior-lead"') == 3
-    assert chart.count('data-org-level="manager"') == 2
+    assert chart.count('data-org-level="senior-lead"') == 4
+    assert chart.count('data-org-level="manager"') == 3
     # The chart shows people and roles only; there are no team grouping cards.
     assert 'data-org-level="team"' not in chart
-    assert chart.count('data-org-level="staff"') == 16
+    assert chart.count('data-org-level="staff"') == 14
     assert "Brandon M. Scott" in chart
     assert "Faith P. Leach" in chart
     assert "Dartanion Swift-Williams" in chart
@@ -49,9 +49,25 @@ def test_leadership_chart_renders_the_full_org() -> None:
     assert "Deputy Chief Data Officer" in chart
     assert "Gabriel Watson" in chart
     assert chart.index("Deputy Chief Data Officer") < chart.index("Gabriel Watson")
-    # The vacant Data Governance and Analytics Manager sits between the Deputy
-    # Chief Data Officer and the staff who report through that role.
-    assert chart.index("Data Governance and Analytics Manager") < chart.index("Vera Choo")
+    # The chart names each supervisor in reading order, including on mobile.
+    groups = chart.split('class="opi-org-chart__supervisor">Reporting to ')[1:]
+    assigned = {
+        group.split("<", 1)[0]: group
+        for group in groups
+        if not group.startswith("Dartanion Swift-Williams")
+    }
+    assert "Audrey Randazzo" in assigned["Rakeim Young"]
+    assert "Roberto Herbruger" not in assigned["Rakeim Young"]
+    assert "Dr. Griffin Riddler" in assigned["Danny Heller"]
+    assert "Darren Lu" in assigned["Danny Heller"]
+    assert "Rashaad Tillery" in assigned["Darren Lu"]
+    assert "Selenea Gibson" in assigned["Dr. Dylan Hayden"]
+    assert "Chiemeka Okeoma" in assigned["Gabriel Watson"]
+    deputy_reports = [g for g in groups if g.startswith("Dr. Nichole Stewart")]
+    assert "Mallory Screws" in deputy_reports[0]
+    assert "Dr. Dylan Hayden" in deputy_reports[0]
+    assert "Gabriel Watson" in deputy_reports[1]
+    assert chart.count("(Vacant)") == 3
     # Contractors are excluded from the organization source and chart.
     assert "Byron Roelofsz" not in chart
     assert "Sand Technologies" not in chart
@@ -64,19 +80,23 @@ def test_team_roles_table_lists_people_with_role_summaries() -> None:
     structure = load_organization(DOCS_DIR, ORGANIZATION_DATA_PATH)
     roles = render_org_structure(structure, "team_roles")
 
-    # The Executive Director leads a group of one, headed by the role title
-    # (not "Office of the Executive Director", which reads as an office of one).
-    assert roles.startswith("## Executive Director and Chief Data Officer")
-    assert "## Office of the Executive Director" not in roles
+    assert roles.startswith("## Director's Office")
+    assert roles.count("## ") == 4
+    assert "## Data Governance &amp; Analytics" in roles
+    assert "## Innovation Lab" in roles
     assert (
         f"| {render_inert_markdown_text('Dartanion Swift-Williams')} "
         "| Executive Director and Chief Data Officer |"
     ) in roles
-    assert "## Director's Office" in roles
-    assert "| Name | Title | What the role does |" in roles
-    assert "| Rashaad Tillery | CitiStat Inspector |" in roles
-    assert roles.index("Rashaad Tillery") < roles.index("## Performance")
-    assert (f"| {render_inert_markdown_text('(Vacant)')} | Senior Performance Analyst |") in roles
+    assert "| Name | Title | Reports to | What the role does |" in roles
+    assert (
+        "| Roberto Herbruger | Senior Portfolio Manager | "
+        "Executive Director and Chief Data Officer |"
+    ) in roles
+    assert "| Rashaad Tillery | CitiStat Inspector | CitiStat Program Manager |" in roles
+    assert "| Gabriel Watson | Innovation Program Manager | Deputy Chief Data Officer |" in roles
+    assert roles.index("## Performance") < roles.index("Rashaad Tillery") < roles.index("## Data")
+    assert (f"| {render_inert_markdown_text('(Vacant)')} | CitiStat Analyst |") in roles
     assert "| Open |" not in roles
     assert "Byron Roelofsz" not in roles
 
@@ -98,8 +118,14 @@ def test_table_rendering_escapes_structured_source_values() -> None:
 
     roles = render_org_structure(escaped_structure, "team_roles")
 
-    assert roles.startswith("## Executive &#124; Director")
-    assert "| &#60;Example&#62; | Executive &#124; Director | Leads R&amp;D |" in roles
+    assert (
+        "| &#60;Example&#62; | Executive &#124; Director | City Administrator | Leads R&amp;D |"
+        in roles
+    )
+    assert "| Rakeim Young | Chief of Staff | Executive &#124; Director |" in roles
+    chart = render_org_structure(escaped_structure, "leadership_chart")
+    assert "Reporting to &lt;Example&gt;" in chart
+    assert "<Example>" not in chart
 
 
 def test_define_env_registers_org_structure_macro() -> None:
@@ -124,7 +150,7 @@ def test_org_structure_renderer_rejects_unknown_sections() -> None:
 def test_org_structure_page_uses_shared_data_macros() -> None:
     """The org-structure page should not hand-maintain repeated chart blocks."""
 
-    org_page = REPO_ROOT / "docs/how-we-work/organization/org-structure.md"
+    org_page = REPO_ROOT / "docs/about-us/our-teams/org-structure.md"
     text = org_page.read_text(encoding="utf-8")
 
     assert 'org_structure("leadership_chart")' in text

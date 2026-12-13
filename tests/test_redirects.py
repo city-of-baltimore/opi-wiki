@@ -63,6 +63,24 @@ def test_redirect_loader_rejects_duplicate_yaml_keys(tmp_path: Path) -> None:
         load_redirect_map(config_path)
 
 
+def test_former_team_and_organization_urls_go_straight_to_the_current_page() -> None:
+    """Bookmarks for each merged page should resolve without a redirect chain."""
+
+    redirects = load_redirect_map(MKDOCS_CONFIG)
+    for team, topic in (
+        ("directors-office", "admin-ops"),
+        ("performance", "performance"),
+        ("data-and-analytics", "data-analytics"),
+        ("innovation-lab", "innovation-lab"),
+    ):
+        base = f"about-us/our-teams/{team}"
+        assert redirects[f"{base}/about-{topic}.md"] == f"{base}/index.md"
+    for slug in ("index", "org-structure"):
+        assert redirects[f"how-we-work/organization/{slug}.md"] == (
+            "about-us/our-teams/org-structure.md"
+        )
+
+
 def test_redirect_allowlist_stays_small_and_explicit() -> None:
     """Intentional many-to-one redirects should remain rare and documented."""
 
@@ -72,14 +90,13 @@ def test_redirect_allowlist_stays_small_and_explicit() -> None:
         "about-us/our-teams/team-and-roles.md",
         "what-we-do/services/cross-agency-delivery/service-definition.md",
         "what-we-do/services/cross-agency-delivery/index.md",
-        "how-we-work/organization/org-structure.md",
+        "about-us/our-teams/org-structure.md",
         "how-we-work/index.md",
         "how-we-work/how-work-moves-through-opi.md",
         "about-us/our-teams/performance/index.md",
-        "about-us/our-teams/performance/about-performance.md",
-        "about-us/our-teams/data-and-analytics/about-data-analytics.md",
-        "about-us/our-teams/innovation-lab/about-innovation-lab.md",
-        "about-us/our-teams/directors-office/about-admin-ops.md",
+        "about-us/our-teams/data-and-analytics/index.md",
+        "about-us/our-teams/innovation-lab/index.md",
+        "about-us/our-teams/directors-office/index.md",
         "what-we-do/products/baltimore-intelligence-center/index.md",
         "what-we-do/products/baltimore-intelligence-center/architecture-and-roadmap.md",
         "what-we-do/products/baltimore-intelligence-center/products-and-capabilities.md",

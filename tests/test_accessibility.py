@@ -11,7 +11,7 @@ from scripts.repo_tools.accessibility import find_accessibility_issues
 def _write_built_org_page(site_dir: Path, html: str) -> None:
     """Write a generated org-structure page at its canonical built path."""
 
-    org_dir = site_dir / "how-we-work/organization/org-structure"
+    org_dir = site_dir / "about-us/our-teams/org-structure"
     org_dir.mkdir(parents=True)
     (org_dir / "index.html").write_text(html, encoding="utf-8")
 
@@ -145,7 +145,7 @@ def test_accessibility_checker_requires_built_semantic_org_chart(tmp_path: Path)
     issues = find_accessibility_issues(site_dir)
 
     assert issues == [
-        "how-we-work/organization/org-structure/index.html: expected one semantic "
+        "about-us/our-teams/org-structure/index.html: expected one semantic "
         "leadership chart, found 0"
     ]
 
@@ -161,9 +161,11 @@ def test_accessibility_checker_accepts_complete_built_org_chart(tmp_path: Path) 
         ("executive", "Dartanion Swift-Williams"),
         ("senior-lead", "Rakeim Young"),
         ("senior-lead", "Danny Heller"),
-        ("senior-lead", "(Vacant)"),
+        ("senior-lead", "Roberto Herbruger"),
+        ("senior-lead", "Dr. Nichole Stewart"),
         ("manager", "Gabriel Watson"),
-        ("manager", "(Vacant)"),
+        ("manager", "Dr. Dylan Hayden"),
+        ("manager", "Darren Lu"),
     ]
     node_markup = "".join(
         f'<div class="opi-org-chart__node" data-org-level="{level}">'

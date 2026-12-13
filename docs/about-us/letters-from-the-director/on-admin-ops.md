@@ -70,4 +70,4 @@ Mayor’s Office of Performance and Innovation
 
 ## Read alongside
 
-- [About AdminOps](../our-teams/directors-office/about-admin-ops.md): who the team is and what they own.
+- [About AdminOps](../our-teams/directors-office/index.md): who the team is and what they own.

@@ -66,4 +66,4 @@ Mayor’s Office of Performance and Innovation
 
 **[CitiStat Method Playbook](../../what-we-do/programs/citistat/method-playbook.md):** *session formats, pre and post memo templates, and the cycle.*
 
-**[About OPI: Performance](../our-teams/performance/about-performance.md):** *what the Performance team owns and how it partners.*
+**[About OPI: Performance](../our-teams/performance/index.md):** *what the Performance team owns and how it partners.*

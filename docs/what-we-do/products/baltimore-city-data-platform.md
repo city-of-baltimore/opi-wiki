@@ -1,14 +1,16 @@
 # Baltimore City Data Platform
 
-The Baltimore City Data Platform gives City teams a common place to prepare and share data. The [Data Governance & Analytics team](../../about-us/our-teams/data-and-analytics/index.md) builds and operates it with input from the agencies that maintain the source records.
+The Baltimore City Data Platform gives City teams a common place to prepare and share data. The [Data Governance & Analytics team](../../about-us/our-teams/data-and-analytics/index.md) is developing it with the agencies that maintain the source records.
 
-## What it is
+## What agencies can reuse
 
-The platform brings approved data from City systems together so agencies can reuse it in reports, dashboards, applications, and open datasets. A shared definition lets two teams use the same measure without rebuilding the calculation independently.
+Agencies keep the original records in the systems they use to run services. The platform prepares selected records for a particular purpose. Teams can reuse the resulting datasets in dashboards, applications, analysis, and approved public releases.
+
+A **data mart** is a collection prepared for a subject or group of users. A team using one should be able to tell what one row represents, how a measure is calculated, when the data last changed, and which agency can explain it.
 
 ## How it works
 
-Data moves through the platform in governed stages:
+The work starts with the source agency and continues each time records change.
 
 | Stage | What happens |
 | --- | --- |
@@ -17,20 +19,16 @@ Data moves through the platform in governed stages:
 | Prepare and govern | Data is standardized, tested, documented, and organized around shared definitions. |
 | Share | Approved data products support dashboards, open data, applications, and analysis. |
 
-The platform uses controlled access, documented changes, data-quality checks,
-and catalog and lineage records. Those safeguards help teams understand where
-data came from, how it changed, and whether it is appropriate for a given use.
+The record of where the data came from and how it changed is called **lineage**. If an agency corrects a record, lineage helps staff find the measures and reports they may need to update.
 
-## Governance built in
+The [Baltimore Intelligence Center](baltimore-intelligence-center/index.md) is designed to read the platform’s approved data marts. The platform handles the work of importing and checking the source records once for reuse across tools.
 
-Data is classified and handled according to governance requirements. Published
-datasets and metrics must have a responsible owner, clear definitions,
-documented quality, and appropriate access controls. Personal and sensitive
-data is limited and protected. The governing principles are in the
-[Data Governance Framework](../../about-us/our-teams/data-and-analytics/data-governance-framework.md).
+## Who can use the data?
+
+An agency may share a dataset with staff for analysis while some fields remain unsuitable for public release. The source agency and OPI review the proposed use, the information needed, and the appropriate access. The [Data Governance Framework](../../about-us/our-teams/data-and-analytics/data-governance-framework.md) explains how to review quality, privacy, access, and publication.
 
 ## Read alongside
 
 - [Data Governance & Analytics](../../about-us/our-teams/data-and-analytics/index.md) explains who prepares data and who can correct a source record.
-- [Baltimore Intelligence Center](baltimore-intelligence-center/index.md) describes how analytical tools can use data the platform has already prepared.
+- [BIC capabilities](baltimore-intelligence-center/products-and-capabilities.md) describe how OPI is exploring maps, analysis, and AI using shared data.
 - [Open Data](../programs/open-data/index.md) explains the additional review for public release.

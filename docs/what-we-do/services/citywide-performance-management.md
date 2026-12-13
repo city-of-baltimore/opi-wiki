@@ -4,7 +4,7 @@ The [Performance team](../../about-us/our-teams/performance/index.md) helps agen
 
 ## What this service does
 
-OPI works with agencies on performance plans and internal reviews. It runs [CitiStat](../programs/citistat/index.md), coordinates commitments across departments, and monitors the Mayor’s Action Plan. In a **stocktake**, the people responsible for a City strategy review progress together and identify decisions that need leadership attention.
+OPI works with agencies on performance plans and internal reviews. It runs [CitiStat](../programs/citistat/index.md), coordinates commitments across departments, and tracks implementation of the [2026 Mayor’s Action Plan (PDF)](https://s3.amazonaws.com/baltimorecity.gov.if-us-east-1/s3fs-public/2026-05/2026%20Mayor%27s%20Action%20Plan_0.pdf). In a **stocktake**, the people responsible for a City strategy review progress together and identify decisions that need leadership attention.
 
 ## Ask for help with a decision
 
@@ -26,4 +26,4 @@ An agency can explain what happened, who is working on it, and when it will chec
 
 ## Mandate
 
-[Baltimore City Code, Article 1, § 61-4](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/61-4) sets the CitiStat Program’s duties for performance planning, meetings and reporting. It requires at least one CitiStat meeting each month with each [principal agency](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/61-1). Those meetings remain required alongside stocktakes and written updates.
+[Baltimore City Code, Article 1, § 61-4](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/61-4) sets the CitiStat Program’s duties for performance planning, meetings and reporting. It requires an annual schedule with at least one CitiStat meeting per month for each [principal agency](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/61-1). Those meetings remain required alongside stocktakes and written updates.

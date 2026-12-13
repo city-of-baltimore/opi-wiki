@@ -16,6 +16,6 @@ Review route completion, missed collections, street sweeping, equipment availabi
 
 ## Related work
 
-[Clean Stat](clean-stat.md) covers recurring neighborhood conditions that require coordinated action. [Baltimore 311](https://www.baltimorecity.gov/311services) handles individual requests.
+[Clean Stat](clean-stat.md) covers recurring neighborhood conditions that require coordinated action.
 
 [All Stat briefs](index.md) · [Preparing for a Stat](../index.md#new-to-citistat-start-here) · [Follow-up memo](../templates.md#template-3-follow-up-memo)

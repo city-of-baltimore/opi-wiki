@@ -1,16 +1,14 @@
 # Innovation Lab
 
-The [Innovation Lab](../../about-us/our-teams/innovation-lab/about-innovation-lab.md) works with agencies, residents, and frontline staff to design and improve City services.
+The [Innovation Lab](../../about-us/our-teams/innovation-lab/index.md) works with agencies, residents, and frontline staff to design and improve City services.
 
 ## What this service does
 
-The Lab helps agencies understand a problem from the perspective of people who experience it. Researchers, designers, and developers work with agency staff to map a process, develop ideas, build prototypes, and test changes. The result may be a simpler procedure, a redesigned service, or a digital product.
+The Lab helps agencies understand a problem from the perspective of people who experience it. The Lab works with agency staff and OPI’s [Civic Designer](../../about-us/our-teams/team-and-roles.md#data-governance-analytics) to map a process, develop ideas, build prototypes, and test changes. The result may be a simpler procedure, a redesigned service, or a digital product.
 
 The Lab leads [Tiger Teams](../../resources/reference/tiger-teams-playbook.md#when-to-use-a-tiger-team) for problems that need sustained investigation and testing. If agencies already know what to do and need help coordinating their next steps, [Performance](citywide-performance-management.md) can help.
 
 ## Where to ask for help { #ask-opi-about-a-service-problem }
-
-**Need City service?** Use [Baltimore 311](https://www.baltimorecity.gov/311services) to report a problem or check a request.
 
 **City agency staff** can email [opi@baltimorecity.gov](mailto:opi@baltimorecity.gov) or raise the issue through your agency’s CitiStat review. One recent example is enough to start.
 

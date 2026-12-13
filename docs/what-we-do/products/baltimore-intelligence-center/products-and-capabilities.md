@@ -1,33 +1,33 @@
-# Capabilities
+# BIC Projects and Capabilities
 
-{{ page_header(summary="The analytical and AI capabilities BIC can support through governed city data.") }}
+The [Baltimore Intelligence Center](index.md) brings together six areas of work. Some describe the data and design work that other projects depend on. Others explore specific ways City staff could use that work.
 
-## Product experiences
+## Neighborhood Intelligence { #city-services-intelligence }
 
-These are proposed uses of the [Baltimore Intelligence Center](index.md). Each depends on approved data, appropriate access, and a way for staff to check an answer.
+Neighborhood Intelligence aims to bring service requests, work activity, vacant properties and lots, and public safety indicators together on a map. Staff could look at conditions in one neighborhood and compare the dates and coverage of each source before drawing conclusions.
 
-### City Services Intelligence
+## StatGPT
 
-A situational view can combine trends, geography, and plain-language questions so an authorized user can explore city-service conditions from a citywide view to an appropriate local level. Answers remain grounded in governed data and shared definitions.
+StatGPT explores how a language model could help staff prepare for [CitiStat](../../programs/citistat/index.md). A staff member could ask, *What did we agree to at the last meeting, and what is still open?*
 
-### StatGPT
+The answer should point to the original commitment and any later update the staff member is allowed to see. If the record shows a deadline but no update, staff would need to check with the person responsible. A date alone cannot tell them whether the work is complete.
 
-A performance assistant can help authorized users find commitments, measures, and follow-ups in approved [CitiStat](../../programs/citistat/index.md) records. It is intended to make the performance record easier to search while preserving source references and access rules.
+## Code enforcement { #machine-learning-for-decision-support }
 
-### Machine learning for decision support
+This work examines whether a model could use property records, past inspections, notices, and citations to help a supervisor plan inspections. Past inspections show where the City has already looked. They can miss conditions in places that received less attention.
 
-Carefully evaluated analytical models can help teams compare scenarios and understand trade-offs for selected cross-agency problems. These uses require documented purpose, appropriate data, human review, and ongoing evaluation.
+A supervisor would review a recommendation alongside current conditions and decide where to send staff. [Responsible AI](../../programs/data-governance/index.md#responsible-ai) covers how to check for errors and uneven effects before relying on a model.
 
-## The capabilities behind them
+## Digital Twin
 
-Shared definitions keep measures consistent. The design connects related City records while preserving the source. Analytical tools could compare options, and plain-language search could show the evidence behind an answer.
+The Digital Twin work explores how imagery and laser measurements of physical features could help staff compare conditions over time. Streets, sidewalks, and trees are examples of features staff could examine alongside maintenance records.
 
-## What makes them trustworthy
+## Data Foundation
 
-Any tool built on this design would need to use approved data, respect access limits, and identify the source and definition behind an answer. Reviewers should be able to reproduce a result and identify the gaps. See [Data Governance](../../programs/data-governance/index.md).
+The [Baltimore City Data Platform](../baltimore-city-data-platform.md) supplies shared datasets and definitions. If two tools display the same measure, staff should be able to trace both figures to the source and see when each one was updated.
 
-## Read alongside
+## Design System
 
-- [Architecture](architecture-and-roadmap.md): the layers these capabilities run on.
-- [Data Governance](../../programs/data-governance/index.md): how uses are approved, governed, and reviewed.
-- [CitiStat](../../programs/citistat/index.md): the performance program a performance assistant can support.
+The design system brings together reusable components, interaction patterns, and accessibility guidance. A team building a new tool can start with familiar controls and test them with the people who will use it.
+
+See the [BIC architecture](architecture-and-roadmap.md) for how these pieces fit together.

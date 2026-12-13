@@ -163,5 +163,5 @@ A chart can be correct and still leave the decision unclear. Ask which choice th
 
 - [CitiStat Strategic Framework](strategic-framework.md)
 - [CitiStat Portfolio](portfolio/index.md)
-- [About Performance](../../../about-us/our-teams/performance/about-performance.md)
+- [Performance team](../../../about-us/our-teams/performance/index.md)
 - [How Work Moves Through OPI](../../../how-we-work/how-work-moves-through-opi.md)

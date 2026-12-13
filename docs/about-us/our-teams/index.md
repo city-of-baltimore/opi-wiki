@@ -2,13 +2,11 @@
 
 Four teams make up OPI. Together they run [our services](../../what-we-do/services/index.md), lead programs, and build products for the City.
 
-## Pages in this section
+See the [organization chart](org-structure.md) for reporting relationships or [Team and Roles](team-and-roles.md) for names, titles, and responsibilities.
+
+## The four teams
 
 {{ card_grid_from("about-us/our-teams/index.cards.yml") }}
-
-## How to read the team pages
-
-Each team describes its work, what it owns, and how it works with other teams and agencies. Use [Team and Roles](team-and-roles.md) for role descriptions and [Org Structure](../../how-we-work/organization/org-structure.md) for reporting relationships.
 
 ## How teams work together
 

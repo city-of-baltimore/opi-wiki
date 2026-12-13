@@ -7,8 +7,8 @@ a public source if you have one. If something is missing, describe the
 question you expected the page to answer.
 
 GitHub submissions are public. Leave out case details, personnel information,
-access instructions and internal files. Use [Baltimore 311](https://www.baltimorecity.gov/311services)
-for a service request and [accessibility help](accessibility.md) for a barrier on this site.
+access instructions and internal files. If you encounter a barrier on this site, see
+[accessibility help](accessibility.md).
 
 ## Three ways to contribute
 

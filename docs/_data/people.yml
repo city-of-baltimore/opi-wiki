@@ -14,8 +14,10 @@
 # Open (unfilled) City roles use the name "Open" so they show in the structure
 # without implying a current incumbent.
 #
-# A portfolio may add an optional "manager" when a team lead's staff report
-# through an intermediate manager rather than directly to the lead.
+# Staff report to the manager when present, otherwise to the lead. Where a
+# manager and lead both supervise people, direct_staff report to the lead.
+# In the Director's Office, executive_staff report to the Executive Director
+# alongside the Chief of Staff. The Lab lead reports to the Deputy CDO.
 #
 # The four primary_value descriptions are retained verbatim from the team summary
 # removed in commit ee27304. They are not currently rendered. Keep them unchanged
@@ -37,84 +39,88 @@ executive_director:
 portfolios:
   - key: directors-office
     primary_value: Keeps work prioritized, documented, communicated, and deliverable.
+    executive_staff:
+      - name: Roberto Herbruger
+        title: Senior Portfolio Manager
+        summary: Maintains OPI's Book of Business and tracks priorities, risks, and commitments across the office.
     lead:
       name: Rakeim Young
       title: Chief of Staff
-      summary: Leads AdminOps, officewide planning, governance, communications, and fiscal, human-resources, and facilities coordination.
+      summary: Leads AdminOps and coordinates the office calendar, communications, budget, staffing, and facilities.
     staff:
-      - name: Roberto Herbruger
-        title: Technical Program Manager
-        summary: Coordinates roadmaps, requirements, risks, testing, and delivery across OPI's products and projects.
-      - name: Mallory Screws
-        title: Project Manager
-        summary: Maintains delivery plans, coordinates dependencies, and keeps commitments, risks, and follow-up visible.
       - name: Audrey Randazzo
         title: Partnerships and Storytelling Lead
-        summary: Builds OPI's partnerships and turns the office's data and work into clear information, briefings, and accessible communications for residents and City leaders.
-      - name: Rashaad Tillery
-        title: CitiStat Inspector
-        summary: Inspects service delivery in the field to check reported results and surface issues the data doesn't show, and documents conditions on the ground.
+        summary: Builds partnerships and explains OPI's work to residents, agencies, and City leaders.
 
   - key: performance
     primary_value: Owns the performance method; translates priorities into measures, follow-up, and improvement.
     lead:
       name: Danny Heller
       title: Deputy Chief Performance Officer
-      summary: Leads monitoring of the Mayor's Action Plan implementation, agency performance plans, and CitiStat operations.
-    staff:
-      - name: Darren Lu
-        title: CitiStat Program Manager
-        summary: Manages the CitiStat method, session cycle, quality assurance, and analyst coaching.
-      - name: Open
+      summary: Leads monitoring of the Mayor's Action Plan, agency performance planning, and CitiStat operations.
+    direct_staff:
+      - name: Dr. Griffin Riddler
         title: Senior Performance Analyst
-        summary: Leads citywide performance measures, agency performance plans, and performance management products.
+        summary: Leads work on citywide performance measures, agency performance plans, and performance management tools.
+      - name: Ross Hackett
+        title: Senior CitiStat Analyst
+        summary: Analyzes agency performance, prepares CitiStat sessions, and tracks follow-up with agencies.
+      - name: Nelson Gomes Boronat
+        title: Senior CitiStat Analyst
+        summary: Analyzes agency performance, prepares CitiStat sessions, and tracks follow-up with agencies.
       - name: Ethan Buckborough
         title: CitiStat Analyst
-        summary: Analyzes agency performance, prepares decision-focused sessions, and tracks follow-through.
-      - name: Nelson Gomes
+        summary: Analyzes agency performance, prepares CitiStat sessions, and tracks follow-up with agencies.
+      - name: Open
         title: CitiStat Analyst
-        summary: Analyzes agency performance, prepares decision-focused sessions, and tracks follow-through.
-      - name: Ross Hackett
-        title: CitiStat Analyst
-        summary: Analyzes agency performance, prepares decision-focused sessions, and tracks follow-through.
-      - name: "Griffin Riddler, PhD"
-        title: CitiStat Analyst
-        summary: Analyzes agency performance, prepares decision-focused sessions, and tracks follow-through.
+        summary: Analyzes agency performance, prepares CitiStat sessions, and tracks follow-up with agencies.
+    manager:
+      name: Darren Lu
+      title: CitiStat Program Manager
+      summary: Manages the CitiStat session cycle, quality checks, analyst coaching, and field inspections.
+    staff:
+      - name: Rashaad Tillery
+        title: CitiStat Inspector
+        summary: Checks reported results against conditions in the field and documents what the data misses.
 
   - key: data-and-analytics
     primary_value: Builds trusted data infrastructure and decision-ready analytics; supports CitiStat, transparency, agency operations, and AI readiness.
     lead:
-      name: Open
+      name: Dr. Nichole Stewart
       title: Deputy Chief Data Officer
-      summary: Leads citywide data strategy, infrastructure, analytics, open data, governance, and responsible AI readiness.
+      summary: Oversees Data Governance & Analytics and the Innovation Lab, including shared data infrastructure, open data, and responsible AI.
+    direct_staff:
+      - name: Mallory Screws
+        title: Project Manager
+        summary: Maintains delivery plans, coordinates dependencies, and keeps commitments, risks, and follow-up visible.
     manager:
-      name: Open
+      name: Dr. Dylan Hayden
       title: Data Governance and Analytics Manager
-      summary: Leads the day-to-day data governance practice and manages the team's data engineering and applied data science work.
+      summary: Leads day-to-day data governance, engineering, applied data science, and civic design work.
     staff:
-      - name: Vera Choo
-        title: Applied Data Scientist
-        summary: Produces applied research, geospatial analysis, models, and decision-ready data products for City priorities.
       - name: Briya Bhakta
         title: Senior Data Engineer
         summary: Builds and maintains shared data models, ingestion pipelines, quality controls, and technical documentation.
+      - name: Open
+        title: Applied Data Scientist
+        summary: Produces applied research, geospatial analysis, models, and data products for City priorities.
+      - name: Selenea Gibson
+        title: Civic Designer
+        summary: Studies how people use services and turns findings into service maps, prototypes, and design recommendations.
 
   - key: innovation-lab
     primary_value: Turns service problems into designed, usable, testable solutions; coordinates handoff to data, engineering, agency, or BCIT partners.
     lead:
       name: Gabriel Watson
       title: Innovation Program Manager
-      summary: Leads service design, product discovery, prototyping, digital product development, delivery partnerships, and sustainment planning.
+      summary: Leads service design, prototyping, digital product development, and planning with partners for long-term support.
     staff:
       - name: Chiemeka Okeoma
-        title: Applied Data Scientist
+        title: Senior Applied Data Scientist
         summary: Uses analysis and rapid prototyping to help the Lab test solutions and turn evidence into usable products.
-      - name: Derek Thomas
-        title: Public Safety and Operations Analyst
-        summary: Supports public safety and operations projects with discovery, project coordination, process analysis, documentation, and implementation follow-through.
-      - name: Selenea Gibson
-        title: Civic Designer
-        summary: Conducts user research and turns findings into accessible journeys, service blueprints, prototypes, products, and recommendations.
+      - name: Open
+        title: Senior Full Stack Engineer
+        summary: Develops and maintains web applications and the interfaces that connect them to City data.
       - name: Xander Jake de los Santos
         title: Full Stack Engineer
-        summary: Builds accessible, secure web applications and APIs for open-data and operational data products.
+        summary: Builds accessible, secure web applications and APIs for open data and operational tools.

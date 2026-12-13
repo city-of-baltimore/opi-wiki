@@ -103,5 +103,5 @@ A request for help leaves the current commitment and review date with the existi
 ## Read alongside
 
 - [CitiStat Portfolio](portfolio/index.md)
-- [About Performance](../../../about-us/our-teams/performance/about-performance.md)
+- [Performance team](../../../about-us/our-teams/performance/index.md)
 - [Glossary of OPI Terms](../../../resources/reference/glossary.md)

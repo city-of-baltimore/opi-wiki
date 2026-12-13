@@ -3,7 +3,6 @@ template: home.html
 hero_title: OPI Foundations
 hero_eyebrow: Mayor's Office of Performance and Innovation
 hero_summary: "Who we are, what we do, and how we work with Baltimore agencies and residents to improve City services."
-service_link: "Report or check a request with Baltimore 311"
 ---
 
 ## Start here
@@ -29,7 +28,7 @@ An agency can bring a question directly to OPI or raise it through [CitiStat](wh
 
 ## Working at OPI
 
-Find the [Staff Guide](how-we-work/handbook/index.md), look up [a role](about-us/our-teams/team-and-roles.md), see [reporting relationships](how-we-work/organization/org-structure.md), or [check a term](resources/reference/glossary.md).
+Find the [Staff Guide](how-we-work/handbook/index.md), look up [a role](about-us/our-teams/team-and-roles.md), see [reporting relationships](about-us/our-teams/org-structure.md), or [check a term](resources/reference/glossary.md).
 
 ## How this site works
 

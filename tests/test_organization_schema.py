@@ -275,16 +275,21 @@ def test_portfolio_manager_is_optional_and_parsed() -> None:
     data_and_analytics = by_key["data-and-analytics"]
     assert data_and_analytics.manager is not None
     assert data_and_analytics.manager.title == "Data Governance and Analytics Manager"
-    assert data_and_analytics.manager.is_vacant
+    assert data_and_analytics.manager.name == "Dr. Dylan Hayden"
     assert data_and_analytics.people == (
         data_and_analytics.lead,
+        *data_and_analytics.direct_staff,
         data_and_analytics.manager,
         *data_and_analytics.staff,
     )
 
     directors_office = by_key["directors-office"]
     assert directors_office.manager is None
-    assert directors_office.people == (directors_office.lead, *directors_office.staff)
+    assert directors_office.people == (
+        *directors_office.executive_staff,
+        directors_office.lead,
+        *directors_office.staff,
+    )
 
 
 @pytest.mark.parametrize(
@@ -312,4 +317,37 @@ def test_portfolio_manager_is_held_to_the_person_contract(
         ValueError,
         match=rf"_data/people.yml.portfolios\[0\].manager: {expected_message}",
     ):
+        fixtures.load_organization_fixture(tmp_path, data)
+
+
+@pytest.mark.parametrize(("index", "field"), [(0, "executive_staff"), (1, "direct_staff")])
+def test_direct_reports_are_held_to_the_person_contract(
+    tmp_path: Path, index: int, field: str
+) -> None:
+    """Each reporting group must reject forbidden fields and invalid lists."""
+
+    data = fixtures.raw_organization_data()
+    data["portfolios"][index][field][0]["classification"] = "private"
+    with pytest.raises(ValueError, match="unsupported fields: classification"):
+        fixtures.load_organization_fixture(tmp_path, data)
+    data["portfolios"][index][field] = "not a list"
+    with pytest.raises(ValueError, match=rf"{field}: must be a list"):
+        fixtures.load_organization_fixture(tmp_path, data)
+
+
+@pytest.mark.parametrize(
+    ("index", "field", "message"),
+    [
+        (2, "executive_staff", "only allowed in directors-office"),
+        (3, "direct_staff", "requires a manager"),
+    ],
+)
+def test_direct_reports_require_an_unambiguous_supervisor(
+    tmp_path: Path, index: int, field: str, message: str
+) -> None:
+    """A misplaced group cannot silently change a reporting relationship."""
+
+    data = fixtures.raw_organization_data()
+    data["portfolios"][index][field] = data["portfolios"][index]["staff"]
+    with pytest.raises(ValueError, match=message):
         fixtures.load_organization_fixture(tmp_path, data)
