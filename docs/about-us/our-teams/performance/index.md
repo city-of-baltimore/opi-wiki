@@ -37,7 +37,7 @@ When the next step depends on another department, Performance helps the agencies
 
 ## How the team partners across OPI
 
-[Data Governance & Analytics](../data-and-analytics/index.md) helps with disputed measures and shared data. The [Innovation Lab](../innovation-lab/index.md) leads in-depth investigation, service redesign, and Tiger Teams. The [Director’s Office](../directors-office/index.md) helps resolve competing priorities and supports executive briefings.
+[Data & Analytics](../data-and-analytics/index.md) helps with disputed measures and shared data. The [Innovation Lab](../innovation-lab/index.md) leads in-depth investigation, service redesign, and Tiger Teams. The [Director’s Office](../directors-office/index.md) helps resolve competing priorities and supports executive briefings.
 
 ## What success looks like
 

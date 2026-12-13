@@ -27,7 +27,7 @@ _PORTFOLIO_LABELS = MappingProxyType(
     {
         "directors-office": "Director's Office",
         "performance": "Performance",
-        "data-and-analytics": "Data Governance & Analytics",
+        "data-and-analytics": "Data & Analytics",
         "innovation-lab": "Innovation Lab",
     }
 )

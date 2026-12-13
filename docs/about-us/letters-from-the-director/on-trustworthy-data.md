@@ -64,4 +64,4 @@ Mayor’s Office of Performance and Innovation
 
 **[Data Governance Framework](../our-teams/data-and-analytics/data-governance-framework.md):** *roles, standards, and decision rights for data stewardship.*
 
-[Data Governance & Analytics](../our-teams/data-and-analytics/index.md) explains how the team works with agencies to check and share data.
+[Data & Analytics](../our-teams/data-and-analytics/index.md) explains how the team works with agencies to check and share data.

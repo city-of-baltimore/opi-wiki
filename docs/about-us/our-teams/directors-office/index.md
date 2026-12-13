@@ -15,7 +15,7 @@ Chief of Staff {{ role_holder("Chief of Staff") }} leads [OPI Administration and
 AdminOps keeps OPI running. A small office doing citywide work still has to
 coordinate requests, manage resources and records, and explain the work to
 leadership, the City Council, partners, and residents. AdminOps does that so the
-Performance, Data Governance & Analytics, and Innovation Lab teams can focus on their work.
+Performance, Data & Analytics, and Innovation Lab teams can focus on their work.
 
 Staff turn to AdminOps for help with the budget, purchases, hiring and onboarding, facilities, records, and office guidance.
 
@@ -44,7 +44,7 @@ See [what to bring for a public update or partnership](../../../what-we-do/servi
 ## What other teams own
 
 - [Performance](../performance/index.md) helps agencies develop performance plans and leads CitiStat preparation and follow-up.
-- [Data Governance & Analytics](../data-and-analytics/index.md) works with agencies on shared measures, analysis, and publication.
+- [Data & Analytics](../data-and-analytics/index.md) works with agencies on shared measures, analysis, and publication.
 - The [Innovation Lab](../innovation-lab/index.md) leads service design, product development, and Tiger Teams.
 - City agencies make operational decisions and administer the City systems they oversee.
 

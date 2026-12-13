@@ -18,7 +18,7 @@ You can bring us the question even if you’re unsure which team can help.
 | --- | --- |
 | You’re writing an agency performance plan and need a measure for a service goal. | [Performance](services/citywide-performance-management.md#agency-performance-planning) can help define the measure, the target, and how to track results. |
 | Two departments know the next steps but disagree on who goes first. | [Performance](services/citywide-performance-management.md) can bring them together to agree on responsibilities and dates. |
-| The totals in your report and a dashboard differ. | [Data Governance & Analytics](services/citywide-data-and-analytics.md) can compare definitions and records with the agency that supplies the data. |
+| The totals in your report and a dashboard differ. | [Data & Analytics](services/citywide-data-and-analytics.md) can compare definitions and records with the agency that supplies the data. |
 | Residents or frontline staff report a recurring problem with a service. | The [Innovation Lab](services/innovation-lab.md) can observe the process and test a change with the people involved. |
 
 Your agency keeps responsibility for the service. A request starts a conversation.

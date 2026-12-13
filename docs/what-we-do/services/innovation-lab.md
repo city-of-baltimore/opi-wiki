@@ -4,7 +4,7 @@ The [Innovation Lab](../../about-us/our-teams/innovation-lab/index.md) works wit
 
 ## What this service does
 
-The Lab helps agencies understand a problem from the perspective of people who experience it. The Lab works with agency staff and OPI’s [Civic Designer](../../about-us/our-teams/team-and-roles.md#data-governance-analytics) to map a process, develop ideas, build prototypes, and test changes. The result may be a simpler procedure, a redesigned service, or a digital product.
+The Lab helps agencies understand a problem from the perspective of people who experience it. The Lab works with agency staff and OPI’s [Civic Designer](../../about-us/our-teams/team-and-roles.md#data-and-analytics) to map a process, develop ideas, build prototypes, and test changes. The result may be a simpler procedure, a redesigned service, or a digital product.
 
 The Lab leads [Tiger Teams](../../resources/reference/tiger-teams-playbook.md#when-to-use-a-tiger-team) for problems that need sustained investigation and testing. If agencies already know what to do and need help coordinating their next steps, [Performance](citywide-performance-management.md) can help.
 

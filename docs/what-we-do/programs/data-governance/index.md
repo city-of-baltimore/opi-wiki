@@ -5,7 +5,7 @@ search:
 
 # Data Governance
 
-Data governance helps City staff decide what a record means, when they can rely on it and who may use it. The agency that collected the data explains the work behind it. [Data Governance & Analytics](../../../about-us/our-teams/data-and-analytics/index.md) helps the agency document definitions, check quality and review how to share the information.
+Data governance helps City staff decide what a record means, when they can rely on it and who may use it. The agency that collected the data explains the work behind it. [Data & Analytics](../../../about-us/our-teams/data-and-analytics/index.md) helps the agency document definitions, check quality and review how to share the information.
 
 ## What the program covers
 

@@ -248,7 +248,7 @@ as Innovation Lab does as both a team and a service.
 
 | Type | Meaning | Current members |
 | --- | --- | --- |
-| Team | A group with staff and budget | Director's Office, Performance, Data Governance & Analytics, Innovation Lab |
+| Team | A group with staff and budget | Director's Office, Performance, Data & Analytics, Innovation Lab |
 | Service | What OPI delivers | CitiStat and Performance Management, Citywide Data and Analytics, Innovation Lab, OPI Administration and Operations |
 | Program | Ongoing work that may span teams | CitiStat, Baltimore Intelligence Center, Data Governance, Open Data, Citywide Data Network |
 | Product | A tool, platform, or resource OPI builds or supports | Baltimore City Data Platform, Baltimore City Performance Portal, Baltimore 311 Explorer, Neighborhood Intelligence (in development), Digital Twin (in development) |

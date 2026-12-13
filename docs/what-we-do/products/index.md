@@ -18,6 +18,6 @@ OPI is developing these products through the [Baltimore Intelligence Center](../
 
 ## Who builds and supports products?
 
-The [Innovation Lab](../../about-us/our-teams/innovation-lab/index.md) helps design and build tools around the people who use them. [Data Governance & Analytics](../../about-us/our-teams/data-and-analytics/index.md) works with agencies to check the records, definitions and permissions behind those tools.
+The [Innovation Lab](../../about-us/our-teams/innovation-lab/index.md) helps design and build tools around the people who use them. [Data & Analytics](../../about-us/our-teams/data-and-analytics/index.md) works with agencies to check the records, definitions and permissions behind those tools.
 
 For guidance on assessing a proposed use of artificial intelligence, see [Responsible AI](../programs/data-governance/index.md#responsible-ai).

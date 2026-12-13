@@ -6,7 +6,7 @@
 
 Where do people get stuck? A request can sit for days if two offices each expect the other to act. Before building a new screen, find out whether agreeing on who acts next would solve the problem.
 
-The Innovation Lab leads this work with agencies, Data Governance & Analytics, BCIT and AdminOps. Any City team can use the method for a resident portal, a field collection tool, a staff application or a dashboard that helps staff act on a case.
+The Innovation Lab leads this work with agencies, Data & Analytics, BCIT and AdminOps. Any City team can use the method for a resident portal, a field collection tool, a staff application or a dashboard that helps staff act on a case.
 
 ## The work, phase by phase
 
@@ -64,7 +64,7 @@ Reports, playbooks, and briefs need writing, fact-checking, editorial review, ac
 | Innovation Lab | Leads discovery, design, prototyping, and testing with users. |
 | Product owner | Sets priorities for the product and recommends whether to release it. |
 | Agency sponsor | Confirms who will use and support the product. The agency decides whether to adopt the change. |
-| Data Governance & Analytics | Prepares shared datasets and reviews definitions, quality, and appropriate use. The source agency corrects its records. |
+| Data & Analytics | Prepares shared datasets and reviews definitions, quality, and appropriate use. The source agency corrects its records. |
 | BCIT | Advises on City technology requirements and reviews infrastructure, identity, and security within its authority. |
 | AdminOps | Coordinates [public updates and partner communications](../directors-office/index.md#communications-and-partnerships) with the teams responsible for the facts. |
 

@@ -4,7 +4,7 @@ The Innovation Lab is Baltimore's in-house civic innovation team. It works acros
 
 The Lab adds research, design, and technical capacity to agency teams. People who use and deliver the service help shape the work from the beginning. The agency decides what to adopt and how to run it.
 
-Innovation Program Manager {{ role_holder("Innovation Program Manager") }} leads the Lab and reports to the Deputy Chief Data Officer. The Lab works with OPI’s Civic Designer, who is part of [Data Governance & Analytics](../data-and-analytics/index.md).
+Innovation Program Manager {{ role_holder("Innovation Program Manager") }} leads the Lab and reports to the Deputy Chief Data Officer. The Lab works with OPI’s Civic Designer, who is part of [Data & Analytics](../data-and-analytics/index.md).
 
 [Lab staff and roles](../team-and-roles.md#innovation-lab) · [Organization chart](../org-structure.md)
 
@@ -31,7 +31,7 @@ The Lab recommends a scope with the agency and sponsor. The Executive Director d
 
 ## How the Lab partners across OPI
 
-[Performance](../performance/index.md) helps agencies coordinate commitments and review results. [Data Governance & Analytics](../data-and-analytics/index.md) works with the source agency on definitions, access, and quality. For partner outreach, website updates, or public announcements, the Lab works with [AdminOps](../directors-office/index.md#communications-and-partnerships).
+[Performance](../performance/index.md) helps agencies coordinate commitments and review results. [Data & Analytics](../data-and-analytics/index.md) works with the source agency on definitions, access, and quality. For partner outreach, website updates, or public announcements, the Lab works with [AdminOps](../directors-office/index.md#communications-and-partnerships).
 
 ## What success looks like
 

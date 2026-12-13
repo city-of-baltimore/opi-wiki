@@ -15,7 +15,7 @@ Looking for an agency’s goals, measures, or targets? See its [published perfor
 
 An analyst and agency staff review the last meeting’s decisions, clarify who is responsible for each follow-up, and agree on dates. They check the records together, identify questions for field staff, and prepare the next discussion. A site visit can help explain what the numbers leave out.
 
-If two reports disagree, Data Governance & Analytics can help check definitions and source records. Performance can coordinate work across departments. The Innovation Lab can help investigate and test a change to the service.
+If two reports disagree, Data & Analytics can help check definitions and source records. Performance can coordinate work across departments. The Innovation Lab can help investigate and test a change to the service.
 
 ## New to CitiStat? Start here
 

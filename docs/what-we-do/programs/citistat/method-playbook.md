@@ -145,7 +145,7 @@ Use the [weekly report outline](templates.md#template-5-weekly-status-report) to
 The analyst records the obstacle and the decision needed. The Deputy Chief Performance Officer can help take the issue to the chair or another authorized official. Choose the next step according to what is holding up the work.
 
 - If agencies know the steps but need to agree on their order, Performance can coordinate them and track the commitments.
-- If figures disagree, ask Data Governance & Analytics to work with the source agency on the definition or calculation.
+- If figures disagree, ask Data & Analytics to work with the source agency on the definition or calculation.
 - If the process needs investigation, redesign or intensive implementation support, discuss the scope with the [Innovation Lab](../../services/innovation-lab.md). A [Tiger Team](../../../resources/reference/tiger-teams-playbook.md) is one possible response.
 - If a policy or resource decision is needed, prepare the options for the official with authority to choose.
 

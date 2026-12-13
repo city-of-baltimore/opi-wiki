@@ -1,6 +1,6 @@
 # Baltimore City Data Platform
 
-The Baltimore City Data Platform gives City teams a common place to prepare and share data. The [Data Governance & Analytics team](../../about-us/our-teams/data-and-analytics/index.md) runs the platform and works with the agencies that maintain the source records.
+The Baltimore City Data Platform gives City teams a common place to prepare and share data. The [Data & Analytics team](../../about-us/our-teams/data-and-analytics/index.md) runs the platform and works with the agencies that maintain the source records.
 
 ## What agencies can reuse
 

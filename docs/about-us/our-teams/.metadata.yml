@@ -2,7 +2,7 @@ defaults:
   owner: Executive Director and Chief Data Officer
   last_reviewed: 2026-12-13
   next_review: 2027-01-31
-  change_log: Clarified how Data Governance & Analytics supports the Baltimore Intelligence Center program.
+  change_log: Restored the Data & Analytics team name and clarified its role in the Baltimore Intelligence Center program.
 
 pages:
   org-structure.md:

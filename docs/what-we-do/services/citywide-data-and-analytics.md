@@ -1,6 +1,6 @@
 # Citywide Data and Analytics
 
-The [Data Governance & Analytics team](../../about-us/our-teams/data-and-analytics/index.md) helps City agencies turn the information they collect into reliable measures, shared datasets, maps, and analysis.
+The [Data & Analytics team](../../about-us/our-teams/data-and-analytics/index.md) helps City agencies turn the information they collect into reliable measures, shared datasets, maps, and analysis.
 
 ## What this service does
 

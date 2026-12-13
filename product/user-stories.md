@@ -157,7 +157,7 @@ Current state: **Available now.**
 
 Acceptance criteria:
 
-1. The reader can follow the roles of CitiStat, Data and Analytics, Innovation
+1. The reader can follow the roles of CitiStat, Data & Analytics, Innovation
    Lab, Cross-Agency Delivery, and AdminOps while seeing that not every problem
    uses every service.
 2. Decision rules distinguish a Stat, data-quality work, product discovery,

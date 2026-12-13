@@ -141,19 +141,25 @@ def test_complete_or_unrelated_theory_of_change_pages_pass() -> None:
     assert check_toc_sections(DOCS / "ordinary.md", "# Ordinary\n") == []
 
 
-def test_glossary_taxonomy_rejects_verified_stale_classifications() -> None:
+@pytest.mark.parametrize(
+    ("team", "title"),
+    [
+        ("Data and Analytics", "Technical Program Manager"),
+        ("Data and Analytics", "Senior Portfolio Manager"),
+        ("Data & Analytics", "Senior Portfolio Manager"),
+        ("Data &amp; Analytics", "Senior Portfolio Manager"),
+    ],
+)
+def test_glossary_taxonomy_rejects_verified_stale_classifications(team: str, title: str) -> None:
     """Known team/service and role-placement contradictions must not return."""
 
     glossary = DOCS / "resources" / "reference" / "glossary.md"
-    text = (
-        "**Data and Analytics.** OPI’s service for analytics.\n"
-        "| **TPM** | Technical Program Manager (a Data and Analytics role) |\n"
-    )
+    text = f"**{team}.** OPI’s service for analytics.\n| **Role** | {title} (a {team} role) |\n"
 
     issues = check_glossary_taxonomy(glossary, text)
 
     assert len(issues) == 2
-    assert "Data and Analytics is a team" in issues[0]
+    assert "Data & Analytics is a team" in issues[0]
     assert "Senior Portfolio Manager is the current Director's Office role" in issues[1]
 
 
@@ -162,7 +168,7 @@ def test_glossary_taxonomy_accepts_canonical_language_and_other_pages() -> None:
 
     glossary = DOCS / "resources" / "reference" / "glossary.md"
     canonical = (
-        "**Data and Analytics.** OPI’s team that delivers the Citywide Data and "
+        "**Data & Analytics.** OPI’s team that delivers the Citywide Data and "
         "Analytics service.\n"
         "| **SPM** | Senior Portfolio Manager (a Director's Office role) |\n"
     )

@@ -6,7 +6,7 @@ Through the [Baltimore Intelligence Center](index.md) program, OPI works with ag
 
 ## Baltimore City Data Platform { #the-layered-architecture }
 
-OPI’s Data Governance & Analytics team runs the [Baltimore City Data Platform](../../products/baltimore-city-data-platform.md) and works with agencies to expand it. Staff check approved datasets, document their sources and agree on what each measure counts.
+OPI’s Data & Analytics team runs the [Baltimore City Data Platform](../../products/baltimore-city-data-platform.md) and works with agencies to expand it. Staff check approved datasets, document their sources and agree on what each measure counts.
 
 For example, a map and an agency report might both show how long it takes to complete a job. When they use the same starting point, completion date and calculation, staff can compare results across places and time periods.
 

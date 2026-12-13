@@ -36,7 +36,7 @@ NAV_TITLE_EXPECTATIONS = {
     REPO_ROOT / "docs/about-us/our-teams/directors-office/.pages": "Director's Office",
     REPO_ROOT / "docs/about-us/our-teams/performance/.pages": "Performance",
     REPO_ROOT / "docs/about-us/our-teams/innovation-lab/.pages": "Innovation Lab",
-    REPO_ROOT / "docs/about-us/our-teams/data-and-analytics/.pages": "Data Governance & Analytics",
+    REPO_ROOT / "docs/about-us/our-teams/data-and-analytics/.pages": "Data & Analytics",
     REPO_ROOT / "docs/what-we-do/.pages": "What We Do",
     REPO_ROOT / "docs/what-we-do/services/.pages": "Services",
     REPO_ROOT / "docs/what-we-do/programs/.pages": "Programs",

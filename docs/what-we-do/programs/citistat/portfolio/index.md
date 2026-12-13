@@ -44,7 +44,7 @@ Check what needs another discussion. The [Method Playbook](../method-playbook.md
 | --- | --- |
 | An agency can act within its existing authority. | Ask the responsible manager to decide and check the result. |
 | Agencies need help coordinating known steps or following commitments. | Ask Performance to bring them together and agree on the next review. |
-| Definitions, quality or access are in dispute. | Work with the source agency and [Data Governance & Analytics](../../../../about-us/our-teams/data-and-analytics/index.md). |
+| Definitions, quality or access are in dispute. | Work with the source agency and [Data & Analytics](../../../../about-us/our-teams/data-and-analytics/index.md). |
 | Staff and residents encounter a recurring difficulty that needs investigation or testing. | Discuss the work with the [Innovation Lab](../../../services/innovation-lab.md). A [Tiger Team](../../../../resources/reference/tiger-teams-playbook.md) may be appropriate for intensive work. |
 | A decision about policy, funding or the future of a product is needed. | Bring options and consequences to the person with the authority to decide. |
 

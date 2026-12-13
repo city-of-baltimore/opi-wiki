@@ -20,7 +20,7 @@ OPI uses eight principles to guide decisions about City data.
 | Role | Responsibility |
 | --- | --- |
 | Source agency | Explains how records are created, checks accuracy, and handles corrections at the source. |
-| Data Governance & Analytics | Works with agencies on standards, shared definitions, quality checks, documentation, and appropriate reuse. |
+| Data & Analytics | Works with agencies on standards, shared definitions, quality checks, documentation, and appropriate reuse. |
 | Agency open data coordinator | Coordinates the agency’s participation in the Open Data Program. |
 | Technology, privacy, legal, and records staff | Review questions within their areas, including access, retention, and restrictions on sharing. |
 | Staff using the data | Confirm the intended use, check limits, and report errors to the responsible team. |
@@ -44,7 +44,7 @@ A **key performance indicator (KPI) dictionary** gives people using a measure on
 
 ## Find the source and check the count
 
-Compare a figure with the source agency’s records. Confirm what each row represents and check how the calculation treats duplicate records and corrections. Document the steps and date of the last update so another analyst can repeat the calculation. [Data Governance & Analytics](index.md) can help trace a difference between two reports.
+Compare a figure with the source agency’s records. Confirm what each row represents and check how the calculation treats duplicate records and corrections. Document the steps and date of the last update so another analyst can repeat the calculation. [Data & Analytics](index.md) can help trace a difference between two reports.
 
 For a map, check how many records lack a usable location. Explain where those gaps could affect a comparison between neighborhoods.
 

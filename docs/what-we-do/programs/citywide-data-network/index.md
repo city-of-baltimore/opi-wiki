@@ -11,4 +11,4 @@ The Citywide Data Network connects data staff across Baltimore agencies with civ
 
 ## Getting started
 
-[Data Governance & Analytics](../../../about-us/our-teams/data-and-analytics/index.md) supports the Network. Agency staff can [contact OPI](../../how-to-engage-opi.md) with a question or something they want to share. For public datasets, start with [Open Baltimore](../open-data/index.md).
+[Data & Analytics](../../../about-us/our-teams/data-and-analytics/index.md) supports the Network. Agency staff can [contact OPI](../../how-to-engage-opi.md) with a question or something they want to share. For public datasets, start with [Open Baltimore](../open-data/index.md).

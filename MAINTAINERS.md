@@ -197,7 +197,7 @@ mapping in mind when locating content, and keep the `.pages` title, the
 | `about-us/our-teams/` | Our Teams | The four team pages live under About Us. |
 | `about-us/our-teams/directors-office/` | Director's Office | The team that delivers the **AdminOps** operations and communications service. |
 | `about-us/our-teams/performance/` | Performance | The team that delivers **CitiStat and Performance Management**; the **CitiStat** program itself lives in `what-we-do/programs/citistat/`. |
-| `about-us/our-teams/data-and-analytics/` | Data Governance & Analytics | The team that delivers **Citywide Data and Analytics**. |
+| `about-us/our-teams/data-and-analytics/` | Data & Analytics | The team that delivers **Citywide Data and Analytics**. |
 | `about-us/our-teams/innovation-lab/` | Innovation Lab | Both a team and a service; the products it builds live in `what-we-do/products/`. |
 | `about-us/our-teams/org-structure.md` and `team-and-roles.md` | Organization Chart and Team and Roles | Both views use `docs/_data/people.yml`. Each team’s introduction lives on its landing page. |
 | `what-we-do/` | What We Do | OPI's services, programs, and products. |
@@ -245,7 +245,7 @@ silently reclassify one as another.
 
 | Type | What it is | Members | Lives under |
 |---|---|---|---|
-| **Teams** | Groups with staff and budget (also called portfolios) | Director's Office, Performance, Data Governance & Analytics, Innovation Lab | `about-us/our-teams/` |
+| **Teams** | Groups with staff and budget (also called portfolios) | Director's Office, Performance, Data & Analytics, Innovation Lab | `about-us/our-teams/` |
 | **Services** | What OPI delivers for the City | CitiStat and Performance Management, Citywide Data and Analytics, Innovation Lab, OPI Administration and Operations | `what-we-do/services/` |
 | **Programs** | Ongoing work that may span teams | CitiStat, Baltimore Intelligence Center, Data Governance, Open Data, Citywide Data Network | `what-we-do/programs/` |
 | **Products** | Tools and platforms OPI builds | Baltimore City Data Platform, Baltimore City Performance Portal, Baltimore 311 Explorer, plus Neighborhood Intelligence and the Digital Twin in development | `what-we-do/products/` |

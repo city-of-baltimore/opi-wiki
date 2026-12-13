@@ -1,10 +1,10 @@
-# Data Governance & Analytics
+# Data & Analytics { #data-and-analytics }
 
-OPI’s Data Governance & Analytics team works with agencies to prepare shared datasets, build maps and publish information people can use. When two reports give different answers about the same service, the team helps trace the difference. The agency that maintains the original record corrects it when something is wrong.
+OPI’s Data & Analytics team works with agencies to prepare shared datasets, build maps and publish information people can use. When two reports give different answers about the same service, the team helps trace the difference. The agency that maintains the original record corrects it when something is wrong.
 
 Deputy Chief Data Officer {{ role_holder("Deputy Chief Data Officer") }} oversees the team and the [Innovation Lab](../innovation-lab/index.md). The Project Manager and both teams’ managers report to the Deputy Chief Data Officer.
 
-[Data staff and roles](../team-and-roles.md#data-governance-analytics) · [Organization chart](../org-structure.md)
+[Data staff and roles](../team-and-roles.md#data-and-analytics) · [Organization chart](../org-structure.md)
 
 ## The Data Platform and the Baltimore Intelligence Center
 
@@ -14,7 +14,7 @@ Engineers check incoming records for errors and document how the data change. Th
 
 ## Artificial intelligence and machine learning
 
-An agency considering an AI tool needs to know where it could help and what an error would cost. Data Governance & Analytics helps staff evaluate the data, compare the proposed tool with the way the work is done today, and check who could be affected by a mistake.
+An agency considering an AI tool needs to know where it could help and what an error would cost. Data & Analytics helps staff evaluate the data, compare the proposed tool with the way the work is done today, and check who could be affected by a mistake.
 
 For a draft summary, a reviewer can check each claim against the published source. For a prediction, the team can compare it with known outcomes and look for patterns in the errors. The person responsible for the decision needs a way to question the result and act on better information.
 
@@ -37,7 +37,7 @@ One building can have several inspections. If two reports disagree, first check 
 
 ## How the team partners across OPI
 
-[Performance](../performance/index.md) and agency staff identify the decision a measure needs to inform. The [Innovation Lab](../innovation-lab/index.md) designs the tools staff and residents use. Data Governance & Analytics works with both teams to define the data those tools need and test the results against the source.
+[Performance](../performance/index.md) and agency staff identify the decision a measure needs to inform. The [Innovation Lab](../innovation-lab/index.md) designs the tools staff and residents use. Data & Analytics works with both teams to define the data those tools need and test the results against the source.
 
 ## What success looks like
 

@@ -34,8 +34,8 @@ TOC_REQUIRED = (
 
 GLOSSARY_DRIFT_PATTERNS = (
     (
-        re.compile(r"\*\*Data and Analytics\.\*\*\s+OPI[’']s service\b", re.IGNORECASE),
-        "Data and Analytics is a team; name Citywide Data and Analytics as the service.",
+        re.compile(r"\*\*Data (?:and|&|&amp;) Analytics\.\*\*\s+OPI[’']s service\b", re.IGNORECASE),
+        "Data & Analytics is a team. The service is Citywide Data and Analytics.",
     ),
     (
         re.compile(r"\*\*Performance\.\*\*\s+OPI[’']s service\b", re.IGNORECASE),
@@ -68,7 +68,7 @@ GLOSSARY_DRIFT_PATTERNS = (
     (
         re.compile(
             r"\bTechnical Program Manager\b|"
-            r"\bSenior Portfolio Manager \(a Data and Analytics role\)",
+            r"\bSenior Portfolio Manager \(a Data (?:and|&|&amp;) Analytics role\)",
             re.IGNORECASE,
         ),
         "The Senior Portfolio Manager is the current Director's Office role.",

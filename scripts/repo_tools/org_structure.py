@@ -112,7 +112,8 @@ def _render_team_roles(structure: OrgStructure) -> str:
             )
         lines.extend(
             [
-                f"## {render_inert_markdown_text(team.label)}",
+                # Keep directory bookmarks stable when a team's display name changes.
+                f"## {render_inert_markdown_text(team.label)} {{ #{team.key} }}",
                 "",
                 "| Name | Title | Reports to | What the role does |",
                 "| --- | --- | --- | --- |",

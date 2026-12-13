@@ -64,11 +64,9 @@ An agency might ask which team runs CitiStat, which service to request or which 
 
 ### D
 
-**Data and Analytics.** Earlier name for the [Data Governance & Analytics team](../../about-us/our-teams/data-and-analytics/index.md).
+**Data & Analytics.** The [OPI team](../../about-us/our-teams/data-and-analytics/index.md) that prepares shared data with agencies, investigates differences between reports, and runs Open Baltimore. Agencies correct their own source records.
 
 **Data-driven officer (DDO).** The person who manages a principal agency’s CitiStat process and reports directly to its head under [City Code § 61-5](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/61-5).
-
-**Data Governance & Analytics.** The [OPI team](../../about-us/our-teams/data-and-analytics/index.md) that prepares shared data with agencies, investigates differences between reports, and runs Open Baltimore. Agencies correct their own source records.
 
 **Debrief.** A [conversation after a meeting](../../what-we-do/programs/citistat/templates.md#debrief-agenda) to check what participants agreed to and what needs further discussion.
 
@@ -78,7 +76,7 @@ An agency might ask which team runs CitiStat, which service to request or which 
 
 **Delivery review.** A discussion of progress, obstacles and the decisions needed to [complete shared work](../../how-we-work/how-work-moves-through-opi.md#working-across-agencies).
 
-**Deputy Chief Data Officer.** Oversees [Data Governance & Analytics](../../about-us/our-teams/data-and-analytics/index.md) and the [Innovation Lab](../../about-us/our-teams/innovation-lab/index.md).
+**Deputy Chief Data Officer.** Oversees [Data & Analytics](../../about-us/our-teams/data-and-analytics/index.md) and the [Innovation Lab](../../about-us/our-teams/innovation-lab/index.md).
 
 **Deputy Chief Performance Officer.** Leads [Performance](../../about-us/our-teams/performance/index.md) and guides day-to-day CitiStat work.
 
@@ -184,7 +182,7 @@ An agency might ask which team runs CitiStat, which service to request or which 
 
 ### T
 
-**Team.** A group of people who work together. [OPI’s teams](../../about-us/our-teams/index.md) are the Director’s Office, Performance, Data Governance & Analytics and Innovation Lab.
+**Team.** A group of people who work together. [OPI’s teams](../../about-us/our-teams/index.md) are the Director’s Office, Performance, Data & Analytics and Innovation Lab.
 
 **Tiger Team.** A [temporary group led by the Innovation Lab](tiger-teams-playbook.md#when-to-use-a-tiger-team) that investigates a service problem with an agency, tests changes and helps put them into practice.
 

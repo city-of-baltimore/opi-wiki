@@ -82,7 +82,7 @@ def test_team_roles_table_lists_people_with_role_summaries() -> None:
 
     assert roles.startswith("## Director's Office")
     assert roles.count("## ") == 4
-    assert "## Data Governance &amp; Analytics" in roles
+    assert "## Data &amp; Analytics { #data-and-analytics }" in roles
     assert "## Innovation Lab" in roles
     assert (
         f"| {render_inert_markdown_text('Dartanion Swift-Williams')} "
