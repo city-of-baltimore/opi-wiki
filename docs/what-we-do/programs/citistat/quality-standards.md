@@ -6,7 +6,11 @@
 
 Start with the decision the analysis will inform. A work order can have separate dates for issue, assignment, and completion. Choose the date that answers the question and label it clearly.
 
-Identify the analyst responsible for the work and an independent reviewer who did not prepare it. Agree with the CitiStat Program Manager on the checks and who will clear the materials for distribution. Keep the review with the working records in the designated City system.
+Identify the analyst responsible for the work and an independent reviewer who did not prepare it. Agree on the checks with the CitiStat Program Manager. Keep the review with the working records in the designated City system.
+
+### Who approves CitiStat materials?
+
+Both the Deputy Chief Performance Officer and OPI’s Executive Director must approve CitiStat materials before distribution. This includes pre-meeting memos, slides and follow-up memos.
 
 ## Code and data QC
 
@@ -46,6 +50,7 @@ Before circulating the [pre-meeting memo](templates.md#template-1-pre-meeting-me
 - Have the analyst and reviewer checked the calculations, charts and any late changes?
 - Do field observations or resident accounts support or challenge the explanation?
 - Have the right people been consulted about budget and policy questions?
+- Have both approvers cleared the memo and slides for distribution?
 - Have you checked the [memo deadline](method-playbook.md#what-the-city-code-requires) and separately confirmed when invited participants will receive the materials?
 
 ## Session quality checklist
@@ -60,6 +65,7 @@ Before circulating the [pre-meeting memo](templates.md#template-1-pre-meeting-me
 
 - Check the [CitiStat memo deadline](method-playbook.md#what-the-city-code-requires). Include the agency’s requests, commitments and the materials needed next time.
 - Write each action so a colleague who missed the meeting can follow it. Record delays, what needs to change and when to check again.
+- Confirm both approvals before sending the follow-up memo.
 - Confirm evidence of completion. For a revised procedure, identify who will train staff, maintain instructions and check use.
 - Ask what happened to the service afterward. If the agency sent a new notice, did fewer people need to call for help?
 - Carry open questions into the next review. Correct published summaries through the appropriate review process when needed.

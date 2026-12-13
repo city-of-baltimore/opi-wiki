@@ -40,7 +40,7 @@ A frame review is a planning conversation about what the next Stat should addres
 | 5 minutes | Agree on the agenda and the time to reserve for each decision. Identify missing participants. |
 | 15 minutes | Review the proposed slides. What questions should people be ready to answer? What evidence is still missing? |
 | 10 minutes | Check the measures and follow-up table against the latest records. |
-| 5 minutes | Agree on changes, review and distribution. |
+| 5 minutes | Agree on changes and set aside time for review and both approvals before distribution. |
 | 3 minutes | Confirm who will do each task and when. |
 
 ### Debrief agenda
@@ -57,7 +57,9 @@ Soon after a Stat, check your understanding with the agency. Review questions fo
 
 ## Materials send-out standard
 
-Check the [memo requirements and preparation timeline](method-playbook.md#the-citistat-cycle). Agree separately on when participants will receive the materials. Use the City’s designated systems to share the pre-meeting memo, slides with questions and previous follow-up memo, if there is one. Check who can access each item.
+Check the [memo requirements and preparation timeline](method-playbook.md#the-citistat-cycle). Agree separately on when participants will receive the materials.
+
+Check that the Deputy Chief Performance Officer and OPI’s Executive Director have [both approved the version you’re sending](quality-standards.md#who-approves-citistat-materials). Use the City’s designated systems to share the pre-meeting memo, slides with questions and previous follow-up memo, if there is one. Check who can access each item.
 
 ### File naming
 

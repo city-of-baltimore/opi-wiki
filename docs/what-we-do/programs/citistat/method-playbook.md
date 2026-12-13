@@ -36,7 +36,7 @@ The [four tenets](strategic-framework.md#the-four-tenets-of-stat) guide the disc
 
 ## Roles and decision rights
 
-OPI’s Executive Director serves as CitiStat Director and is accountable for the program. The Deputy Chief Performance Officer leads day-to-day work with the Performance team. All OPI teams support CitiStat.
+OPI’s Executive Director serves as CitiStat Director and is accountable for the program. The Deputy Chief Performance Officer leads day-to-day work with the Performance team. Both leaders [approve CitiStat materials before distribution](quality-standards.md#who-approves-citistat-materials). All OPI teams support CitiStat.
 
 | Who | Contribution to a review |
 | --- | --- |
@@ -70,7 +70,7 @@ Work back from the meeting date. Confirm internal deadlines, participants, and r
 | Between meetings | Check progress with the people doing the work. Arrange any needed inspections or ride-alongs. Flag disputed records or delays early. |
 | About two weeks before the next session | Agree on the decision, questions and participants. Give the agency and executive staff a chance to suggest changes. |
 | During the week before | Analyze the records, prepare the memo and slides, and arrange an independent check. Resolve discrepancies or explain what they mean. |
-| Before distributing materials | Check the date of the latest data, changes since review and the agency memo deadline. Confirm recipients and prepare accessible copies. |
+| Before distributing materials | Check when the data last changed, any late edits and the memo deadline. Confirm both approvals, check recipients and prepare accessible copies. |
 | At the session | Ask the agency what happened, decide what comes next and repeat the commitments back before people leave. |
 
 ## The session agendas
@@ -153,7 +153,7 @@ The current owner keeps the commitment and review date until the receiving lead 
 
 ## Checks before sharing materials { #the-quality-bar }
 
-Ask a reviewer who did not prepare the analysis to trace a sample back to the source and check whether the conclusions follow. The CitiStat Program Manager and analyst should resolve questions about the analysis before distribution. If the data changes later, check the affected conclusions again. See the [review checklists](quality-standards.md).
+Ask a reviewer who did not prepare the analysis to trace a sample back to the source and check whether the conclusions follow. The analyst and CitiStat Program Manager should resolve questions about the analysis before submitting the materials for [final approval](quality-standards.md#who-approves-citistat-materials). If the data changes later, check the affected conclusions again. See the [review checklists](quality-standards.md).
 
 ### Common failure modes
 

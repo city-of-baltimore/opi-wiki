@@ -27,7 +27,9 @@ At [CitiStat](../../../what-we-do/programs/citistat/index.md), City leaders and 
 
 Performance analysts prepare [meeting materials](../../../what-we-do/programs/citistat/templates.md) with agencies, check sources and definitions, and follow up on commitments. The CitiStat Program Manager reviews the analysis and supervises the CitiStat Inspector, who checks conditions in the field when the records leave a question open.
 
-See the [four tenets of Stat](../../../what-we-do/programs/citistat/method-playbook.md#the-four-tenets-of-stat), [quality standards](../../../what-we-do/programs/citistat/quality-standards.md), and [CitiStat portfolio](../../../what-we-do/programs/citistat/portfolio/index.md).
+The Deputy Chief Performance Officer and OPI’s Executive Director both [approve CitiStat materials before distribution](../../../what-we-do/programs/citistat/quality-standards.md#who-approves-citistat-materials).
+
+See the [four tenets of Stat](../../../what-we-do/programs/citistat/method-playbook.md#the-four-tenets-of-stat) and [CitiStat portfolio](../../../what-we-do/programs/citistat/portfolio/index.md).
 
 ## Coordination across agencies
 
