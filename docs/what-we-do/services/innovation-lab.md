@@ -14,9 +14,11 @@ Some projects start with a resident trying to request a trash or recycling can. 
 
 If several agencies know the next steps and need help coordinating them, [Performance](citywide-performance-management.md) can help. When a priority problem needs sustained investigation, testing and help putting a change into practice, the Lab can lead a [Tiger Team](../../resources/reference/tiger-teams-playbook.md#when-to-use-a-tiger-team). This temporary group brings people with different skills together to work alongside the agency.
 
-## Ask OPI about a service problem
+## Where to ask for help { #ask-opi-about-a-service-problem }
 
-Email [opi@baltimorecity.gov](mailto:opi@baltimorecity.gov) or raise the issue through your agency’s CitiStat review. One recent example is enough to start.
+**Need City service?** Use [Baltimore 311](https://www.baltimorecity.gov/311services) to report a problem or check a request.
+
+**City agency staff** can email [opi@baltimorecity.gov](mailto:opi@baltimorecity.gov) or raise the issue through your agency’s CitiStat review. One recent example is enough to start.
 
 - What was someone trying to do? Where did they get stuck?
 - What could they see at that moment? What did they have to ask someone else to look up?
@@ -25,8 +27,6 @@ Email [opi@baltimorecity.gov](mailto:opi@baltimorecity.gov) or raise the issue t
 Leave names, addresses, case numbers and other private details out of your
 email to OPI. If you need to share records, check with your agency about
 which approved City channel to use.
-
-To report a problem that needs City service, use [Baltimore 311](https://www.baltimorecity.gov/311services).
 
 ## The goal
 
