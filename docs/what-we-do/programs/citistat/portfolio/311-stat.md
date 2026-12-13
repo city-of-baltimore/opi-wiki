@@ -1,44 +1,21 @@
 # 311 Stat
 
-{{ page_header(summary="CitiStat brief for 311.") }}
+311 Stat examines how residents reach Baltimore 311, how requests get to the agency responsible for the work, and what residents hear back. It covers phone and digital intake, request categories, service expectations, repeat requests, and the quality of closure messages.
 
-| **Field**                      | **Value**                                                                                                                           |
-|--------------------------------|-------------------------------------------------------------------------------------------------------------------------------------|
-| Government Cluster             | Internal Services                                                                                                                   |
-| Stat Type                      | Thematic Stat                                                                                                                       |
-| Executive Sponsor / Authorizer | Deputy City Administrator                                                                                                           |
-| Primary Agency / Agencies      | BCIT / 311; fulfillment agencies including DPW, DOT, DHCD, DGS, BCRP and others                                                     |
-| OPI lead                        | OPI-operated / Data Team-led                                                                                                        |
-| Core Data Product              | 311 performance and resident experience dashboard                                                                                   |
+**Agencies and partners**<br>
+Baltimore 311, Baltimore City Information Technology, and the agencies that fulfill requests.
 
-## Purpose
+## Request categories and service times
 
-311 Stat focuses on Baltimore’s resident service request experience from intake to closure. It examines whether residents can report issues easily, whether requests are routed correctly, whether agencies complete work reliably, and whether closure messages clearly explain what happened.
+Compare how requests enter the system, which agency receives them, and what a resident learns when a case closes. Separate duplicate reports from a problem that recurs.
 
-## Staff Purpose
+## Core management questions
 
-Staff use 311 Stat to improve digital intake, routing accuracy, closure quality, duplicate handling, and resident communication.
+- Do requests reach the right agency the first time?
+- How well do the service times people are given match what agencies can deliver?
 
-## Core Management Questions
+## Related work
 
-- Are residents able to submit requests easily through phone and digital channels?
-- Are requests routed to the right agency the first time?
-- Are agencies completing work within realistic and accurate service levels?
-- Are closure messages accurate, understandable, and useful to residents?
+The [311 Explorer](../../../products/baltimore-311-explorer.md) shows patterns in reports. A closed request alone cannot establish that the work was completed.
 
-## Starter Focus Areas
-
-- SLA accuracy and service request taxonomy cleanup
-- Routing quality and duplicate / repeat request reduction
-- Closure quality and resident communication improvements
-
-## Standard Artifacts and Data Products
-
-- Pre-meeting memo, Stat deck, follow-up memo, and follow-up tracker.
-- Core data product: 311 performance and resident experience dashboard.
-
-## Tiger Team / Delivery Triggers
-
-- Repeated routing failures affecting multiple agencies
-- Closure quality issues that create resident distrust or repeat contacts
-- Digital intake or service request workflow changes requiring product discovery or a tiger team
+[All Stat briefs](index.md) · [Preparing for a Stat](../index.md#new-to-citistat-start-here) · [Follow-up memo](../templates.md#template-3-follow-up-memo)

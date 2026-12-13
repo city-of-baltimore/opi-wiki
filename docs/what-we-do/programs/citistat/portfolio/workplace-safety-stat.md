@@ -1,44 +1,21 @@
 # Workplace Safety Stat
 
-{{ page_header(summary="CitiStat brief for Workplace Safety.") }}
+Workplace Safety Stat brings together agencies responsible for employee safety. The review covers injury trends, workplace hazards, training, safety plans, and how departments respond to risks identified by staff.
 
-| **Field**                      | **Value**                                                                                                                  |
-|--------------------------------|----------------------------------------------------------------------------------------------------------------------------|
-| Government Cluster             | Internal Services                                                                                                          |
-| Stat Type                      | Thematic Stat                                                                                                              |
-| Executive Sponsor / Authorizer | Deputy City Administrator                                                                                                  |
-| Primary Agency / Agencies      | Finance / Risk Management, DHR, DGS, DPW, DOT, BCRP, DHCD, and operational agencies                                        |
-| OPI lead                        | Director’s Office-led with Performance method support                                                                      |
-| Core Data Product              | Workplace safety performance dashboard                                                                                     |
+**Agencies and partners**<br>
+Risk management, Human Resources, and the departments responsible for the work.
 
-## Purpose
+## Prevention and readiness
 
-Workplace Safety Stat focuses on the systems that keep City employees safe and ready to serve the public. A safer workforce reduces service disruption, protects staff, and strengthens operational reliability across agencies.
+Consider training completion, safety committee participation, vehicle incidents, workers’ compensation trends, protective equipment, and seasonal readiness.
 
-## Staff Purpose
+## Core management questions
 
-Staff use Workplace Safety Stat to monitor training, safety committees, vehicle accidents, workers’ compensation trends, agency safety plans, and compliance with safety expectations.
+- Which injury patterns or hazards need attention?
+- What do agencies need to carry out safety plans and meet training requirements?
 
-## Core Management Questions
+## Related work
 
-- Are agencies meeting basic safety expectations and training requirements?
-- Where are injuries, vehicle accidents, or readiness gaps concentrated?
-- Which agencies need support to implement safety committees, plans, or practices?
-- What barriers require DHR, Risk Management, DGS, or executive action?
+[HR and Labor Stat](hr-and-labor-stat.md) covers broader workforce and staffing issues.
 
-## Starter Focus Areas
-
-- Safety training completion and committee participation
-- Vehicle accidents and workers’ compensation trends
-- Winter readiness, PPE, and agency safety plan implementation
-
-## Standard Artifacts and Data Products
-
-- Pre-meeting memo, Stat deck, follow-up memo, and follow-up tracker.
-- Core data product: Workplace safety performance dashboard.
-
-## Tiger Team / Delivery Triggers
-
-- Safety compliance issue affecting multiple agencies
-- Repeated injury or accident pattern requiring coordinated intervention
-- Readiness gap requiring executive action or field validation
+[All Stat briefs](index.md) · [Preparing for a Stat](../index.md#new-to-citistat-start-here) · [Follow-up memo](../templates.md#template-3-follow-up-memo)

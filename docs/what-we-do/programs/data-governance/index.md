@@ -1,23 +1,39 @@
+---
+search:
+  boost: 2
+---
+
 # Data Governance
 
-Data Governance is OPI's standing program for making city data trustworthy by design. It sets how data is classified, who stewards it, how quality is checked, how it may be shared, and how AI use is held accountable, so every downstream dashboard, open dataset, and AI product inherits the same discipline.
-
-The guiding principle is that OPI owns what the data means, and the platform enforces it. Definitions, sensitivity tiers, and access rules are governance decisions, not engineering ones.
+Data governance helps City staff decide what a record means, when they can rely on it and who may use it. The agency that collected the data explains the work behind it. [Data & Analytics](../../../about-us/our-teams/data-and-analytics/index.md) helps the agency document definitions, check quality and review how to share the information.
 
 ## What the program covers
 
-The program starts with classification: every data element carries a sensitivity tier (Public, Protected, Confidential, or Restricted), aligned to the State of Maryland's four-tier scheme. Stewardship names owners for priority datasets and sets up the councils and cadences that keep them accountable. Quality means baseline data-quality checks and standardized PII tagging across the platform's governed data. The KPI dictionary gives each priority metric one official definition. And responsible AI adds use-case intake, risk tiering, human oversight, grounding, and logging before anything scales.
+- Keep an inventory of data, identify responsible agencies, and document what each record means.
+- Agree on definitions, quality checks, and how to report and correct an error.
+- Review who may use information, why it is needed, and what can be shared.
+- Help agencies prepare data for [public release](../open-data/index.md#what-the-city-can-publish) and explain limits on reuse.
 
-The full policy covers classification tiers, stewardship roles, privacy, security, inter-agency sharing, and AI accountability. It lives in the [Data Governance Framework](../../../about-us/our-teams/data-and-analytics/data-governance-framework.md).
+## Who can use the data?
+
+Begin with the purpose and the minimum information needed. If access has not been approved, keep the records restricted while the agency checks the request. A new use may need a separate review even when the same staff already have access for another purpose.
 
 ## Responsible AI
 
-The same governance that classifies and protects data also governs how the City uses AI on it. Access defaults to deny: a governance gate refuses to serve any field or metric that has not cleared governance, and that gate applies both to direct queries and to AI products, so access control and AI governance share one control surface.
+**Permission to view a record does not by itself authorize its use in an AI tool.** Before sharing any data, check the City’s current guidance and confirm that the agency has approval for the specific tool, purpose, and information involved.
 
-Each AI use follows a governed lifecycle. It states the decision it supports, the approved data it needs, its risks, the role of human review, and how results will be evaluated. Models work from governed outputs rather than raw source data, answers stay grounded in approved definitions and sources, activity is logged for monitoring, and a use can be changed, paused, or retired when the evidence or the risk changes.
+Start with the decision an agency needs to make. Describe how staff make it today and what a proposed use of artificial intelligence (AI) would change. These questions can help an agency and OPI assess the idea.
 
-## Read alongside
+| Question | What to check |
+| --- | --- |
+| Would it help? | Compare the tool with the current process on the same cases. Look at time saved, errors, and the work it takes to check an answer. |
+| What data could it use? | Identify the minimum information needed and any limits on how long the tool may retain it. |
+| Who could be affected by mistakes? | Test incomplete records and unusual cases. Check whether errors fall more often on particular groups or neighborhoods. |
+| Who decides? | Name the person responsible. Make sure they can inspect the evidence, disagree with a recommendation, and correct an error. |
+| When should use stop? | Decide who will monitor results, review challenges, and pause use if quality declines or the underlying data change. |
 
-- [Data Governance Framework](../../../about-us/our-teams/data-and-analytics/data-governance-framework.md): the full policy, including the four sensitivity tiers and AI-accountability rules.
-- [Data and Analytics](../../../about-us/our-teams/data-and-analytics/index.md): the team that runs the program.
-- [Baltimore Intelligence Center](../../products/baltimore-intelligence-center/index.md): the city's governed intelligence and AI product.
+## Checking a summary against its source
+
+A summary can leave out an important exception. When reviewing a summary of a published measure, compare the number, date range, and exclusions with the source. If the source omits a period, check whether the summary has treated missing information as zero. Correct the error before sharing the summary.
+
+See the [Data Governance Framework](../../../about-us/our-teams/data-and-analytics/data-governance-framework.md#using-artificial-intelligence) for what to document when evaluating a pilot.

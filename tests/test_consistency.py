@@ -92,6 +92,22 @@ def test_nested_service_landing_pages_require_the_shared_skeleton() -> None:
     assert not any("## What this service does" in issue for issue in issues)
 
 
+def test_old_agency_bookmarks_point_to_the_right_tasks() -> None:
+    """The former overview and definition must each send readers to the correct section."""
+
+    folder = DOCS / "what-we-do" / "services" / "cross-agency-delivery"
+    guide = "../../../how-we-work/how-work-moves-through-opi.md"
+    coordination = f"[Coordinate]({guide}#working-across-agencies)"
+    handoff = f"[Handoff]({guide}#accepting-a-handoff)"
+    for path, correct, wrong in (
+        (folder / "index.md", coordination, handoff),
+        (folder / "service-definition.md", handoff, coordination),
+    ):
+        assert not check_service_sections(path, f"{correct}\n\n{wrong}")
+        assert check_service_sections(path, f"{wrong}\n\n{correct}")
+        assert check_service_sections(path, "\n".join(SERVICE_REQUIRED))
+
+
 def test_complete_service_page_and_supporting_pages_pass() -> None:
     """Complete summaries pass while section and detail pages stay out of scope."""
 
@@ -125,20 +141,26 @@ def test_complete_or_unrelated_theory_of_change_pages_pass() -> None:
     assert check_toc_sections(DOCS / "ordinary.md", "# Ordinary\n") == []
 
 
-def test_glossary_taxonomy_rejects_verified_stale_classifications() -> None:
+@pytest.mark.parametrize(
+    ("team", "title"),
+    [
+        ("Data and Analytics", "Technical Program Manager"),
+        ("Data and Analytics", "Senior Portfolio Manager"),
+        ("Data & Analytics", "Senior Portfolio Manager"),
+        ("Data &amp; Analytics", "Senior Portfolio Manager"),
+    ],
+)
+def test_glossary_taxonomy_rejects_verified_stale_classifications(team: str, title: str) -> None:
     """Known team/service and role-placement contradictions must not return."""
 
     glossary = DOCS / "resources" / "reference" / "glossary.md"
-    text = (
-        "**Data and Analytics.** OPI’s service for analytics.\n"
-        "| **TPM** | Technical Program Manager (a Data and Analytics role) |\n"
-    )
+    text = f"**{team}.** OPI’s service for analytics.\n| **Role** | {title} (a {team} role) |\n"
 
     issues = check_glossary_taxonomy(glossary, text)
 
     assert len(issues) == 2
-    assert "Data and Analytics is a team" in issues[0]
-    assert "Technical Program Manager is a Director's Office role" in issues[1]
+    assert "Data & Analytics is a team" in issues[0]
+    assert "Senior Portfolio Manager is the current Director's Office role" in issues[1]
 
 
 def test_glossary_taxonomy_accepts_canonical_language_and_other_pages() -> None:
@@ -146,9 +168,9 @@ def test_glossary_taxonomy_accepts_canonical_language_and_other_pages() -> None:
 
     glossary = DOCS / "resources" / "reference" / "glossary.md"
     canonical = (
-        "**Data and Analytics.** OPI’s team that delivers the Citywide Data and "
+        "**Data & Analytics.** OPI’s team that delivers the Citywide Data and "
         "Analytics service.\n"
-        "| **TPM** | Technical Program Manager (a Director's Office role) |\n"
+        "| **SPM** | Senior Portfolio Manager (a Director's Office role) |\n"
     )
 
     assert check_glossary_taxonomy(glossary, canonical) == []
@@ -160,7 +182,7 @@ def test_citistat_narrative_rejects_verified_portfolio_and_ownership_drift() -> 
 
     citistat_page = DOCS / "what-we-do" / "programs" / "citistat" / "index.cards.yml"
     performance_page = DOCS / "about-us" / "our-teams" / "performance" / "index.md"
-    innovation_page = DOCS / "about-us" / "our-teams" / "innovation-lab" / "about-innovation-lab.md"
+    innovation_page = DOCS / "about-us" / "our-teams" / "innovation-lab" / "index.md"
 
     portfolio_issues = check_citistat_narrative(
         citistat_page,

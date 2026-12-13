@@ -1,15 +1,15 @@
 defaults:
   owner: Chief of Staff
-  last_reviewed: 2026-07-27
+  last_reviewed: 2026-12-13
   next_review: 2027-01-31
-  change_log: Updated resource descriptions and clarified the contribution review and content-placement guidance.
+  change_log: Kept direct access to the glossary, accessibility help and corrections without repeating the links.
 
 pages:
   accessibility.md:
     owner: OPI Director's Office
-    last_reviewed: 2026-07-29
+    last_reviewed: 2026-12-13
     next_review: 2027-01-31
-    change_log: Documented the homepage page-tools guarantees and their focused browser proof.
+    change_log: Editorial review. Put reporting instructions before technical checks.
   contributing.md:
-    last_reviewed: 2026-07-29
-    change_log: Replaced stale pencil-icon placement guidance with durable edit-control wording.
+    last_reviewed: 2026-12-13
+    change_log: Editorial review. Distinguished proposing a change from reviewing and publishing it.

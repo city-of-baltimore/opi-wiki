@@ -1,46 +1,21 @@
 # Housing Stat
 
-{{ page_header(summary="CitiStat brief for Housing.") }}
+Housing Stat examines how Baltimore addresses vacant properties, enforces housing codes, licenses rental housing, and connects residents with repairs. Reviews can follow a property through inspection, enforcement, in rem foreclosure, and disposition, or examine how people reach home repair programs.
 
-| **Field**                      | **Value**                                                                                                  |
-|--------------------------------|------------------------------------------------------------------------------------------------------------|
-| Government Cluster             | Community and Economic Development                                                                         |
-| Stat Type                      | Agency Stat                                                                                                |
-| Executive Sponsor / Authorizer | Deputy Mayor for Community and Economic Development                                                        |
-| Primary Agency / Agencies      | Department of Housing and Community Development                                                            |
-| OPI lead                        | OPI-operated / Performance Team                                                                            |
-| Core Data Product              | Housing and neighborhood conditions dashboard                                                              |
+**Agencies and partners**<br>
+Department of Housing and Community Development.
 
-Housing is one of the first operating agencies moving to the [place-based model](../strategic-framework.md#the-place-based-model), alongside DOT. It runs today as an agency Stat; as the model takes hold, sessions will increasingly concentrate on the specific geographies where a priority housing outcome is stuck, taking one outcome, no more than two geographies, and two or three operational pressure points at a time.
+## Property conditions and resident access
 
-## Purpose
+Track where vacant property, inspection, and rental licensing cases wait. Look separately at how residents enter the home repair process and receive assistance.
 
-Housing Stat focuses on housing conditions, neighborhood stability, code enforcement, vacant properties, rental licensing, housing rehabilitation, and pathways to safer, healthier neighborhoods.
+## Core management questions
 
-## Staff Purpose
+- After a vacant property inspection, how long does it take to reach the next step? Which cases are still waiting?
+- How easily can residents reach repair assistance through [LIGHT](https://www.baltimorecity.gov/dhcd/resources-for-homeowners)?
 
-Staff use Housing Stat to improve code enforcement workflows, vacant building response, in rem foreclosure progress, rental licensing, and property maintenance inspections.
+## Related work
 
-## Core Management Questions
+[Permit Stat](permit-stat.md) follows applications across reviewing agencies. Housing Stat focuses on property conditions and housing programs.
 
-- Are housing and code enforcement workflows reducing risk and improving neighborhood conditions?
-- Where are vacant property, rental licensing, or inspection backlogs slowing progress?
-- Are residents able to access housing programs and repairs efficiently?
-- Which neighborhood conditions need coordinated intervention?
-
-## Starter Focus Areas
-
-- Vacant building and code enforcement performance
-- In rem foreclosure and disposition pipeline
-- Home repair / LIGHT intake and customer access improvements
-
-## Standard Artifacts and Data Products
-
-- Pre-meeting memo, Stat deck, follow-up memo, and follow-up tracker.
-- Core data product: Housing and neighborhood conditions dashboard.
-
-## Tiger Team / Delivery Triggers
-
-- Vacant property issue requiring DPW, Fire, Police, Law, or Finance coordination
-- Housing intake or inspection bottleneck requiring product or process redesign
-- Neighborhood condition pattern requiring tiger team support
+[All Stat briefs](index.md) · [Preparing for a Stat](../index.md#new-to-citistat-start-here) · [Follow-up memo](../templates.md#template-3-follow-up-memo)

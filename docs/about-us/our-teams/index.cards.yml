@@ -1,16 +1,20 @@
 - meta: Team
-  title: "Director's Office"
-  body: "The Executive Director's office and the AdminOps function."
+  title: "Director’s Office"
+  body: "Office priorities, portfolio oversight, administration, communications, and partnerships."
   href: directors-office/
+  link_label: See office responsibilities
 - meta: Team
   title: "Performance"
-  body: "The team that runs citywide performance management and operates CitiStat day to day."
+  body: "The Mayor’s Action Plan, agency performance plans, CitiStat, and follow-up across agencies."
   href: performance/
+  link_label: Explore planning and CitiStat
+- meta: Team
+  title: "Data & Analytics"
+  body: "The City Data Platform, open data, mapping and responsible AI."
+  href: data-and-analytics/
+  link_label: Explore the data team
 - meta: Team
   title: "Innovation Lab"
-  body: "The team that brings innovation discipline and digital product methodology to city government."
+  body: "Service design, research with residents and staff, digital products, and Tiger Teams."
   href: innovation-lab/
-- meta: Team
-  title: "Data and Analytics"
-  body: "The team that runs data governance, analytics, and data engineering across the city."
-  href: data-and-analytics/
+  link_label: Learn about the Lab

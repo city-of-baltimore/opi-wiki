@@ -1,30 +1,46 @@
+---
+search:
+  boost: 1.5
+---
+
 # Performance
 
-The team that runs citywide performance management and operates CitiStat day to day.
+The Performance team tracks implementation of the [2026 Mayor’s Action Plan (PDF)](https://s3.amazonaws.com/baltimorecity.gov.if-us-east-1/s3fs-public/2026-05/2026%20Mayor%27s%20Action%20Plan_0.pdf), helps agencies develop [performance plans](#agency-performance-plans), and runs [CitiStat](#citistat) day to day.
 
-This is the Performance section of the OPI wiki. The team owns the performance management method Baltimore uses to review progress: how priorities become measures, how leaders see what is working and what is stuck, and how follow-ups turn into service improvements you can measure.
+Deputy Chief Performance Officer {{ role_holder("Deputy Chief Performance Officer") }} leads the team. OPI’s Executive Director serves as CitiStat Director.
 
-A Stat is the right routine when a recurring performance problem needs leadership attention, reliable-enough data, follow-up, and a closure mechanism. When a problem needs more than the Stat room, it can trigger a data quality sprint, product discovery, a Cross-Agency Delivery activation (a Tiger Team), or a one-time executive decision.
+[Performance staff and roles](../team-and-roles.md#performance) · [Organization chart](../org-structure.md)
 
-## Pages in this section
+## The Mayor’s Action Plan
 
-{{ card_grid_from("about-us/our-teams/performance/index.cards.yml") }}
+The plan sets out the Mayor’s priorities for Baltimore. Performance works with the people leading each strategy to identify the intended result, how to measure it, and which agencies need to act. In a **stocktake**, they review progress against milestones, explain delays, and bring decisions about resources or priorities to City leaders.
 
-## The CitiStat program
+## Agency performance plans
 
-[CitiStat](../../../what-we-do/programs/citistat/index.md) is a citywide program that draws on every OPI team, with the Performance team as its operational home. Start there for the strategic framework, the method playbook, quality standards, templates, and the full Stat portfolio.
+An agency’s performance plan describes the services it provides, what it intends to accomplish over the fiscal year, and how it will measure progress. Performance helps agency staff define each measure, identify a source, set a target, and decide when to review results.
 
-## Works closely with
+Agency managers use their own reviews to check progress and adjust day-to-day operations. The [Baltimore City Performance Portal](../../../what-we-do/products/baltimore-city-performance-portal.md) lets staff and residents look up a published plan and compare targets with reported results.
 
-The team contributes to [Cross-Agency Delivery](../../../what-we-do/services/cross-agency-delivery/index.md), the service OPI draws from across all its teams for problems that span agency boundaries, and helps sustain that work through standing delivery reviews and embedded performance routines.
+## CitiStat
 
-## Role overview
+At [CitiStat](../../../what-we-do/programs/citistat/index.md), City leaders and agencies examine a service problem together. They review evidence, decide what to change, and agree on who will act and when. The question can come from a measure in an agency plan, conditions staff observed in the field, or a problem that crosses agency lines.
 
-Summaries of Performance roles are available in
-[Team and Roles](../team-and-roles.md). Full position descriptions are
-maintained in the City's SharePoint environment.
+Performance analysts prepare [meeting materials](../../../what-we-do/programs/citistat/templates.md) with agencies, check sources and definitions, and follow up on commitments. The CitiStat Program Manager reviews the analysis and supervises the CitiStat Inspector, who checks conditions in the field when the records leave a question open.
 
-## Read alongside
+The Deputy Chief Performance Officer and OPI’s Executive Director both [approve CitiStat materials before distribution](../../../what-we-do/programs/citistat/quality-standards.md#who-approves-citistat-materials).
 
-- [Org Structure](../../../how-we-work/organization/org-structure.md): the
-  leadership chart, team leads, and operating structure.
+See the [four tenets of Stat](../../../what-we-do/programs/citistat/method-playbook.md#the-four-tenets-of-stat) and [CitiStat portfolio](../../../what-we-do/programs/citistat/portfolio/index.md).
+
+## Coordination across agencies
+
+When the next step depends on another department, Performance helps the agencies agree on who will act, when the handoff will happen, and how they will check the result. Agencies remain responsible for running their services.
+
+## How the team partners across OPI
+
+[Data & Analytics](../data-and-analytics/index.md) helps with disputed measures and shared data. The [Innovation Lab](../innovation-lab/index.md) leads in-depth investigation, service redesign, and Tiger Teams. The [Director’s Office](../directors-office/index.md) helps resolve competing priorities and supports executive briefings.
+
+## What success looks like
+
+The people responsible for a decision can explain what they learned, what they changed, and how they know whether the service improved. Open questions have an owner and a date for follow-up.
+
+See [CitiStat and Performance Management](../../../what-we-do/services/citywide-performance-management.md) and the [CitiStat Method Playbook](../../../what-we-do/programs/citistat/method-playbook.md).

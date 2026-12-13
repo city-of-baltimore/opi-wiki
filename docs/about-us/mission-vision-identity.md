@@ -2,7 +2,7 @@
 
 {{ page_header(summary="Why this office exists, where it's heading, and what it stands for.", tagline="Who we are, who we serve, and what success looks like.") }}
 
-This is the human side of OPI Foundations. Not the org chart or the service catalog, but how the office introduces itself, recruits, and stays grounded when the work gets hard. For how the work actually moves, read [How Work Moves Through OPI](../how-we-work/how-work-moves-through-opi.md).
+Our mission and vision describe what we want to accomplish for Baltimore. Our team’s [operating principles](operating-principles-and-culture.md) describe how we work with each other and our partners.
 
 ## Mission
 
@@ -27,10 +27,18 @@ Six values guide how we work with each other and our partners, with one rule of 
 
 ## Who we are
 
-OPI is a small, citywide office. We pair disciplined performance management with applied service design and trustworthy data. We are a team of operators, analysts, designers, product managers, and storytellers. We answer to the Mayor's priorities, but we are built to last across administrations. We are not a consultancy, a research lab, or a press shop.
+OPI is a small, citywide office. We pair disciplined performance management with applied service design and trustworthy data. We are a team of operators, analysts, designers, product managers, and storytellers. We work on the Mayor’s priorities and build skills, tools, and routines that agencies can use across administrations.
 
-We serve a range of people. The Mayor and City Administrator rely on us for priority outcomes, executive decisions, and citywide narrative. The Deputy City Administrator and Deputy Mayors work with us on portfolio oversight, escalation, and cross-agency authority. Agency directors, performance leads, and Data-Driven Officers come to us for method, coaching, and shared infrastructure. The City Council counts on transparent reporting and oversight support. Residents get services that work, data they can trust, and channels to be heard. And we learn from and share with other governments, so Baltimore can be a blueprint.
+## Who we serve
 
-We bring five things to that work: performance management and the CitiStat method; data engineering, analytics, governance, and open data; human-centered and service design, product management, and civic technology; cross-agency delivery through charters, tiger teams, sequencing, and sustainment planning; and communications, from executive briefings to Council relations.
+- **Residents and public servants** help us understand where a service falls short and test improvements. We share what the City is working on and what has changed.
+- **Agency directors, performance leads, and Data-Driven Officers** work with us on performance reviews, service design, and shared data and tools.
+- **The Mayor, City Administrator, Deputy City Administrator, and Deputy Mayors** use our analysis to set priorities, make decisions, and resolve problems that cross agency lines.
+- **The City Council** relies on public reporting, briefings, and testimony to oversee City services.
+- **Other governments** share what they’ve learned with us. We publish our methods so they can use and improve them too.
 
-What comes out of it is practical. Leadership gets faster, clearer decisions, because Stat sessions produce follow-ups instead of just discussion. Agencies get reusable infrastructure they can build on instead of reinventing: data products, dashboards, and operational tools. Residents and staff get service improvements they actually use. Residents and Council get accountability through plain-language reporting, open data, and visible follow-through. And the city gets a pipeline of talent who learn public-sector delivery here and carry it forward.
+## What we bring to the work
+
+Our [teams](our-teams/index.md) bring together performance management and CitiStat, data engineering and governance, analytics, open data, human-centered design, civic technology, and communications. We help agencies coordinate commitments, test changes, and plan for the people who will keep a service running.
+
+See [what we do](../what-we-do/index.md) and [how work moves through OPI](../how-we-work/how-work-moves-through-opi.md).

@@ -1,16 +1,16 @@
 # Baltimore City Data Platform
 
-> The governed data foundation that Baltimore's analytics and AI products run on.
+The Baltimore City Data Platform gives City teams a common place to prepare and share data. The [Data & Analytics team](../../about-us/our-teams/data-and-analytics/index.md) runs the platform and works with the agencies that maintain the source records.
 
-## What it is
+## What agencies can reuse
 
-The Baltimore City Data Platform is the shared, governed data foundation the [Data and Analytics team](../../about-us/our-teams/data-and-analytics/index.md) builds and operates. It ingests data from city source systems, cleans and governs it, and turns it into trustworthy data that dashboards, open data, applications, and the [Baltimore Intelligence Center](baltimore-intelligence-center/index.md) all read from.
+Agencies keep the original records in the systems they use to run services. The platform prepares selected records for a particular purpose. Teams can reuse the resulting datasets in dashboards, applications, analysis, and approved public releases.
 
-The design principle is extend, don't rebuild. OPI keeps maturing this platform, and new intelligence and AI layers are built on top of its governed outputs rather than re-ingesting raw data.
+A **data mart** is a collection prepared for a subject or group of users. A team using one should be able to tell what one row represents, how a measure is calculated, when the data last changed, and which agency can explain it.
 
 ## How it works
 
-Data moves through the platform in governed stages:
+The work starts with the source agency and continues each time records change.
 
 | Stage | What happens |
 | --- | --- |
@@ -19,20 +19,16 @@ Data moves through the platform in governed stages:
 | Prepare and govern | Data is standardized, tested, documented, and organized around shared definitions. |
 | Share | Approved data products support dashboards, open data, applications, and analysis. |
 
-The platform uses controlled access, documented changes, data-quality checks,
-and catalog and lineage records. Those safeguards help teams understand where
-data came from, how it changed, and whether it is appropriate for a given use.
+### When an agency corrects a record
 
-## Governance built in
+Suppose an agency corrects a completion date from June to July. Each month’s total could change even though the number of jobs stayed the same. OPI can trace the record to the datasets, reports and maps that use it to see which figures need checking. That record of where the data came from and how it changed is called **lineage**.
 
-Data is classified and handled according to governance requirements. Published
-datasets and metrics must have a responsible owner, clear definitions,
-documented quality, and appropriate access controls. Personal and sensitive
-data is limited and protected. The governing principles are in the
-[Data Governance Framework](../../about-us/our-teams/data-and-analytics/data-governance-framework.md).
+## Who can use the data?
+
+An agency may share a dataset with staff for analysis while some fields remain unsuitable for public release. The source agency and OPI review the proposed use, the information needed, and the appropriate access. The [Data Governance Framework](../../about-us/our-teams/data-and-analytics/data-governance-framework.md) explains how to review quality, privacy, access, and publication.
 
 ## Read alongside
 
-- [Data and Analytics team](../../about-us/our-teams/data-and-analytics/index.md): the team that builds and operates the platform.
-- [Baltimore Intelligence Center](baltimore-intelligence-center/index.md): the product adding governed intelligence and responsible-AI capabilities on top.
-- [Data Governance Framework](../../about-us/our-teams/data-and-analytics/data-governance-framework.md): classification, quality, privacy, and AI accountability.
+- The [Baltimore Intelligence Center](../programs/baltimore-intelligence-center/index.md) is the OPI program helping expand the platform and launch products that use its data.
+- [Comparing Neighborhood Data](../programs/baltimore-intelligence-center/products-and-capabilities.md) explains how reporting dates and gaps in coverage affect a map.
+- [Open Data](../programs/open-data/index.md) explains the additional review for public release.

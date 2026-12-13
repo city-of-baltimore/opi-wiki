@@ -1,32 +1,39 @@
-# Citywide Performance Management
+# CitiStat and Performance Management
 
-{{ page_header(summary="We help City leadership and agencies understand what's working, what's not, and what needs to change, and we follow up until it does.", category="OPI · SERVICE") }}
+The [Performance team](../../about-us/our-teams/performance/index.md) helps agencies set priorities, measure results, and follow through on decisions about City services.
 
 ## What this service does
 
-This service runs Baltimore City's performance management: [CitiStat](../programs/citistat/index.md), agency performance planning, performance measures, and follow-up. The team prepares and facilitates CitiStat sessions, writes pre-session and follow-up memos, maintains and improves performance measures and KPI definitions, supports agency performance plans, tracks follow-ups, analyzes performance, and flags the issues that need an executive decision or cross-agency coordination.
+### Agency performance planning
+
+Performance helps an agency describe its services, choose measures, set targets, and decide how often managers will check results. For help with a plan, bring the service goal, any existing measure, and the questions you still need to resolve. You can [look up published agency plans](../products/baltimore-city-performance-portal.md#find-an-agency-plan) by fiscal year.
+
+### CitiStat
+
+At [CitiStat](../programs/citistat/index.md), City leaders and agencies review a service problem and agree on action. Performance prepares the analysis with the agency and follows up on the decisions. For an upcoming review, start with the [CitiStat preparation guide](../programs/citistat/index.md#new-to-citistat-start-here).
+
+### The Mayor’s Action Plan and stocktakes
+
+Performance tracks implementation of the [2026 Mayor’s Action Plan (PDF)](https://s3.amazonaws.com/baltimorecity.gov.if-us-east-1/s3fs-public/2026-05/2026%20Mayor%27s%20Action%20Plan_0.pdf). A **stocktake** brings the people responsible for a strategy together to compare progress with milestones and identify obstacles that need a leadership decision.
+
+## Ask for help with a decision
+
+[Contact OPI](../how-to-engage-opi.md) with the service affected, what has already been tried, and the decision you need. If the next step depends on another department, explain what each office has agreed to do and where the work is waiting.
 
 ## The goal
 
-Help City leadership and agencies use timely, accurate information to improve service delivery, track progress against priorities, and address operational challenges before they become chronic.
-
-## Mandate
-
-Baltimore City Code, Article 1, Subtitle 61 (CitiStat).
-
-## Priority outcomes
-
-- Operational problems are addressed before they become chronic.
-- Follow-ups from a Stat are tracked to closure with evidence.
-- Leadership can see service performance without digging through spreadsheets.
-- Performance conversations help agencies fix problems, not just explain them.
+Help agency and City leaders see where services are falling short and make informed decisions about what to change.
 
 ## What this means for people
 
-Residents want trash pickup delays addressed before they become a weekly problem. The City Administrator wants clear answers about service performance without digging through spreadsheets. Agency leaders want performance conversations that help them fix problems, not just explain them. And Council members want confidence that follow-ups are tracked to closure.
+An agency can explain what happened, who is working on it, and when it will check progress. Residents can follow the measures agencies publish through the [Performance Portal](../products/baltimore-city-performance-portal.md).
 
-## Read alongside
+## Priority outcomes
 
-- [How Work Moves Through OPI](../../how-we-work/how-work-moves-through-opi.md): where this service sits in the loop
-- [CitiStat program](../programs/citistat/index.md): the routine that delivers it day to day
-- [Performance team](../../about-us/our-teams/performance/index.md)
+- Agency plans connect service goals to measurable results.
+- Leaders can identify and address delays between agencies.
+- Teams check what changed after a decision and act when a problem persists.
+
+## Mandate
+
+[Baltimore City Code, Article 1, § 61-4](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/61-4) describes the CitiStat Program’s duties. It requires an annual schedule with at least one CitiStat meeting per month for each [principal agency](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/61-1). Those meetings remain required alongside stocktakes and written updates.

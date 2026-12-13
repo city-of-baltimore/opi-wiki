@@ -1,44 +1,21 @@
 # Finance Stat
 
-{{ page_header(summary="CitiStat brief for Finance.") }}
+Finance Stat covers how Baltimore collects revenue, buys goods and services, pays vendors, and manages grants. Staff use it to identify delays in financial operations and follow up on audit findings and grant requirements.
 
-| **Field**                      | **Value**                                                                                                                               |
-|--------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------|
-| Government Cluster             | City Administrator                                                                                                                      |
-| Stat Type                      | Agency Stat                                                                                                                             |
-| Executive Sponsor / Authorizer | Chief Financial Officer and City Administrator, depending on issue                                                                      |
-| Primary Agency / Agencies      | Department of Finance, BBMR, Procurement, Grants Management, Revenue Collections, MWBOO/SMBA-related partners as needed                 |
-| OPI lead                        | OPI-operated / Performance Team                                                                                                         |
-| Core Data Product              | Financial operations and compliance dashboard                                                                                           |
+**Agencies and partners**<br>
+Department of Finance, budget and procurement staff, and agencies responsible for the funds.
 
-## Purpose
+## Financial operations and compliance
 
-Finance Stat focuses on the financial systems and processes that allow Baltimore City to steward public dollars, collect revenue, pay vendors, procure goods and services, and manage grants.
+Trace an overdue invoice from receipt to the last recorded step. Note where it waited longest. For collections, grants and audits, check upcoming deadlines with the responsible offices.
 
-## Staff Purpose
+## Core management questions
 
-Staff use Finance Stat to improve procurement, collections, payment systems, revenue operations, audit findings, and grant compliance.
+- Do other purchases or payments stall at the same step? Who can resolve the delay?
+- Which audit findings or grant obligations need follow-up?
 
-## Core Management Questions
+## Related work
 
-- Are financial operations helping agencies deliver or creating avoidable delays?
-- Where are procurement, payment, revenue, audit, or grant compliance bottlenecks?
-- Are residents and businesses able to make payments or receive services efficiently?
-- Which fiscal risks need enterprise attention?
+[Capital Stat](capital-stat.md) focuses on the delivery of major City projects.
 
-## Starter Focus Areas
-
-- Procurement and purchasing queue visibility
-- Audit findings and grant compliance accountability
-- Online payments, collections, and contract data integration
-
-## Standard Artifacts and Data Products
-
-- Pre-meeting memo, Stat deck, follow-up memo, and follow-up tracker.
-- Core data product: Financial operations and compliance dashboard.
-
-## Tiger Team / Delivery Triggers
-
-- Procurement or fiscal barrier affecting multiple agencies
-- Audit or grant compliance issue requiring executive action
-- Financial data integration issue requiring Data / Tech support
+[All Stat briefs](index.md) · [Preparing for a Stat](../index.md#new-to-citistat-start-here) · [Follow-up memo](../templates.md#template-3-follow-up-memo)

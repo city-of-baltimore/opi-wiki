@@ -1,14 +1,7 @@
 # Team and Roles
 
-{{ page_header(summary="Who is on each OPI team, and what each role does.", category="ABOUT · TEAM") }}
+Find a colleague’s role and supervisor in OPI’s FY27 directory. The [organization chart](org-structure.md) shows how the four teams fit together.
 
-This page lists OPI's City staff by team and gives a plain-language summary of what each role does.
-
-To see who reports to whom, see the [Org Structure](../../how-we-work/organization/org-structure.md) chart.
+For help with a service or project, [contact OPI](../../what-we-do/how-to-engage-opi.md). You can start with the question your agency needs to answer.
 
 {{ org_structure("team_roles") }}
-
-## Read alongside
-
-- [Org Structure](../../how-we-work/organization/org-structure.md): the org chart and reporting lines.
-- [Our Teams](index.md): what each team is for and how it works.

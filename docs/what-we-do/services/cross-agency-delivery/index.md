@@ -1,37 +1,24 @@
-# Cross-Agency Delivery
+---
+search:
+  exclude: true
+---
 
-{{ page_header(summary="When problems span multiple agencies or get stuck for months, we step in to unblock them, quickly and with clear ownership.", category="OPI · SERVICE") }}
+# Working across agencies { #cross-agency-delivery }
 
-## What this service does
+<!-- Preserve section bookmarks from the earlier guide. -->
+<span id="what-this-service-does"></span>
+<span id="the-goal"></span>
+<span id="mandate"></span>
+<span id="priority-outcomes"></span>
+<span id="what-this-means-for-people"></span>
+<span id="read-alongside"></span>
 
-This service coordinates selected high-priority initiatives and service-delivery challenges that require action across multiple City agencies. It is a coordination layer that sits on top of existing agencies rather than a new agency of its own: it owns named Authorizers, Senior Responsible Owners, decision rights across agencies, a commitment ledger, a weekly delivery review, and sustainment commitments from each agency.
+Older materials call this work **Cross-Agency Delivery**.
+[Working across agencies](../../../how-we-work/how-work-moves-through-opi.md#working-across-agencies)
+explains how the Performance team helps agencies coordinate work they already
+understand. For a problem that still needs investigation and testing, see
+[when to use a Tiger Team](../../../resources/reference/tiger-teams-playbook.md#when-to-use-a-tiger-team).
 
-The work includes standing up delivery routines and Tiger Teams, developing project charters and implementation plans, mapping cross-agency workflows, tracking risks and dependencies, coordinating agency commitments, supporting executive escalation, documenting decisions and follow-up actions, and helping agencies sustain improvements through standard operating procedures, training materials, and performance monitoring.
-
-It activates in three patterns: a Tiger Team activation, a standing delivery review, or an embedded delivery engagement.
-
-## The goal
-
-Help City leadership and agencies resolve cross-agency barriers, clarify ownership, sequence implementation, and deliver improvements that no single department can accomplish alone.
-
-## Mandate
-
-Supported by CitiStat commitments and the agency roles required under Baltimore City Code, Article 1, Subtitles 61 and 9. Cross-Agency Delivery has no standalone code mandate; it is operationally required to deliver on those.
-
-## Priority outcomes
-
-- Cross-agency issues get resolved instead of drifting between departments.
-- Ownership, decision rights, and sequencing are clear before work starts.
-- Hard problems move without new task forces.
-- Improvements stick because sustainment is planned before delivery closes.
-
-## What this means for people
-
-Residents don't care which agency is responsible; they just want the issue resolved. Agency directors need help coordinating changes that depend on other departments. City leaders want progress on hard problems without creating new task forces. And frontline staff want clearer processes so they can do their jobs well.
-
-## Read alongside
-
-- [Cross-Agency Delivery: Service Definition](service-definition.md): the full method, governance, service levels, and theory of change
-- [How Work Moves Through OPI](../../../how-we-work/how-work-moves-through-opi.md): where this service sits in the loop
-- [Tiger Teams Playbook](../../../resources/reference/tiger-teams-playbook.md)
-- [Innovation Lab](../../../about-us/our-teams/innovation-lab/index.md)
+If you already have a commitment, [check the handoff](../../../how-we-work/how-work-moves-through-opi.md#accepting-a-handoff)
+before changing who is responsible. You can also
+[ask OPI for help](../../how-to-engage-opi.md).

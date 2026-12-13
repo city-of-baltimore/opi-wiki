@@ -1,44 +1,21 @@
 # HR and Labor Stat
 
-{{ page_header(summary="CitiStat brief for HR and Labor.") }}
+HR and Labor Stat looks at the City’s ability to hire, retain, and support the workforce agencies need. It covers vacancies, recruiting, position classification, onboarding, labor relations, and staffing risks across agencies.
 
-| **Field**                      | **Value**                                                                                                                                  |
-|--------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
-| Government Cluster             | Internal Services                                                                                                                          |
-| Stat Type                      | Thematic Stat                                                                                                                              |
-| Executive Sponsor / Authorizer | Deputy City Administrator                                                                                                                  |
-| Primary Agency / Agencies      | Department of Human Resources, Office of the Labor Commissioner, agency HR leads                                                           |
-| OPI lead                        | OPI-operated / Performance Team                                                                                                            |
-| Core Data Product              | Workforce and hiring pipeline dashboard                                                                                                    |
+**Agencies and partners**<br>
+Department of Human Resources, Office of the Labor Commissioner, and agency HR leads.
 
-## Purpose
+## Hiring and workforce planning
 
-HR and Labor Stat focuses on the people systems that allow City government to hire, retain, support, and manage its workforce. Strong HR and labor operations affect every agency’s ability to deliver services.
+Compare vacancies and time to fill positions across agencies. Examine where position requests, classification, labor processes, or onboarding are delaying staffing.
 
-## Staff Purpose
+## Core management questions
 
-Staff use HR and Labor Stat to review hiring timelines, vacancy pipelines, classification issues, labor relations, workforce planning, and barriers that slow agency staffing.
+- Which vacancies affect priority services?
+- Where do requests to fill positions slow down between approval and a new employee’s first day?
 
-## Core Management Questions
+## Related work
 
-- Are agencies able to hire and onboard staff quickly enough to deliver services?
-- Where are requisitions, classifications, labor processes, or onboarding steps slowing hiring?
-- Which workforce risks affect priority services?
-- How can central HR and Labor processes better support agency operations?
+For individual employment questions, see the [Staff Guide](../../../../how-we-work/handbook/index.md).
 
-## Starter Focus Areas
-
-- Vacancy and time-to-fill pipeline
-- Classification, requisition, and onboarding bottlenecks
-- Labor and workforce planning issues affecting service delivery
-
-## Standard Artifacts and Data Products
-
-- Pre-meeting memo, Stat deck, follow-up memo, and follow-up tracker.
-- Core data product: Workforce and hiring pipeline dashboard.
-
-## Tiger Team / Delivery Triggers
-
-- Hiring or labor bottleneck affecting multiple agencies or priority service delivery
-- Workforce process requiring Workday or policy changes
-- Agency staffing issue requiring executive sponsor intervention
+[All Stat briefs](index.md) · [Preparing for a Stat](../index.md#new-to-citistat-start-here) · [Follow-up memo](../templates.md#template-3-follow-up-memo)

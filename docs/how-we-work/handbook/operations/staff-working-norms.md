@@ -9,6 +9,25 @@ faster than safety allows, or accept work without enough time and support.
 
 City policy, applicable law, and collective bargaining agreements control.
 
+## When priorities change
+
+When deadlines conflict, bring the commitments to your manager. Agree on
+what takes priority, what can move, and who will tell the people waiting.
+
+Staff should not be expected to hide a workload problem through unpaid time,
+skipped checks, or silent delay. Managers are responsible for helping resolve
+priority conflicts.
+
+## When another requirement controls
+
+Follow current City policy, applicable law, a collective bargaining agreement,
+a safety rule, an accommodation, a security requirement, or another formal
+instruction that controls the work.
+
+A person may use Human Resources, Equal Employment Opportunity, Ethics, safety,
+union, whistleblower, legal, or another applicable formal route directly. These
+norms do not require manager approval before using a protected route.
+
 ## 1. Start with the result
 
 Before doing substantial work, be able to say what needs to change, who needs
@@ -17,8 +36,9 @@ unclear.
 
 ## 2. Make the next owner clear
 
-Name the person responsible for the next action. Several people may help, but
-"the team" is not enough when follow-through matters.
+Name the person responsible for the next action. A request to take over
+leaves the current owner responsible until the receiving lead accepts
+the work. Confirm the next step with both people.
 
 ## 3. Keep one shared copy
 
@@ -65,25 +85,6 @@ it safe for other people to ask questions too. Name the people who contributed.
 
 Tell the people affected when a decision is made, work is completed, a request
 is declined, or the plan changes. Make sure remaining actions have an owner.
-
-## When priorities change
-
-A new request should come with a priority decision. Ask what should stop, move,
-or receive less attention.
-
-Staff should not be expected to hide a workload problem through unpaid time,
-skipped checks, or silent delay. Managers are responsible for helping resolve
-priority conflicts.
-
-## When another requirement controls
-
-Follow current City policy, applicable law, a collective bargaining agreement,
-a safety rule, an accommodation, a security requirement, or another formal
-instruction that controls the work.
-
-A person may use Human Resources, Equal Employment Opportunity, Ethics, safety,
-union, whistleblower, legal, or another applicable formal route directly. These
-norms do not require manager approval before using a protected route.
 
 For practical guidance, read the
 [Productivity and Collaboration Playbook](productivity-and-collaboration-playbook.md).

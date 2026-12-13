@@ -1,44 +1,21 @@
 # Permit Stat
 
-{{ page_header(summary="CitiStat brief for Permit.") }}
+Permit Stat examines how residents, homeowners, contractors, developers, and small businesses navigate permitting. It follows applications across departments, including the information applicants receive, the time each review takes, and what happens when another agency needs to act.
 
-| **Field**                      | **Value**                                                                                                            |
-|--------------------------------|----------------------------------------------------------------------------------------------------------------------|
-| Government Cluster             | Community and Economic Development                                                                                   |
-| Stat Type                      | Thematic Stat                                                                                                        |
-| Executive Sponsor / Authorizer | Deputy Mayor for Community and Economic Development                                                                  |
-| Primary Agency / Agencies      | DHCD / Permitting and Development Services, BCIT, DOT, DPW, Fire, Planning, DCPBL, and review partners               |
-| OPI lead                        | OPI-operated / Data Team-led with agency partners                                                                    |
-| Core Data Product              | Permitting performance dashboard                                                                                     |
+**Agencies and partners**<br>
+Permitting staff and reviewers from each agency involved in the application.
 
-## Purpose
+## Review times and applicant communication
 
-Permit Stat focuses on the permitting system that residents, homeowners, developers, small businesses, and contractors rely on to invest in Baltimore. It examines whether the permitting process is timely, transparent, predictable, and easy to navigate.
+For a delayed application, mark when one review ended and when the next reviewer could act. Check what the applicant saw in between. Compare the wait with similar applications in the backlog.
 
-## Staff Purpose
+## Core management questions
 
-Staff use Permit Stat to review application backlogs, review timelines, process handoffs, applicant communication, system issues, and reforms tied to the permitting experience.
+- Which review steps account for the longest waits?
+- Can applicants tell what information is missing and who needs to act next?
 
-## Core Management Questions
+## Related work
 
-- Are permit applications moving through review in a timely and predictable way?
-- Where are handoffs, review steps, or system issues slowing applications?
-- Are applicants receiving clear guidance and timely communication?
-- What process, data, or product changes would reduce friction?
+[Housing Stat](housing-stat.md) covers rental licensing, inspections, and housing conditions.
 
-## Starter Focus Areas
-
-- Permit cycle time, backlog, and review-step visibility
-- SOPs, process maps, and applicant communication
-- Operational and resident-facing permitting dashboards
-
-## Standard Artifacts and Data Products
-
-- Pre-meeting memo, Stat deck, follow-up memo, and follow-up tracker.
-- Core data product: Permitting performance dashboard.
-
-## Tiger Team / Delivery Triggers
-
-- Permit bottleneck requiring multiple agency reviewers to change workflow
-- Applicant communication or portal issue requiring product discovery
-- Data quality issue affecting permit prioritization or public transparency
+[All Stat briefs](index.md) · [Preparing for a Stat](../index.md#new-to-citistat-start-here) · [Follow-up memo](../templates.md#template-3-follow-up-memo)

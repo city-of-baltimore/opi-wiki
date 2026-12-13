@@ -1,44 +1,23 @@
 # Clean Stat
 
-{{ page_header(summary="CitiStat brief for Clean.") }}
+Clean Stat looks at conditions on Baltimore’s blocks and public spaces. It brings together sanitation, vacant property maintenance, illegal dumping prevention, enforcement, and community cleanup efforts. The central question is whether conditions improve and stay that way.
 
-| **Field**                      | **Value**                                                                                                  |
-|--------------------------------|------------------------------------------------------------------------------------------------------------|
-| Government Cluster             | Operations and Infrastructure                                                                              |
-| Stat Type                      | Thematic Stat                                                                                              |
-| Executive Sponsor / Authorizer | Deputy Mayor for Operations                                                                                |
-| Primary Agency / Agencies      | DPW, DHCD, DOT, ECB, Clean Corps, BCRP, community partners, and other agencies as needed                   |
-| OPI lead                        | OPI-operated / Performance Team with delivery support as needed                                            |
-| Core Data Product              | Clean Block Scorecard and cleanliness hotspot dashboard                                                    |
+**Agencies and partners**<br>
+Public Works, Housing, Transportation, Recreation and Parks, enforcement staff, and community partners.
 
-## Purpose
+## Vacant lots and illegal dumping
 
-Clean Stat focuses on Baltimore’s citywide cleanliness system. It coordinates sanitation, vacant property maintenance, illegal dumping response, enforcement, public realm conditions, community cleanups, and hotspot reduction.
+Compare the sites agencies clean with the places that need another visit. Look for patterns in maintenance needs, enforcement, and cleanup activity.
 
-## Staff Purpose
+## Core management questions
 
-Staff use Clean Stat to coordinate work across agencies and partners. It should not duplicate Solid Waste Stat. Solid Waste Stat manages DPW sanitation performance; Clean Stat manages the cross-agency strategy required to make Baltimore visibly cleaner.
+- Where does dumping return after cleanup?
+- Which sites need action from more than one agency?
 
-## Core Management Questions
+## Related work
 
-- Which places are persistently dirty or experiencing repeat dumping?
-- Are sanitation, enforcement, vacant property, and community cleanup strategies aligned?
-- Which hotspots need cross-agency intervention rather than routine service?
-- What evidence shows that conditions improved block by block?
+One Clean Stat review asked agencies to explain how they transfer 311 grounds maintenance requests to the agency responsible for the property.
 
-## Starter Focus Areas
+[Solid Waste Stat](solid-waste-stat.md) focuses on sanitation operations.
 
-- Clean Block Scorecard and hotspot narrowing
-- Illegal dumping prevention, response, and enforcement coordination
-- Vacant lot maintenance and public realm condition improvements
-
-## Standard Artifacts and Data Products
-
-- Pre-meeting memo, Stat deck, follow-up memo, and follow-up tracker.
-- Core data product: Clean Block Scorecard and cleanliness hotspot dashboard.
-
-## Tiger Team / Delivery Triggers
-
-- Persistent cleanliness hotspot despite routine service
-- Illegal dumping pattern requiring enforcement, prevention, and cleanup coordination
-- Neighborhood or corridor cleanliness issue requiring a tiger team
+[All Stat briefs](index.md) · [Preparing for a Stat](../index.md#new-to-citistat-start-here) · [Follow-up memo](../templates.md#template-3-follow-up-memo)

@@ -1,259 +1,327 @@
-/* Organization chart.
-   The chart is semantic HTML sourced from docs/_data/people.yml. CSS provides
-   the visual hierarchy and responsive stacking; no separate image asset is
-   required to keep the org structure current. */
-
+/* One tree on wide pages. Reflow to the same named reporting groups on phones. */
 .md-typeset .opi-org-chart {
-  --org-line: #c9d3dc;
-  --org-card-width: 8rem;
-  --org-card-height: 3.55rem;
-  --org-gap: 0.55rem;
-  --org-wide-width: calc(var(--org-card-width) + var(--org-card-width) + var(--org-gap));
-  --org-chart-width: calc(
-    var(--org-card-width) + var(--org-card-width) + var(--org-wide-width) +
-      var(--org-gap) + var(--org-gap)
-  );
-  --org-card-fill: #f7fbfc;
-  --org-card-border: #506274;
-  --org-card-text: #182433;
-  --org-manager-fill: #2d4157;
-  --org-manager-border: #1d2c3c;
-  --org-manager-text: #fff;
-  margin: 1.4rem 0 2rem;
-  overflow-x: auto;
-  color: var(--opi-text);
-}
-
-.md-typeset .opi-org-chart__caption {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0 0 0 0);
-  white-space: nowrap;
-}
-
-.opi-org-chart__leadership {
-  display: grid;
-  justify-items: center;
-}
-
-.opi-org-chart__leadership > .opi-org-chart__node + .opi-org-chart__node {
-  margin-top: 0.8rem;
-}
-
-.opi-org-chart__leadership > .opi-org-chart__node:not(:last-child)::after,
-.opi-org-chart__columns::before,
-.opi-org-chart__column::before,
-.opi-org-chart__split::before,
-.opi-org-chart__subcolumn::before {
-  position: absolute;
-  background: var(--org-line);
-  content: "";
-}
-
-.opi-org-chart__leadership > .opi-org-chart__node:not(:last-child)::after {
-  right: 50%;
-  bottom: -0.8rem;
-  width: 2px;
-  height: 0.8rem;
-}
-
-.opi-org-chart__columns {
-  display: grid;
-  position: relative;
-  grid-template-columns:
-    var(--org-card-width)
-    var(--org-card-width)
-    var(--org-wide-width);
-  gap: var(--org-gap);
-  width: var(--org-chart-width);
-  max-width: 100%;
-  margin-top: 1.9rem;
-  margin-inline: auto;
-  padding-top: 1.5rem;
-}
-
-.opi-org-chart__columns::before {
-  top: 0;
-  right: calc(var(--org-wide-width) / 2);
-  left: calc(var(--org-card-width) / 2);
-  height: 2px;
-}
-
-.opi-org-chart__column,
-.opi-org-chart__subcolumn {
-  display: flex;
-  position: relative;
-  flex-direction: column;
-  align-items: center;
-  min-width: 0;
-}
-
-.opi-org-chart__column::before,
-.opi-org-chart__subcolumn::before {
-  top: -1.5rem;
-  left: 50%;
-  width: 2px;
-  height: 1.5rem;
-}
-
-.opi-org-chart__split {
-  display: grid;
-  position: relative;
-  grid-template-columns: repeat(2, var(--org-card-width));
-  gap: var(--org-gap);
-  width: var(--org-wide-width);
-  max-width: 100%;
-  margin-top: 1rem;
-  padding-top: 1.5rem;
-}
-
-.opi-org-chart__split::before {
-  top: 0;
-  right: 25%;
-  left: 25%;
-  height: 2px;
-}
-
-.opi-org-chart__reports {
-  display: grid;
-  gap: 0.48rem;
-  margin-top: 0.7rem;
-}
-
-.opi-org-chart__node {
-  display: flex;
-  position: relative;
-  flex-direction: column;
-  justify-content: center;
-  width: var(--org-card-width);
-  min-height: var(--org-card-height);
-  padding: 0.55rem 0.55rem;
-  border: 2px solid var(--org-card-border);
-  border-radius: 5px;
-  background: var(--org-card-fill);
-  color: var(--org-card-text);
-  text-align: center;
-}
-
-.opi-org-chart__node[data-org-level="mayor"],
-.opi-org-chart__node[data-org-level="city"] {
-  min-height: auto;
-  padding: 0.1rem 0;
-  border: 0;
-  background: transparent;
-}
-
-.opi-org-chart__node[data-org-level="executive"] {
-  border-color: var(--org-manager-border);
-  background: var(--org-manager-fill);
-  color: var(--org-manager-text);
-}
-
-.opi-org-chart__node[data-org-level="senior-lead"],
-.opi-org-chart__node[data-org-level="manager"] {
-  border-color: var(--org-manager-border);
-  border-top-color: var(--opi-gold);
-  border-top-width: 4px;
-  background: var(--org-manager-fill);
-  color: var(--org-manager-text);
-}
-
-.opi-org-chart__node--staff {
-  min-height: var(--org-card-height);
-  padding-block: 0.48rem;
-}
-
-.opi-org-chart__title,
-.opi-org-chart__name {
   display: block;
+  width: 100%;
+  margin: 1rem 0;
+  scroll-margin-top: 7rem;
+  container-type: inline-size;
+  --wire: #6b7f94;
+  --ink: #172434;
+  --gutter: 0.36rem;
+  --stem: 0.65rem;
   font-family: var(--opi-font-heading);
-  line-height: 1.18;
-}
-
-.opi-org-chart__title {
-  font-size: 0.6rem;
-  font-weight: 500;
-}
-
-.opi-org-chart__name {
-  margin-top: 0.16rem;
-  font-size: 0.6rem;
-  font-weight: 800;
-}
-
-.opi-org-chart__node[data-org-level="mayor"] .opi-org-chart__title,
-.opi-org-chart__node[data-org-level="city"] .opi-org-chart__title {
-  font-size: 0.8rem;
-  font-weight: 500;
-}
-
-.opi-org-chart__node[data-org-level="mayor"] .opi-org-chart__name,
-.opi-org-chart__node[data-org-level="city"] .opi-org-chart__name {
-  font-size: 0.8rem;
+  color: var(--opi-text);
+  text-align: center;
+  line-height: 1.24;
 }
 
 [data-md-color-scheme="slate"] .md-typeset .opi-org-chart {
-  --org-line: #41506a;
-  --org-card-fill: #162131;
-  --org-card-border: #38506c;
-  --org-card-text: #f4f7fb;
-  --org-manager-fill: #2d4157;
-  --org-manager-border: #59728e;
-  --org-manager-text: #fff;
+  --wire: #8b9fb7;
+  --ink: #233448;
 }
 
-@media (max-width: 980px) {
-  .opi-org-chart__columns,
-  .opi-org-chart__split {
-    grid-template-columns: 1fr;
-    width: 100%;
+.opi-org-chart [data-team="directors-office"] {
+  --lead: #73500d;
+  --member: #876015;
+}
+
+.opi-org-chart [data-team="performance"] {
+  --lead: #125c56;
+  --member: #176f67;
+}
+
+.opi-org-chart [data-team="data-and-analytics"] {
+  --lead: #223f68;
+  --member: #245e90;
+}
+
+.opi-org-chart [data-team="innovation-lab"] {
+  --lead: #623482;
+  --member: #79498f;
+}
+
+.md-typeset .opi-org-chart__caption,
+.opi-org-chart__supervisor {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.opi-org-chart__node {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.1rem;
+  padding: 0.39rem 0.38rem;
+  border-radius: 0.28rem;
+  background: var(--lead, var(--ink));
+  color: #fff;
+  font-size: 0.73rem;
+  overflow-wrap: anywhere;
+}
+
+.opi-org-chart__node .opi-org-chart__name {
+  font-weight: 800;
+}
+
+.opi-org-chart__title {
+  font-size: 0.66rem;
+  text-wrap: balance;
+}
+
+.opi-org-chart__focus {
+  order: -1;
+  padding-bottom: 0.1rem;
+  color: #fff;
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.035em;
+}
+
+.opi-org-chart__city {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem 1.3rem;
+  margin-bottom: 0.65rem;
+}
+
+.opi-org-chart__city .opi-org-chart__node {
+  flex-direction: row-reverse;
+  flex-wrap: wrap-reverse;
+  align-items: baseline;
+  gap: 0.2rem;
+  background: transparent;
+  padding: 0;
+  color: var(--opi-text);
+}
+
+.opi-org-chart__city .opi-org-chart__title {
+  color: var(--opi-text-muted);
+}
+
+.opi-org-chart__node[data-org-level="executive"] {
+  max-width: 17rem;
+  margin-inline: auto;
+  border-top: 3px solid var(--opi-gold);
+  font-size: 0.85rem;
+}
+
+.opi-org-chart__side {
+  position: relative;
+  display: grid;
+  gap: 0.4rem;
+  padding-block: var(--stem);
+}
+
+.opi-org-chart__side .opi-org-chart__focus {
+  order: 1;
+  padding: 0;
+  color: #ffe6a1;
+  font-size: 0.63rem;
+  letter-spacing: 0;
+  text-wrap: balance;
+}
+
+.opi-org-chart__branch {
+  position: relative;
+  min-width: 0;
+  scroll-margin-top: 7rem;
+}
+
+.opi-org-chart__staff {
+  margin: 0.45rem 0;
+  text-align: left;
+}
+
+.opi-org-chart__staff .opi-org-chart__node {
+  align-items: flex-start;
+  padding-left: 0.6rem;
+  background: var(--member);
+}
+
+.opi-org-chart__item {
+  position: relative;
+  padding: 0.32rem 0 0 0.66rem;
+}
+
+.opi-org-chart__item:not(:last-child)::before,
+.opi-org-chart__item:last-child > .opi-org-chart__node::before,
+.opi-org-chart__item > .opi-org-chart__node::after {
+  position: absolute;
+  left: -0.66rem;
+  content: "";
+}
+
+.opi-org-chart__item:not(:last-child)::before {
+  inset: 0 auto 0 0;
+  border-left: 1px solid var(--wire);
+}
+
+/* Stop halfway down the card, even if a nested group follows that card. */
+.opi-org-chart__item:last-child > .opi-org-chart__node::before {
+  top: -0.32rem;
+  bottom: 50%;
+  border-left: 1px solid var(--wire);
+}
+
+.opi-org-chart__item > .opi-org-chart__node::after {
+  top: 50%;
+  width: 0.66rem;
+  border-top: 1px solid var(--wire);
+}
+
+.opi-org-chart__staff .opi-org-chart__staff {
+  margin: 0.45rem 0 0 0.6rem;
+}
+
+.opi-org-chart__node + .opi-org-chart__label {
+  margin-top: 0.8rem;
+}
+
+.opi-org-chart__label {
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+.opi-org-chart__branches,
+.opi-org-chart__pair {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.opi-org-chart__pair {
+  gap: 0.4rem;
+}
+
+@container (min-width: 17rem) {
+  .opi-org-chart__pair {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 calc(2 * var(--gutter));
   }
 
-  .opi-org-chart__columns::before,
-  .opi-org-chart__split::before,
-  .opi-org-chart__column::before,
-  .opi-org-chart__subcolumn::before {
+  .opi-org-chart__manager > .opi-org-chart__node {
+    height: 100%;
+  }
+}
+
+@container (17rem <= width < 25rem) {
+  .opi-org-chart__pair > div:not(.opi-org-chart__manager) {
+    grid-column: 1 / -1;
+  }
+}
+
+@container (min-width: 25rem) {
+  .opi-org-chart__city .opi-org-chart__node + .opi-org-chart__node::before {
+    position: absolute;
+    left: -0.65rem;
+    height: 1em;
+    border-left: 1px solid var(--wire);
+    content: "";
+  }
+}
+
+@container (min-width: 38rem) {
+  .opi-org-chart__label {
     display: none;
   }
 
-  .opi-org-chart__column,
-  .opi-org-chart__subcolumn {
-    max-width: 28rem;
+  /* The last branch spans the two managers' columns. Both side positions
+     connect to the main stem before it forks toward the team leads. */
+  .opi-org-chart__branches {
+    position: relative;
+    grid-template-columns: 1fr 1fr 2fr;
+    gap: 0;
+  }
+
+  .opi-org-chart__branch {
+    padding: var(--stem) var(--gutter) 0;
+  }
+
+  .opi-org-chart__branch > .opi-org-chart__node {
+    min-height: 4.4rem;
+  }
+
+  .opi-org-chart__side {
+    padding-left: calc(50% + 1rem);
+    justify-items: start;
+  }
+
+  .opi-org-chart__side > .opi-org-chart__node {
+    width: min(100%, 11.8rem);
+  }
+
+  .opi-org-chart__branch[data-team="data-and-analytics"] > .opi-org-chart__node {
+    width: 53%;
     margin-inline: auto;
-    width: 100%;
   }
 
-  .opi-org-chart__reports {
-    justify-items: center;
-    width: 100%;
+  .opi-org-chart__side::before,
+  .opi-org-chart__branch::before,
+  .opi-org-chart__manager::before {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    border-left: 1px solid var(--wire);
+    content: "";
   }
 
-  .opi-org-chart__node,
-  .opi-org-chart__node[data-org-level="executive"] {
-    width: min(100%, 18rem);
-  }
-}
-
-@media (max-width: 640px) {
-  .md-typeset .opi-org-chart {
-    margin-inline: -0.2rem;
+  .opi-org-chart__side > .opi-org-chart__node::before {
+    position: absolute;
+    right: 100%;
+    top: 50%;
+    width: 1rem;
+    border-top: 1px solid var(--wire);
+    content: "";
   }
 
-  .md-typeset .opi-org-chart__caption {
-    font-size: 0.92rem;
+  .opi-org-chart__branches::before,
+  .opi-org-chart__pair::before {
+    position: absolute;
+    top: 0;
+    left: 12.5%;
+    right: 25%;
+    border-top: 1px solid var(--wire);
+    content: "";
   }
 
-  .opi-org-chart__columns {
-    gap: 0.82rem;
+  .opi-org-chart__branch::before,
+  .opi-org-chart__manager::before {
+    height: var(--stem);
+  }
+
+  .opi-org-chart__pair {
+    position: relative;
+  }
+
+  .opi-org-chart__pair::before {
+    inset-inline: calc(25% - var(--gutter) / 2);
+  }
+
+  .opi-org-chart__manager {
+    position: relative;
+    padding-top: var(--stem);
+  }
+
+  .opi-org-chart__staff,
+  .opi-org-chart__staff .opi-org-chart__staff {
+    margin: 0 0 0 0.4rem;
+  }
+
+  .opi-org-chart__staff .opi-org-chart__node {
+    padding-block: 0.34rem;
   }
 }
 
 @media print {
   .md-typeset .opi-org-chart {
     break-inside: avoid;
-    overflow: visible;
+    print-color-adjust: exact;
   }
 }

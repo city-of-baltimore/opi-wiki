@@ -18,22 +18,18 @@ ALLOWED_DUPLICATE_DESTINATIONS = {
     "what-we-do/services/cross-agency-delivery/service-definition.md",
     "what-we-do/services/cross-agency-delivery/index.md",
     # Added with the How We Work regroup and source-placement cleanup:
-    "how-we-work/organization/org-structure.md",
+    "about-us/our-teams/org-structure.md",
     "how-we-work/index.md",
     # The two operating-model omnibus pages folded into the canonical loop page:
     "how-we-work/how-work-moves-through-opi.md",
-    # Our Teams folded under About Us (performance pages have 2 legacy paths each):
+    # Team landing pages absorb the former About, Strategy and Theory of Change pages.
     "about-us/our-teams/performance/index.md",
-    "about-us/our-teams/performance/about-performance.md",
-    # July 2026 content consolidation: each team's About page absorbs its retired
-    # Strategy and Theory-of-Change pages; the BIC 7-pager collapses to 4; the
-    # CitiStat Method Playbook absorbs the Staff Quick Reference.
-    "about-us/our-teams/data-and-analytics/about-data-analytics.md",
-    "about-us/our-teams/innovation-lab/about-innovation-lab.md",
-    "about-us/our-teams/directors-office/about-admin-ops.md",
-    "what-we-do/products/baltimore-intelligence-center/index.md",
-    "what-we-do/products/baltimore-intelligence-center/architecture-and-roadmap.md",
-    "what-we-do/products/baltimore-intelligence-center/products-and-capabilities.md",
+    "about-us/our-teams/data-and-analytics/index.md",
+    "about-us/our-teams/innovation-lab/index.md",
+    "about-us/our-teams/directors-office/index.md",
+    "what-we-do/programs/baltimore-intelligence-center/index.md",
+    "what-we-do/programs/baltimore-intelligence-center/architecture-and-roadmap.md",
+    "what-we-do/programs/baltimore-intelligence-center/products-and-capabilities.md",
     "what-we-do/programs/citistat/method-playbook.md",
     # BIC's Responsible data & AI page folded into the Data Governance program.
     "what-we-do/programs/data-governance/index.md",

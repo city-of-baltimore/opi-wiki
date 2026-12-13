@@ -1,12 +1,15 @@
-- meta: Explainer
-  title: "How Work Moves Through OPI"
-  body: "How OPI moves from performance signal to practical solution to sustained improvement."
+- meta: Agency partners
+  title: How Work Moves Through OPI
+  body: See when a problem calls for a Stat, a data review, a Tiger Team or a decision memo.
   href: how-work-moves-through-opi/
-- meta: Section
-  title: "Organization"
-  body: "OPI's leadership chart, team leads, and operating structure."
-  href: organization/
+  link_label: Choose a next step
+- meta: Organization
+  title: See who reports to whom
+  body: Find the organization chart and team responsibilities.
+  href: ../about-us/our-teams/org-structure/
+  link_label: Find the org chart
 - meta: Staff Guide
-  title: "Joining and Working at OPI"
-  body: "Orientation, working norms, shared-work practices, and reciprocal expectations for staff and managers."
+  title: Joining and working at OPI
+  body: Prepare for your first day, review working norms and performance expectations, or look up leadership commitments.
   href: handbook/
+  link_label: Open the Staff Guide

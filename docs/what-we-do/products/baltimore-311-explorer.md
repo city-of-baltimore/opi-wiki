@@ -1,21 +1,15 @@
 # Baltimore 311 Explorer
 
-{{ page_header(summary="An explorer that lets anyone browse Baltimore City 311 service requests.", category="OPI · PRODUCT") }}
+Use the [Baltimore 311 Explorer](https://balt-311-explorer.fly.dev/) to see where and when people report problems to the City. You can compare service requests by type, neighborhood, date, and status.
 
-The Baltimore 311 Explorer is an interactive tool for looking at the City's 311 service requests: the potholes, missed pickups, broken streetlights, and other issues residents report. It turns the 311 record into something anyone can browse, map, and summarize.
+## How to compare requests
 
-Explore it at [balt-311-explorer.fly.dev](https://balt-311-explorer.fly.dev).
+Select a request type and date range, then choose a neighborhood. Check whether the results include closed requests. Use the map to locate reports and the table to compare their dates and status. Check the last update before drawing conclusions about recent calls.
 
-## What you can do
+## What the count tells you
 
-The explorer shows 311 service requests on a map and in summary views, with filters so you can focus on a request type, an area, or a time range. It reads from a published 311 dataset that refreshes on a schedule, and it shows when the data was last updated so you know how current it is.
+Several reports can describe the same problem. A request could also close when someone refers it to another team. A closed request alone doesn’t tell you whether a crew repaired the street.
 
-## How it fits OPI's work
+For a neighborhood comparison, use the same type of request and time period in each area. Record your filters so someone else can repeat the comparison. Note any reports you couldn’t place on a map.
 
-The 311 Explorer is part of OPI's [Citywide Data and Analytics](../services/citywide-data-and-analytics.md) work: it takes an operational dataset the City already collects and makes it available for anyone to explore and use. The [Innovation Lab](../../about-us/our-teams/innovation-lab/index.md) builds it on the City's [data platform](baltimore-city-data-platform.md).
-
-## Read alongside
-
-- [Citywide Data and Analytics](../services/citywide-data-and-analytics.md)
-- [Baltimore City Data Platform](baltimore-city-data-platform.md)
-- [Open Data](../programs/open-data/index.md): the City's open data program
+See [Open Baltimore](https://data.baltimorecity.gov/search) for published records and [311 Stat](../programs/citistat/portfolio/311-stat.md) for how the City reviews service requests.

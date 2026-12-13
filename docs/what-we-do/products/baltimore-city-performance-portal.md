@@ -1,21 +1,15 @@
 # Baltimore City Performance Portal
 
-{{ page_header(summary="A portal for residents, partners, and City staff to browse Baltimore's agency plans, services, and performance measures.", category="OPI · PRODUCT") }}
+The [Baltimore City Performance Portal](https://balt-performance-portal.fly.dev/) brings together agency performance plans, service measures, targets, and reported results.
 
-The Baltimore City Performance Portal lets residents, partners, and City staff see how Baltimore is performing. It brings the City's agency plans, services, and performance measures into one place, so anyone can look up what an agency set out to do and how it is doing against those commitments.
+## Find an agency plan
 
-Explore it at [balt-performance-portal.fly.dev](https://balt-performance-portal.fly.dev).
+Choose an agency and fiscal year, then look for the service you’re interested in. Open a measure to see what the agency counts, how it calculates the result, and which period it covers.
 
-## What you can do
+## Compare results fairly
 
-The portal opens on a citywide explorer of agency plans. From there you can open an agency's detail page to see its services and the measures that track them, and read quarterly and annual performance for each measure across fiscal years and reporting periods. Filters, tables, and charts stay in sync as you narrow the view, detail panels add context on a selected measure, and you can export what you are looking at to CSV.
+A target is the result the agency aims for. An actual result describes what it reported for that period. If a result is missing, check [when results are due](https://balt-performance-portal.fly.dev/methodology#schedule) before drawing a conclusion. A blank cell does not mean zero.
 
-## How it fits OPI's work
+Before comparing years, check whether the definition changed and whether both figures cover the same length of time. Use **Download table (CSV)** to work with the agency’s measures in a spreadsheet.
 
-The portal makes the plans and measures behind [Citywide Performance Management](../services/citywide-performance-management.md) and the [CitiStat program](../programs/citistat/index.md) available in one place. The [Innovation Lab](../../about-us/our-teams/innovation-lab/index.md) builds it, and it runs on the City's performance data.
-
-## Read alongside
-
-- [Citywide Performance Management](../services/citywide-performance-management.md)
-- [CitiStat program](../programs/citistat/index.md)
-- [Performance team](../../about-us/our-teams/performance/index.md)
+See [CitiStat and Performance Management](../services/citywide-performance-management.md) for how agencies and OPI use measures to decide what needs attention.

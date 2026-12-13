@@ -1,44 +1,21 @@
 # Capital Stat
 
-{{ page_header(summary="CitiStat brief for Capital.") }}
+Capital Stat follows major City investments from planning and funding through construction or implementation. It covers infrastructure, public facilities, public spaces, and technology projects. Staff use it to identify decisions that affect project cost, timing, or readiness.
 
-| **Field**                      | **Value**                                                                                                                                                    |
-|--------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Government Cluster             | City Administrator                                                                                                                                           |
-| Stat Type                      | Thematic Stat                                                                                                                                                |
-| Executive Sponsor / Authorizer | City Administrator, with Deputy Mayor for Operations and relevant portfolio sponsors as needed                                                               |
-| Primary Agency / Agencies      | DGS, DOT, DPW, BCRP, Finance/BBMR, Law, Procurement, Planning, and agency capital owners                                                                      |
-| OPI lead                        | OPI-operated / Performance Team with delivery support as needed                                                                                              |
-| Core Data Product              | Capital project portfolio and delivery risk dashboard                                                                                                        |
+**Agencies and partners**<br>
+Agencies responsible for capital projects, with planning, budget, procurement, and legal staff.
 
-## Purpose
+## Project readiness and risk
 
-Capital Stat focuses on Baltimore’s capital delivery system: how the City plans, funds, coordinates, and completes major infrastructure, facilities, public realm, and technology-related capital projects. It helps leadership see where projects are on track, where they are delayed, what decisions are needed, and how capital work connects to mayoral priorities and neighborhood outcomes.
+Compare planned milestones with funding, contract, and permit status. Identify which neighborhoods depend on the project and what a delay means for them.
 
-## Staff Purpose
+## Core management questions
 
-Staff use Capital Stat to review project status, funding readiness, procurement and contracting barriers, schedule and cost risk, interagency dependencies, and coordination among capital-owning agencies.
+- Which projects are at risk of missing a milestone?
+- What funding, contracting, permitting, or utility decisions could change the schedule?
 
-## Core Management Questions
+## Related work
 
-- Which capital projects are on track, delayed, blocked, or at risk?
-- What decisions are needed to move priority projects forward?
-- Where are procurement, permitting, utilities, funding, or interagency dependencies slowing delivery?
-- How does capital investment align to mayoral priorities, equity, and neighborhood outcomes?
+[Finance Stat](finance-stat.md) covers purchasing and financial processes across the City. Capital Stat follows the effect of those processes on a project.
 
-## Starter Focus Areas
-
-- Priority project readiness and risk management
-- Procurement / contracting / permitting bottlenecks
-- Geographic visibility into capital investments and neighborhood outcomes
-
-## Standard Artifacts and Data Products
-
-- Pre-meeting memo, Stat deck, follow-up memo, and follow-up tracker.
-- Core data product: Capital project portfolio and delivery risk dashboard.
-
-## Tiger Team / Delivery Triggers
-
-- Priority project delayed by cross-agency dependency
-- Cost escalation or schedule risk requiring executive decision
-- Capital coordination issue requiring tiger team support
+[All Stat briefs](index.md) · [Preparing for a Stat](../index.md#new-to-citistat-start-here) · [Follow-up memo](../templates.md#template-3-follow-up-memo)

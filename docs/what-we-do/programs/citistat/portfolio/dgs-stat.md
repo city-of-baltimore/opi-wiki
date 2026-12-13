@@ -1,44 +1,21 @@
 # DGS Stat
 
-{{ page_header(summary="CitiStat brief for DGS.") }}
+DGS Stat covers the facilities and fleet that City agencies rely on. Work orders and information from the agencies that use these services can help identify gaps in repairs and equipment availability.
 
-| **Field**                      | **Value**                                                                                                                                            |
-|--------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Government Cluster             | Operations and Infrastructure                                                                                                                        |
-| Stat Type                      | Agency Stat                                                                                                                                          |
-| Executive Sponsor / Authorizer | Deputy Mayor for Operations                                                                                                                          |
-| Primary Agency / Agencies      | Department of General Services                                                                                                                       |
-| OPI lead                        | OPI-operated / Performance Team                                                                                                                      |
-| Core Data Product              | Facilities and fleet readiness dashboard                                                                                                             |
+**Agencies and partners**<br>
+Department of General Services and the agencies using its facilities and fleet.
 
-## Purpose
+## Maintenance and readiness
 
-DGS Stat focuses on the buildings, fleet, facilities, energy, and internal services that City agencies rely on to deliver public services. Residents rarely see DGS directly, but they feel it when facilities, vehicles, and equipment are not ready.
+Review older work orders, vendor documentation, preventive maintenance, and replacement plans alongside the facilities and vehicles agencies need.
 
-## Staff Purpose
+## Core management questions
 
-Staff use DGS Stat to manage facilities work orders, fleet readiness, preventive maintenance, vendor performance, emergency facility needs, and customer agency support.
+- Where are open work orders affecting an agency’s ability to deliver a service?
+- Which maintenance, replacement, or vendor issues need attention?
 
-## Core Management Questions
+## Related work
 
-- Are facilities and fleet assets ready to support agency operations?
-- Where are aged work orders, vendor delays, or preventive maintenance gaps affecting service delivery?
-- Which customer agencies are experiencing recurring support issues?
-- What investments or process changes would reduce downtime and rework?
+[Capital Stat](capital-stat.md) covers major investments in facilities. DGS Stat also covers the work needed to keep existing facilities and vehicles available.
 
-## Starter Focus Areas
-
-- Aged facilities work orders and vendor documentation
-- Fleet readiness and replacement planning
-- Facility emergency response and customer agency service expectations
-
-## Standard Artifacts and Data Products
-
-- Pre-meeting memo, Stat deck, follow-up memo, and follow-up tracker.
-- Core data product: Facilities and fleet readiness dashboard.
-
-## Tiger Team / Delivery Triggers
-
-- Facility or fleet issue affecting multiple agencies or public service continuity
-- Vendor performance problem requiring procurement or contract action
-- Facilities data quality issue requiring system or process correction
+[All Stat briefs](index.md) · [Preparing for a Stat](../index.md#new-to-citistat-start-here) · [Follow-up memo](../templates.md#template-3-follow-up-memo)

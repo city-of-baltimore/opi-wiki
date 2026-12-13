@@ -1,6 +1,6 @@
 # On Cross-Agency Delivery
 
-{{ page_header(summary="Why some of the city's most important problems can only be solved across agency boundaries.") }}
+{{ page_header(summary="What it looks like to follow through when a problem crosses department lines.") }}
 
 **The Work Lives in the Seams**
 
@@ -58,14 +58,9 @@ Mayor’s Office of Performance and Innovation
 
 ## Read alongside
 
-**[Cross-Agency Delivery](../../what-we-do/services/cross-agency-delivery/index.md):** *what the service owns and how to engage it.*
+- [Working across agencies](../../how-we-work/how-work-moves-through-opi.md#working-across-agencies)
+- [Tiger Teams Playbook](../../resources/reference/tiger-teams-playbook.md)
 
-**[Cross-Agency Delivery: Service Definition](../../what-we-do/services/cross-agency-delivery/service-definition.md):** *the full method, governance, and engagement model.*
+## Who leads the work today? { #plain-language-operating-distinction }
 
-**[Tiger Teams Playbook](../../resources/reference/tiger-teams-playbook.md):** *how OPI runs short-cycle cross-agency improvement work.*
-
-## Plain-language operating distinction
-
-Cross-Agency Delivery is the discipline that helps city government move work across agency boundaries. It is not a new agency and not a substitute for agency leadership. It creates the room, cadence, decision rights, and commitments that let agencies ship together.
-
-The Innovation Lab designs and tests the solution. Cross-Agency Delivery makes sure the agencies required to implement it move together.
+Performance helps agencies coordinate commitments and resolve delays. The Innovation Lab leads Tiger Teams when a service needs deeper investigation and testing. Agencies decide how to run their services and remain responsible for the result.

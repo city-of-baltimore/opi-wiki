@@ -1,98 +1,57 @@
 # CitiStat Portfolio
 
-{{ page_header(summary="The active CitiStat portfolio, with a brief for each Stat.", tagline="A brief for every active Stat.") }}
-
-Baltimore’s CitiStat portfolio is how the City reviews performance across the services, systems, and priorities residents and staff experience most directly. This register documents all 19 active Stats; the fields are defined below.
-
-CitiStat is owned by OPI's Executive Director as CitiStat Director and implemented by agencies; the [Strategic Framework](../strategic-framework.md#governance-and-roles) sets out the full governance chain. OPI leaders may operate selected Stats where the topic aligns with their portfolio, but all Stats follow a common standard: clear purpose, reliable enough data, useful pre-work, disciplined follow-up, evidence of closure, and a published account of progress.
-
-This document is a companion to OPI’s operating model. The operating model explains how OPI organizes work; this register explains what each Stat is for, who sponsors it, what it tracks, what artifacts it produces, and how it can trigger delivery, product, data, or executive action.
+Baltimore uses CitiStat to review both individual agencies and issues that involve several agencies. This guide describes 19 Stat topics, the work each covers, agencies and partners with a role in that work, and questions staff can use to prepare.
 
 ## What the portfolio is for
 
-CitiStat is a management practice, and the portfolio serves three audiences. For residents, it shows how the City is improving services such as 311, permits, clean streets, public safety, recreation, housing, water, and transportation. For staff, each Stat clarifies the evidence, decisions, owners, deadlines, and follow-up expected before and after the session. For leadership, it gives one view of progress, blockers, decisions needed, and what changed.
+Use the briefs to find the right subject for a review. For example, [Solid Waste Stat](solid-waste-stat.md) covers collection routes and sanitation operations. [Clean Stat](clean-stat.md) covers persistent neighborhood conditions that can require several departments to act together.
 
-## Governance
+An **agency Stat** focuses on a department’s services. A **thematic Stat** follows an issue across agencies. Either can use a [place-based review](../strategic-framework.md#the-place-based-model) to examine conditions in a defined area.
 
-Every Stat runs on the same roles and decision rights. OPI's Executive Director owns CitiStat as a program; the Deputy Chief Performance Officer leads it day to day; the CitiStat Program Manager runs independent quality review; and each Stat has a chair or authorizer, an agency owner, and an analyst. The full roles are in the [Method Playbook](../method-playbook.md#roles-and-decision-rights).
-
-## Portfolio metadata
-
-Each Stat is tracked with consistent metadata so the portfolio stays manageable without making each session bureaucratic.
-
-| **Field**                      | **Purpose**                                                                                                               |
-|--------------------------------|---------------------------------------------------------------------------------------------------------------------------|
-| Stat Name                      | Standard name used in decks, memos, and the website.                                                                       |
-| Government Cluster             | Executive portfolio or cluster responsible for sponsorship and authorizing decisions.                                     |
-| Executive Sponsor / Authorizer | Leader with authority to resolve barriers, authorize decisions and follow-ups, and escalate issues.                                      |
-| Primary Agency / Agencies      | Agencies responsible for implementation, data, or operational follow-through.                                             |
-| Stat Type                      | Agency Stat or Thematic Stat.                                                                                             |
-| OPI lead                       | How OPI runs or supports the Stat: OPI-operated, Data Team-led, Director’s Office-led, Deputy Mayor-led / OPI-supported, or method support only. |
-| Core Data Product              | Dashboard, tracker, map, register, scorecard, or portfolio view that anchors the session.                                 |
-| Standard Artifacts             | Pre-meeting memo, Stat deck, follow-up memo, and follow-up tracker. |
-| Delivery Trigger               | Condition that moves an issue to a tiger team, data quality sprint, product discovery, or executive escalation.           |
-
-## Standard artifact suite
-
-Every Stat produces the same core package, so staff, agencies, and sponsors know what to expect. Dashboards, decision logs, and other products are maintained centrally rather than rebuilt for each Stat.
-
-| **Artifact** | **Purpose** |
-| --- | --- |
-| Pre-meeting memo | Frames purpose, agenda, data highlights, risks, decisions needed, and prior follow-ups. |
-| Stat deck | Visual decision support for the session: signal, bottlenecks, options, and follow-ups. |
-| Follow-up memo | Documents follow-ups, owners, due dates, evidence expectations, and escalation path. |
-| Follow-up tracker | The record of open, closed, overdue, and escalated follow-ups. |
-
-## Master Stat portfolio
-
-Agency Stats run monthly. Housing, DOT, Police, and Fire & EMS run as agency Stats today and are moving to a biweekly place-based format as the place-based model takes hold. Calendar details are maintained separately.
-
-| **Stat**              | **Cluster**                        | **Type** | **OPI Lead**          | **Core Data Product**                                   |
-|-----------------------|------------------------------------|----------|-----------------------|---------------------------------------------------------|
-| [311 Stat](311-stat.md)              | Internal Services                  | Thematic | Data Team-led         | 311 performance and resident experience dashboard       |
-| [Tech Stat](tech-stat.md)             | Internal Services                  | Thematic | Data Team-led         | Technology portfolio and service reliability dashboard  |
-| [Capital Stat](capital-stat.md)          | City Administrator                 | Thematic | Performance Team      | Capital project portfolio and delivery risk dashboard   |
-| [Clean Stat](clean-stat.md)            | Operations and Infrastructure      | Thematic | Performance Team      | Clean Block Scorecard and cleanliness hotspot dashboard |
-| [DGS Stat](dgs-stat.md)              | Operations and Infrastructure      | Agency   | Performance Team      | Facilities and fleet readiness dashboard                |
-| [Housing Stat](housing-stat.md)          | Community and Economic Development | Agency   | Performance Team      | Housing and neighborhood conditions dashboard           |
-| [DOT Stat](dot-stat.md)              | Operations and Infrastructure      | Agency   | Performance Team      | Transportation operations dashboard                     |
-| [Downtown Stat](downtown-stat.md)         | Community and Economic Development | Thematic | Performance Team      | Downtown RISE performance dashboard                     |
-| [Finance Stat](finance-stat.md)          | City Administrator                 | Agency   | Performance Team      | Financial operations and compliance dashboard           |
-| [Fire & EMS Stat](fire-and-ems-stat.md)       | Public Safety                      | Agency   | Director’s Office-led | Fire and EMS performance dashboard                      |
-| [Health Stat](health-stat.md)           | Health and Human Services          | Agency   | Performance Team      | Public health service performance dashboard             |
-| [HR & Labor Stat](hr-and-labor-stat.md)       | Internal Services                  | Thematic | Performance Team      | Workforce and hiring pipeline dashboard                 |
-| [Permit Stat](permit-stat.md)           | Community and Economic Development | Thematic | Data Team-led         | Permitting performance dashboard                        |
-| [Police Stat](police-stat.md)           | Public Safety                      | Agency   | Director’s Office-led | Public safety performance dashboard                     |
-| [Rec Stat](rec-stat.md)              | Health and Human Services          | Agency   | Performance Team      | Recreation, parks, and forestry performance dashboard   |
-| [Solid Waste Stat](solid-waste-stat.md)      | Operations and Infrastructure      | Agency   | Performance Team      | Solid waste operations dashboard                        |
-| [Water Stat](water-stat.md)            | Operations and Infrastructure      | Agency   | Performance Team      | Water and wastewater utility performance dashboard      |
-| [Workplace Safety Stat](workplace-safety-stat.md) | Internal Services                  | Thematic | Director’s Office-led | Workplace safety performance dashboard                  |
-| [Youth Stat](youth-stat.md)            | Health and Human Services          | Thematic | Performance Team      | Youth outcomes and initiative tracker                   |
-
-
-## Admission and continuation criteria
-
-A recurring meeting should be called a Stat only when it keeps producing decisions, follow-ups, or learning. The continuation test and right-routine matrix live in the [CitiStat Method Playbook](../method-playbook.md#issue-selection-and-continuation).
-
-## Right-routine decision rule
-
-Not every recurring problem should become a Stat. The first question should be: what management routine does this problem require?
-
-| **If the problem primarily requires...**                                                    | **Use...**                            |
-|---------------------------------------------------------------------------------------------|---------------------------------------|
-| Recurring performance review, executive attention, KPI tracking, and follow-up | Stat                                  |
-| Time-boxed cross-agency implementation and barrier removal                                  | Tiger Team                            |
-| User research, prototyping, workflow redesign, or operational product discovery             | Innovation Lab engagement             |
-| Dataset ownership, data access, open data release, data quality, or governance decision     | Data Governance and Open Data Council |
-| Product ownership, build readiness, launch readiness, or roadmap tradeoff                   | Product Council                       |
-| One-time policy, budget, or executive decision                                              | Decision memo                         |
+<span id="master-stat-portfolio"></span>
 
 ## All Stats
 
 {{ card_grid_from("what-we-do/programs/citistat/portfolio/index.cards.yml") }}
 
+## Governance
+
+OPI’s Executive Director serves as CitiStat Director. The Performance team operates the program with support from all OPI teams. Agencies make operating decisions and carry out their commitments. A meeting sponsor, the person leading the discussion and the person responsible for the work may be different people. See [roles and decision rights](../method-playbook.md#roles-and-decision-rights).
+
+## Planning a review
+
+Confirm the date and participants with the organizer. The briefs describe subject areas. Meeting arrangements and specific assignments can change.
+
+| What to confirm | Why it matters |
+| --- | --- |
+| Chair or authorizer | Who can make the decision or raise it with the right official? |
+| Agency lead and partners | Who runs the service and will carry out the work? |
+| OPI lead | Who coordinates the analysis, meeting materials, and follow-up? |
+| Evidence | Which records, measures, maps, or other data products support the decision? What are their limits? |
+| Previous commitments | What was due, what changed, and what still needs action? |
+
+### What to prepare { #standard-artifact-suite }
+
+The [pre-meeting memo](../templates.md#template-1-pre-meeting-memo) and [slides](../templates.md#template-2-stat-deck) help participants prepare. The [follow-up memo](../templates.md#template-3-follow-up-memo) records the decision, commitments and requests. Use the [tracker](../templates.md#template-4-follow-up-tracker) to follow the work between meetings.
+
+## When to revisit an issue { #admission-and-continuation-criteria }
+
+Check what needs another discussion. The [Method Playbook](../method-playbook.md#issue-selection-and-continuation) explains how to revisit a topic while preserving the [required principal-agency reviews](../strategic-framework.md#the-legal-mandate).
+
+## Choosing the next step
+
+| What is getting in the way? | Where to start |
+| --- | --- |
+| An agency can act within its existing authority. | Ask the responsible manager to decide and check the result. |
+| Agencies need help coordinating known steps or following commitments. | Ask Performance to bring them together and agree on the next review. |
+| Definitions, quality or access are in dispute. | Work with the source agency and [Data & Analytics](../../../../about-us/our-teams/data-and-analytics/index.md). |
+| Staff and residents encounter a recurring difficulty that needs investigation or testing. | Discuss the work with the [Innovation Lab](../../../services/innovation-lab.md). A [Tiger Team](../../../../resources/reference/tiger-teams-playbook.md) may be appropriate for intensive work. |
+| A decision about policy, funding or the future of a product is needed. | Bring options and consequences to the person with the authority to decide. |
+
+The owner of an existing commitment keeps the work and review date until a receiving lead accepts it. See [How Work Moves Through OPI](../../../../how-we-work/how-work-moves-through-opi.md).
+
 ## Read alongside
 
-- [CitiStat Method Playbook](../method-playbook.md): the operating standards every Stat in this portfolio runs on.
-- [CitiStat Strategic Framework](../strategic-framework.md): the strategic frame and portfolio rationale.
-- [About Performance](../../../../about-us/our-teams/performance/about-performance.md): a plain-language overview of the team.
+- [CitiStat Strategic Framework](../strategic-framework.md)
+- [Performance team](../../../../about-us/our-teams/performance/index.md)
+- [Glossary of OPI Terms](../../../../resources/reference/glossary.md)

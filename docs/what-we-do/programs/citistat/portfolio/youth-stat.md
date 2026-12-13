@@ -1,44 +1,21 @@
 # Youth Stat
 
-{{ page_header(summary="CitiStat brief for Youth.") }}
+Youth Stat follows Baltimore’s priorities for children and young people from early childhood through the transition to work. It covers enrollment and family outreach, youth safety, transitions from the youth justice system, and opportunities for young people who are out of school and work.
 
-| **Field**                      | **Value**                                                                                                                   |
-|--------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
-| Government Cluster             | Health and Human Services                                                                                                   |
-| Stat Type                      | Thematic Stat                                                                                                               |
-| Executive Sponsor / Authorizer | Deputy Mayor for Health and Human Services                                                                                  |
-| Primary Agency / Agencies      | MOCFS, MONSE, BPD, DJS, City Schools partners, MOED, BCRP, BCHD, community partners                                         |
-| OPI lead                        | OPI-operated / Performance Team                                                                                             |
-| Core Data Product              | Youth outcomes and initiative tracker                                                                                       |
+**Agencies and partners**<br>
+City youth, education, employment, recreation, and safety programs, with schools and community partners.
 
-## Purpose
+## Access and continuity
 
-Youth Stat focuses on Baltimore’s cradle-to-career youth priorities, including early childhood, youth safety, opportunity youth, career pathways, and coordination among agencies and partners serving young people.
+Review family outreach and early childhood enrollment, youth justice transitions, and connections to education, training, and work.
 
-## Staff Purpose
+## Core management questions
 
-Staff use Youth Stat to align agencies and partners around the Mayor’s youth priorities, track initiative progress, identify service gaps, coordinate youth justice transitions, and connect resources to measurable outcomes.
+- Where do young people lose access to support as they move between programs?
+- Which partners need to coordinate outreach, enrollment, or career opportunities?
 
-## Core Management Questions
+## Related work
 
-- Are youth priorities moving from strategy to implementation?
-- Where are young people falling through handoffs between systems?
-- Which programs, services, or investments need better coordination?
-- How are agencies and partners measuring progress across the cradle-to-career continuum?
+[Rec Stat](rec-stat.md) covers recreation programs and facilities for young people and other residents.
 
-## Starter Focus Areas
-
-- Early childhood enrollment and family outreach
-- Youth justice transition process mapping
-- Opportunity youth and career pathways coordination
-
-## Standard Artifacts and Data Products
-
-- Pre-meeting memo, Stat deck, follow-up memo, and follow-up tracker.
-- Core data product: Youth outcomes and initiative tracker.
-
-## Tiger Team / Delivery Triggers
-
-- Youth service handoff failure requiring multi-agency coordination
-- Priority initiative stalled due to unclear ownership or data gaps
-- Program inventory or outcome tracking need requiring data product support
+[All Stat briefs](index.md) · [Preparing for a Stat](../index.md#new-to-citistat-start-here) · [Follow-up memo](../templates.md#template-3-follow-up-memo)

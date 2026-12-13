@@ -1,44 +1,21 @@
 # Solid Waste Stat
 
-{{ page_header(summary="CitiStat brief for Solid Waste.") }}
+Solid Waste Stat examines the Department of Public Works’ collection and cleaning services, including regular and bulk trash, recycling, street sweeping, and alley cleaning. Staff review missed pickups alongside routes, staffing, equipment, and disposal constraints.
 
-| **Field**                      | **Value**                                                                                                  |
-|--------------------------------|------------------------------------------------------------------------------------------------------------|
-| Government Cluster             | Operations and Infrastructure                                                                              |
-| Stat Type                      | Agency Stat                                                                                                |
-| Executive Sponsor / Authorizer | Deputy Mayor for Operations                                                                                |
-| Primary Agency / Agencies      | DPW Solid Waste and sanitation functions                                                                   |
-| OPI lead                        | OPI-operated / Performance Team                                                                            |
-| Core Data Product              | Solid waste operations dashboard                                                                           |
+**Agencies and partners**<br>
+Department of Public Works.
 
-## Purpose
+## Collection and cleaning performance
 
-Solid Waste Stat focuses on DPW’s sanitation and public right-of-way cleaning functions, including trash collection, recycling, missed pickups, dirty alleys, dirty streets, bulk trash, street sweeping, route performance, staffing, equipment, and disposal constraints.
+Review route completion, missed collections, street sweeping, equipment availability, and disposal site delays. Compare route records with reports about individual stops.
 
-## Staff Purpose
+## Core management questions
 
-Staff use Solid Waste Stat to manage core sanitation operations, improve service reliability, identify route and disposal bottlenecks, monitor on-time completion, and coordinate improvements that make neighborhoods cleaner and services more predictable.
+- Which routes or services are missing scheduled collections?
+- What do crew records and repeat requests show about the places affected?
 
-## Core Management Questions
+## Related work
 
-- Are trash, recycling, sweeping, and right-of-way cleaning services being delivered reliably?
-- Where are route, staffing, equipment, or disposal constraints creating delays?
-- Which service request types or neighborhoods need operational attention?
-- What changes would improve predictability and reduce repeat complaints?
+[Clean Stat](clean-stat.md) covers recurring neighborhood conditions that require coordinated action.
 
-## Starter Focus Areas
-
-- Trash and recycling route reliability
-- Street sweeping and right-of-way cleaning performance
-- Disposal site delays, staffing, and equipment readiness
-
-## Standard Artifacts and Data Products
-
-- Pre-meeting memo, Stat deck, follow-up memo, and follow-up tracker.
-- Core data product: Solid waste operations dashboard.
-
-## Tiger Team / Delivery Triggers
-
-- Sanitation issue requiring DOT, DHCD, DGS, or enforcement coordination
-- Persistent service failure requiring process redesign or field validation
-- Operational tool need for route, asset, or service tracking
+[All Stat briefs](index.md) · [Preparing for a Stat](../index.md#new-to-citistat-start-here) · [Follow-up memo](../templates.md#template-3-follow-up-memo)

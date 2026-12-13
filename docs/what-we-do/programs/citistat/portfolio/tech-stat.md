@@ -1,44 +1,21 @@
 # Tech Stat
 
-{{ page_header(summary="CitiStat brief for Tech.") }}
+Tech Stat covers the technology that City employees and agencies use to deliver services. It examines the reliability of shared systems, how agencies receive support, the progress of technology projects, and how technology decisions are coordinated.
 
-| **Field**                      | **Value**                                                                                                                                                     |
-|--------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Government Cluster             | Internal Services                                                                                                                                             |
-| Stat Type                      | Thematic Stat                                                                                                                                                 |
-| Executive Sponsor / Authorizer | Deputy City Administrator                                                                                                                                     |
-| Primary Agency / Agencies      | BCIT as primary agency; agency CIOs / technology leads from BCRP, BCHD, DPW, Police, Fire, and other major operating agencies                                 |
-| OPI lead                        | OPI-operated / Data Team-led with BCIT and agency CIO participation                                                                                           |
-| Core Data Product              | Technology portfolio and service reliability dashboard                                                                                                        |
+**Agencies and partners**<br>
+Baltimore City Information Technology and technology leads in operating agencies.
 
-## Purpose
+## Shared systems and agency support
 
-Tech Stat focuses on the technology systems, service delivery, and governance practices that help City government operate reliably. BCIT is the primary agency, but major agency CIOs and technology leads should participate because technology performance is experienced across departments.
+Review service desk performance and system reliability alongside the progress of major technology projects. Identify decisions that require several departments.
 
-## Staff Purpose
+## Core management questions
 
-Staff use Tech Stat to review IT project delivery, service desk performance, enterprise system reliability, technology procurement governance, system implementation risks, and agency technology support.
+- Which service issues recur across departments?
+- Where do technology projects need a decision about scope, resources, or responsibilities?
 
-## Core Management Questions
+## Related work
 
-- Are enterprise technology services stable, secure, and responsive to agency needs?
-- Are major technology projects being delivered with clear requirements, governance, and change control?
-- Where are system failures, access issues, or implementation risks affecting service delivery?
-- How are BCIT and agency technology leads coordinating on shared priorities?
+[Capital Stat](capital-stat.md) also covers technology investments that are part of the City’s capital program.
 
-## Starter Focus Areas
-
-- Technology project portfolio visibility
-- Service desk and system reliability performance
-- Agency technology coordination and implementation governance
-
-## Standard Artifacts and Data Products
-
-- Pre-meeting memo, Stat deck, follow-up memo, and follow-up tracker.
-- Core data product: Technology portfolio and service reliability dashboard.
-
-## Tiger Team / Delivery Triggers
-
-- Major system implementation risk
-- Technology dependency blocking a mayoral or agency priority
-- Cross-agency technology issue requiring executive prioritization
+[All Stat briefs](index.md) · [Preparing for a Stat](../index.md#new-to-citistat-start-here) · [Follow-up memo](../templates.md#template-3-follow-up-memo)

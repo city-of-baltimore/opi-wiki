@@ -49,7 +49,7 @@ def _check_table_focus_after_instant_navigation(page: Any, base_url: str, scheme
     if issues:
         return issues
 
-    target_link = page.locator('.md-content a[href*="service-definition/"]').first
+    target_link = page.locator('.md-content a[href*="service-crosswalk/"]').first
     if target_link.count() == 0:
         issues.append(f"Table scroll region ({scheme}, instant navigation): link was not found.")
         return issues
@@ -134,6 +134,8 @@ def _crawl_canonical_routes(browser: Any, target: BrowserTarget) -> list[str]:
                 "desktop",
             )
             issues.extend(navigation_issues)
+            if route == ORG_TARGET_PATH and not navigation_issues:
+                issues.extend(_check_org_chart_state(page, "desktop", "direct load"))
             if route == "/" and not navigation_issues:
                 issues.extend(_check_home_hero_reflow_state(page, "desktop", 1440))
                 issues.extend(_check_home_page_tools_layout_state(page, "desktop", 1440))

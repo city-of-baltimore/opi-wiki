@@ -1,76 +1,95 @@
 - meta: "CitiStat Brief"
   title: "311 Stat"
-  body: "The 311 Stat brief: what we measure, why, and how we use it."
+  body: "Service requests from intake through closure."
   href: 311-stat/
+  link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Capital Stat"
-  body: "The Capital Stat brief: what we measure, why, and how we use it."
+  body: "Capital projects, costs, and delivery schedules."
   href: capital-stat/
+  link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Clean Stat"
-  body: "The Clean Stat brief: what we measure, why, and how we use it."
+  body: "Neighborhood cleanliness and recurring dumping."
   href: clean-stat/
+  link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "DGS Stat"
-  body: "The DGS Stat brief: what we measure, why, and how we use it."
+  body: "City buildings, vehicles, equipment, and maintenance."
   href: dgs-stat/
+  link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "DOT Stat"
-  body: "The DOT Stat brief: what we measure, why, and how we use it."
+  body: "Street safety and transportation conditions by location."
   href: dot-stat/
+  link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Downtown Stat"
-  body: "The Downtown Stat brief: what we measure, why, and how we use it."
+  body: "Downtown services, public spaces, and economic activity."
   href: downtown-stat/
+  link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Finance Stat"
-  body: "The Finance Stat brief: what we measure, why, and how we use it."
+  body: "Purchasing, vendor payments, revenue, and grants."
   href: finance-stat/
+  link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Fire and EMS Stat"
-  body: "The Fire and EMS Stat brief: what we measure, why, and how we use it."
+  body: "Fire prevention, emergency medical services, and readiness."
   href: fire-and-ems-stat/
-- meta: "CitiStat Brief"
-  title: "HR and Labor Stat"
-  body: "The HR and Labor Stat brief: what we measure, why, and how we use it."
-  href: hr-and-labor-stat/
+  link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Health Stat"
-  body: "The Health Stat brief: what we measure, why, and how we use it."
+  body: "Public health services and access to care."
   href: health-stat/
+  link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Housing Stat"
-  body: "The Housing Stat brief: what we measure, why, and how we use it."
+  body: "Housing conditions, code enforcement, and home repairs."
   href: housing-stat/
+  link_label: Open the brief
+- meta: "CitiStat Brief"
+  title: "HR and Labor Stat"
+  body: "Hiring, vacancies, labor relations, and workforce planning."
+  href: hr-and-labor-stat/
+  link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Permit Stat"
-  body: "The Permit Stat brief: what we measure, why, and how we use it."
+  body: "Permit applications and reviews across departments."
   href: permit-stat/
+  link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Police Stat"
-  body: "The Police Stat brief: what we measure, why, and how we use it."
+  body: "Public safety trends and community priorities."
   href: police-stat/
+  link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Rec Stat"
-  body: "The Rec Stat brief: what we measure, why, and how we use it."
+  body: "Recreation centers, parks, forestry, and public programs."
   href: rec-stat/
+  link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Solid Waste Stat"
-  body: "The Solid Waste Stat brief: what we measure, why, and how we use it."
+  body: "Trash, recycling, street sweeping, and sanitation operations."
   href: solid-waste-stat/
+  link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Tech Stat"
-  body: "The Tech Stat brief: what we measure, why, and how we use it."
+  body: "Technology reliability, support, and citywide projects."
   href: tech-stat/
+  link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Water Stat"
-  body: "The Water Stat brief: what we measure, why, and how we use it."
+  body: "Water and wastewater services and infrastructure."
   href: water-stat/
+  link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Workplace Safety Stat"
-  body: "The Workplace Safety Stat brief: what we measure, why, and how we use it."
+  body: "Preventing workplace injuries and supporting City employees."
   href: workplace-safety-stat/
+  link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Youth Stat"
-  body: "The Youth Stat brief: what we measure, why, and how we use it."
+  body: "Early childhood, youth safety, education, and career pathways."
   href: youth-stat/
+  link_label: Open the brief

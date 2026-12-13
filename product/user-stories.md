@@ -10,7 +10,7 @@ complete. They cover understanding OPI, finding content, choosing a next step,
 proposing and reviewing a change, and publishing the website.
 
 The stories describe OPI Foundations. They do not define the detailed workflows
-of the Baltimore Intelligence Center, Baltimore City Data Platform, Baltimore
+of the Baltimore Intelligence Center program, Baltimore City Data Platform, Baltimore
 City Performance Portal, or Baltimore 311 Explorer. This website owns the
 explanation and handoff to those products. Their application behavior belongs
 in their own product contracts.
@@ -157,7 +157,7 @@ Current state: **Available now.**
 
 Acceptance criteria:
 
-1. The reader can follow the roles of CitiStat, Data and Analytics, Innovation
+1. The reader can follow the roles of CitiStat, Data & Analytics, Innovation
    Lab, Cross-Agency Delivery, and AdminOps while seeing that not every problem
    uses every service.
 2. Decision rules distinguish a Stat, data-quality work, product discovery,
@@ -391,7 +391,7 @@ Acceptance criteria:
 ### Story: Understand the Baltimore Intelligence Center
 
 *As a City leader, analyst, or other intended reader, I want a clear explanation
-of the Baltimore Intelligence Center's purpose, capabilities, and safeguards so
+of the Baltimore Intelligence Center program, its products and safeguards so
 that I do not assume I have access or that every described capability is
 available.*
 
@@ -400,14 +400,14 @@ Current state: **Partially available.** Audience and access language requires
 
 Acceptance criteria:
 
-1. The page explains governed City intelligence, responsible
-   artificial-intelligence use, architecture, source grounding, human
-   oversight, access control, and monitoring in plain language.
-2. Current, planned, and conceptual capabilities are distinguishable.
-3. The page does not promise access or universal availability before the owner
-   decides those facts.
-4. The architecture page title matches its content, or a maintained roadmap is
-   added after
+1. The reader can distinguish the program from the Data Platform it helps
+   expand and the products it helps launch.
+2. The Products page identifies Neighborhood Intelligence and the Digital Twin
+   as products in development and links directly to their descriptions.
+3. The program explains data quality and access boundaries. The Data Governance
+   guidance covers responsible use of AI, human oversight and monitoring.
+4. The website preserves former bookmarks and makes no promises about product
+   access, launch dates or a roadmap ahead of owner decisions under
    [Decision 8](product-requirements.md#decision-8-what-must-every-opi-product-page-say-about-ownership-and-roadmaps).
 
 ### Story: Understand the Baltimore City Data Platform

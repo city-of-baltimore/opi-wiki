@@ -11,6 +11,19 @@ collective bargaining agreements control whenever they differ from this page.
 Human Resources and labor relations must confirm any use of these norms in a
 formal employment decision.
 
+## When leadership falls short
+
+Staff may raise a concern with the leader, another manager, or the next level
+of management if they choose. Depending on the issue, they may instead go
+directly to Human Resources, labor relations, Equal Employment Opportunity,
+Ethics, workplace safety, a union representative, a whistleblower channel, or
+another applicable formal route.
+
+A leader must not require manager-first reporting when another route is
+available. These norms do not shorten a deadline, limit a right, or change any
+protection against retaliation provided by law, policy, or a bargaining
+agreement.
+
 ## Set priorities people can use
 
 Name the result, owner, decision-maker, and main constraint. Explain what comes
@@ -87,19 +100,6 @@ help the person reach the proper route and do not interfere with access.
 When a leadership decision causes harm, delay, or confusion, acknowledge it,
 correct the record, and explain what will change. Holding authority includes
 taking responsibility for the conditions in which staff work.
-
-## When leadership falls short
-
-Staff may raise a concern with the leader, another manager, or the next level
-of management if they choose. Depending on the issue, they may instead go
-directly to Human Resources, labor relations, Equal Employment Opportunity,
-Ethics, workplace safety, a union representative, a whistleblower channel, or
-another applicable formal route.
-
-A leader must not require manager-first reporting when another route is
-available. These norms do not shorten a deadline, limit a right, or change any
-protection against retaliation provided by law, policy, or a bargaining
-agreement.
 
 Read this page with [Performance Standards for Staff](performance-standards-staff.md)
 and the [Staff Working Norms](staff-working-norms.md).

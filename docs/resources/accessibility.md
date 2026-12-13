@@ -2,6 +2,14 @@
 
 {{ page_header(summary="What OPI Foundations promises, how we test it, and how to report a barrier.", category="OPI FOUNDATIONS · SERVICE STANDARD") }}
 
+## Report an accessibility barrier
+
+Email [opi@baltimorecity.gov](mailto:opi@baltimorecity.gov) or
+[open a GitHub issue](https://github.com/city-of-baltimore/opi-wiki/issues/new/choose).
+Tell us which page you were on, what you tried to do and what happened.
+If you know your browser or assistive technology, that can help us reproduce
+the problem. GitHub issues are public. Leave out personal details and case records.
+
 OPI Foundations is designed and tested against
 [WCAG 2.2 Level AA](https://www.w3.org/TR/WCAG22/). Accessibility is part of
 the definition of done for the site, not a review added after publication.
@@ -74,11 +82,3 @@ reviewer should:
 
 The pull request should name the pages and states reviewed. “The automated
 check passed” is not a substitute for that evidence.
-
-## Report an accessibility barrier
-
-Email [opi@baltimorecity.gov](mailto:opi@baltimorecity.gov) or
-[open a GitHub issue](https://github.com/city-of-baltimore/opi-wiki/issues/new/choose).
-Include the page address, what you were trying to do, what happened, and the
-browser or assistive technology you were using. Do not include sensitive
-personal information.

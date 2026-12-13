@@ -2,8 +2,9 @@ title: Our Teams
 
 nav:
   - index.md
+  - org-structure.md
+  - team-and-roles.md
   - directors-office
   - performance
-  - innovation-lab
   - data-and-analytics
-  - team-and-roles.md
+  - innovation-lab

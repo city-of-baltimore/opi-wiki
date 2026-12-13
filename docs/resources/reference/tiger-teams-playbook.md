@@ -1,168 +1,112 @@
 # Tiger Teams Playbook
 
-{{ page_header(summary="How OPI runs short-cycle, cross-functional Tiger Teams.", category="SERIES · OPI FOUNDATIONS", tagline="A time-boxed way to fix one stuck service.") }}
+{{ page_header(summary="A Tiger Team brings agency staff and specialists together for a limited time to investigate one service problem and test a change.", category="Innovation Lab") }}
 
-How OPI runs cross-functional, time-boxed teams that prototype, prove, and scale solutions to persistent service problems.
+The [Innovation Lab](../../what-we-do/services/innovation-lab.md) leads this
+work with the agency that runs the service. The agency decides what to adopt.
+A useful first conversation starts with a case that staff can walk through.
 
-## The official Tiger Team definition
+## When to use a Tiger Team
 
-A **Tiger Team** is a time-boxed, cross-functional delivery and innovation sprint focused on one service problem. It typically runs three to six months and produces tested pilots, process changes, tools, SOPs, and a sustainment plan, not just recommendations.
+Check five conditions before proposing a Tiger Team.
 
-The **Innovation Lab** provides the method and team. **Cross-Agency Delivery** charters the work when cross-agency authority is required.
-
-### When to use a Tiger Team
-
-Use a Tiger Team when the problem meets all of these conditions:
-
-1. A real service problem residents or staff can feel.
-2. A named sponsor with authority to approve pilots and remove blockers.
-3. A workflow that needs diagnosis, fieldwork, redesign, prototyping, or testing.
-4. A time-boxed scope that can produce evidence within three to six months.
-5. An agency owner who will sustain the gain after OPI steps back.
+1. Residents or staff can describe a specific service problem and who it affects.
+2. A sponsor has the authority to approve a pilot and resolve barriers.
+3. The work requires investigation, field observation, redesign, or testing.
+4. The team can agree on a defined scope, the time available, and evidence it can gather during that period.
+5. An agency owner can keep the improvement working after the Lab steps back.
 
 ### When not to use a Tiger Team
 
-Do not use a Tiger Team for routine reporting, a one-time executive decision, an unfunded idea without an owner, a dashboard request without a service-change path, or a problem that only needs a normal CitiStat follow-up.
-
-## Why Tiger Teams now
-
-Baltimore City has lived with persistent gaps in basic service delivery: parking enforcement, traffic calming, sweeping, waste, code enforcement, forestry. These gaps are not surprises; they are systemic. They cut across process, staffing, technology, equipment, and contracts, and no one part of the system can fix them alone.
-
-A Tiger Team is a focused, time-boxed delivery sprint that brings a cross-functional team to one service problem. It typically runs three to six months. It moves from analysis to action through fast diagnosis and prototypes tested in real conditions, then ends with a plan to scale: ownership, operating procedures, and data products. The question it keeps asking is what would have to be true for this service to feel reliable to residents.
+If two offices agree on a fix and need help scheduling the work,
+[Performance can help them coordinate](../../how-we-work/how-work-moves-through-opi.md#working-across-agencies).
+If two counts disagree, [check the records](../../what-we-do/services/citywide-data-and-analytics.md)
+with the agency first. A single agency may need a Tiger Team. Several agencies
+may only need a decision.
 
 ## How Tiger Teams are chartered
 
-The Innovation Lab provides the team and the method for every Tiger Team. The Lab’s question is how do we solve this? It owns the discovery, the design, and the build.
+[Bring the Lab a specific problem](../../what-we-do/how-to-engage-opi.md).
+Describe who is affected and what the agency has already tried. Before
+committing staff, identify the sponsor, the agency lead who can change the
+service, the Lab lead who can accept the work and the time each can provide.
 
-Some work needs cross-agency coordination authority: named Authorizers at the Deputy Mayor or City Administrator level, decision rights across multiple agencies, sustainment commitments from each agency, and a weekly delivery cadence to keep them aligned. That work is chartered through Cross-Agency Delivery activation. Cross-Agency Delivery is a way of running work that several agencies have to ship together. It owns the coordination, not the building.
+Keep the agreement short. Name the decision the test should inform, what’s
+outside its scope, the resources available and the dates for review and a
+planned end. Set those dates for the problem at hand.
 
-When the work does not need that coordination, because the authority sits cleanly inside one agency or the cross-agency work is light, the Tiger Team is chartered through Innovation Lab intake under the agency director’s authority.
+## The method
 
-In both cases, the deliverables, cadences, and standard artifacts that follow apply unchanged. What differs is where the work is chartered, who authorizes it, and whether Cross-Agency Delivery’s coordination is in play.
+A Tiger Team can return to an earlier phase when it learns something that changes the problem or the proposed solution.
 
-### Six focus areas: FY26 (January to June 2026)
+### 1. Aim
 
-| **Focus area**      | **Lead agency**                                        |
-|---------------------|--------------------------------------------------------|
-| Parking Enforcement | Department of Transportation (DOT)                     |
-| Traffic Calming     | Department of Transportation (DOT)                     |
-| Street Sweeping     | Department of Public Works (DPW)                       |
-| Zero Waste          | Department of Public Works (DPW)                       |
-| Code Enforcement    | Department of Housing and Community Development (DHCD) |
-| Forestry Backlog    | Baltimore City Recreation and Parks (BCRP)             |
+Define the service, the people affected, and what the team wants to improve. Agree on a starting measure and who can authorize a change.
 
-*Source: City Services Tiger Teams briefing, OPI 2026.*
+### 2. Design
 
-## What makes a Tiger Team different
+Observe the work with residents and staff. Map what happens from the first request through completion. Compare the experience with the written procedure. Develop alternatives with the people who use the service.
 
-- Cross-functional team focused on one service problem.
+### 3. Activate
 
-- Time-boxed. The end date is named in the charter: typically three to six months, scoped to the problem. When the time-box ends, the team disbands or transitions to operations.
+Try a prototype before committing to a wider change. Decide what to observe, how to gather feedback, and when to continue, adjust, or stop the pilot. Review results with agency staff.
 
-- Produces tangible pilots (people, process, technology), not just recommendations.
+### 4. Sustain
 
-- Uses data, frontline input, and resident input to diagnose root causes and test fixes.
+Agree on who will run the service, train staff, maintain tools, and monitor results. Record unfinished work, any support still needed from OPI, and the next decision.
 
-- Ends with a sustain plan: ownership, operating procedures, and the data products that keep it honest.
+<span id="standard-outputs"></span>
 
-## Standard outputs
+## What the team documents { #standard-artifacts }
 
-- Process maps for each service: current state, target state, and the diff.
-- A staffing assessment: FTEs, vacant positions, peer-city comparison, and market research.
-- A contract and professional services evaluation.
-- An equipment assessment.
-- A data and technology assessment: systems of record, gaps, and the data products needed to operate.
+The charter records the scope, who can make decisions and when the team will review progress.
 
-## The method: Public Innovation Toolkit
+A process map can help the team compare how the service works today with the proposed change. Which steps stall when a position is vacant, equipment is unavailable or a record is missing? Check whether a contract or a technology constraint limits what staff can do.
 
-Tiger Teams use the Public Innovation Toolkit, a four-phase method built for public-sector delivery. The phases are sequential but the work iterates: diagnosis informs design, prototypes inform diagnosis, and the sustain plan starts taking shape from week one.
+For each pilot, record what the team tried, what residents and staff experienced and why the team continued, changed or stopped the test.
 
-### Phase 1 (AIM): Set the mission
-
-The goal is an ambitious, impactful mission: getting the team aligned on what would have to be true for the service to feel reliable to residents. The team frames the mission with the Deputy Mayor and agency director, interviews residents and frontline staff, reviews baseline data, and writes the problem statement. It comes out of this phase with a mission statement, a problem statement, a team charter, a decision-rights map, and a plan-on-a-page scoped to the time-box. This runs roughly weeks 1 to 4.
-
-### Phase 2 (DESIGN): Reimagine solutions
-
-The team uses design research, data analysis, and creative ideation to understand the problem and build candidate solutions with the people who live it. That means process mapping, field observation and ride-alongs, resident and staff design sessions, and analytics and root-cause work, ending in a set of options with their tradeoffs. It produces current-state and target-state process maps, staffing, equipment, and technology assessments, and a portfolio of options with recommended pilots. This runs roughly weeks 5 to 12.
-
-### Phase 3 (ACTIVATE): Deliver initiatives
-
-The team prototypes, pilots, and scales initiatives in real conditions, not in slides. It stands up pilots in the field, partners with BCIT and the agency on tooling, runs the weekly delivery cadence, and holds a mid-cycle review with the Deputy Mayor. The result is live pilots with evidence of impact, redesigned workflows in use by frontline staff, and data products in production. This runs roughly weeks 13 to 22.
-
-### Phase 4 (SUSTAIN): Ingrain the work
-
-The team hands off the gain so it survives the team, because the agency that owns the service keeps the gain. That means transitioning ownership, writing SOPs and training, handing off to CitiStat to monitor performance, and folding data products into the agency’s operations. It closes with a sustain plan signed by the agency director and the Deputy Mayor, SOPs in agency control, a defined CitiStat cadence and metric set, and a closure memo. This runs roughly weeks 23 to 26.
+In the closing note, name who will train the next shift, maintain the tool and check results. List outstanding work, decisions and any support the agency still needs. Raise gaps with the sponsor before [the receiving lead accepts the work](../../how-we-work/how-work-moves-through-opi.md#accepting-a-handoff).
 
 ## Roles on a Tiger Team
 
-| **Role**            | **Owned by**                   | **What they do**                                                               |
-|---------------------|--------------------------------|--------------------------------------------------------------------------------|
-| Authorizer          | Agency director, Deputy Mayor, or City Administrator | Authorizes the team, unblocks, and closes the work at the end. The level depends on whether Cross-Agency Delivery coordination is in play. |
-| Agency partner lead | Agency director or designee    | Owns the agency’s side of the work and the sustain plan.                       |
-| Tiger Team lead     | OPI Innovation Lab PM          | Runs the sprint; owns plan-on-a-page, weekly delivery, and final sustain memo. |
-| Civic designer      | OPI · Civic Designer           | Frontline and resident research; service maps; co-design.                      |
-| Data lead           | OPI · Data and Analytics       | Diagnosis analytics; data products that ship with the pilot.                   |
-| Technical PM        | OPI · Technical PM             | Tooling and integration with BCIT and the agency.                              |
-| Performance liaison | OPI · CitiStat Program Manager | Metric set and CitiStat handoff at sustain.                                    |
-| Frontline reviewers | Agency frontline staff         | Weekly review of prototypes; veto on operational unworkability.                |
+| Participant | Responsibility |
+| --- | --- |
+| Sponsor | Resolve questions of authority and resources that the team cannot settle. |
+| Agency lead | Bring in the staff who deliver the service and decide which changes the agency can operate. |
+| Lab lead | Organize the research and test, bring in the right specialists and explain what the evidence supports. |
+| Residents and frontline employees | Show how the process works in practice and help assess proposed changes. |
+| Data and performance staff | Check the baseline with the agency and help test whether improvements last. |
 
-## Cadence and routines
+## When to review progress { #cadence-and-routines }
 
-### Within the team
+Agree on working sessions, sponsor check-ins and a date to review the evidence with the agency. In working sessions, compare field observations, plan the next test and decide who will do what.
 
-- Weekly stand-up: progress, decisions needed, risks.
+At a sponsor check-in, explain what has changed since the last review. Does the evidence still support our explanation of the problem? Are we testing the right change? Flag decisions that need the sponsor’s authority or resources.
 
-- Bi-weekly working session with the agency partner.
+Before the planned end, review the closing note with the sponsor and agency while the current lead is still responsible for the work.
 
-- Monthly resident or frontline check-in: what is the work doing in the world.
+## Common failure modes
 
-### With sponsors
+- The sponsor cannot make the decision the pilot needs. Resolve that question before committing staff.
+- The scope grows beyond the time available. Return to the service problem the team agreed to test.
+- The team has a recommendation but no evidence from users. Try the change with staff or residents and record what happens.
+- A pilot works only while the project team is present. Check training, support, and ownership with the receiving agency.
 
-- Kickoff with the Deputy Mayor and agency director: charter, mission, plan-on-a-page.
+## Examples of the work
 
-- Mid-cycle review (around week 13): is the diagnosis right; are the right pilots running.
+In the first half of 2026, the City identified six areas for Tiger Team work. These examples illustrate the range of services involved.
 
-- Closure (week 26): sustain plan signed; CitiStat handoff scheduled; closure memo published.
-
-### With the city
-
-- Monthly delivery brief shared with the City Administrator and OPI leadership.
-
-- At sustain, a closure brief shared with sponsors, participating agencies, and the people affected by the work.
-
-## Standard artifacts
-
-- Charter: mission, problem statement, scope, sponsors, team, decision rights.
-- Plan-on-a-page: full time-box plan, milestones, dependencies, named risks.
-- Current-state and target-state process maps.
-- Staffing, equipment, contract, and technology assessments.
-- Pilot designs and pilot evaluations: what we tested, what we learned, what we kept.
-- Sustain plan: ownership, SOPs, metric set, training, CitiStat cadence.
-- Closure memo: what changed in the world, what is left to do, what we learned.
-
-## What makes a Tiger Team succeed
-
-A Tiger Team succeeds on a few things. It needs real authority: a named Authorizer at the right level who shows up, decides, and closes the work, whether that is the agency director when the authority sits inside one agency, or a Deputy Mayor or the City Administrator when the work needs Cross-Agency Delivery coordination. It needs frontline truth, so the team spends time in the field, in trucks, on routes, and in inspections, not just in conference rooms. It needs time-box discipline: the end date is named in the charter and treated as real, typically three to six months, and scope flexes while the date does not. It runs pilots in the world rather than on paper, testing every recommendation in real conditions before taking it seriously. And it sustains from week one, with the agency that will own the service in the room from the start and the handoff designed rather than negotiated at the end.
-
-### Common failure modes
-
-- No real sponsor authority. Decisions get bounced; the team stalls.
-
-- Scope creep. The team starts solving the system instead of one service.
-
-- Recommendations without prototypes. The work ends with a deck, not a change.
-
-- No sustain plan. The pilot lives, the team disbands, and the gain quietly goes away.
-
-- Wrong-sized data work. The team spends three months on a dashboard that no one will operate.
-
-## How Tiger Teams fit with the rest of OPI
-
-The Innovation Lab is the capability: it owns the Tiger Team method, the lead, and most of the team, and its question is how do we solve this? Performance owns the metric set and absorbs the work into a Stat at sustain, which is how the gain stays gained. Data and Analytics provides the diagnosis analytics during the sprint and the data products that ship with the pilot. Cross-Agency Delivery owns coordination authority across agencies: when a Tiger Team’s work needs that authority, it is chartered through a Cross-Agency Delivery activation, where the Innovation Lab still provides the team and the method while Cross-Agency Delivery provides the standing delivery review, the named Authorizer at the Deputy Mayor or City Administrator level, and the closure plan with sustainment commitments from each agency. Its question is how do we get multiple agencies to ship this together? And AdminOps charters the team in intake, supports comms and partnerships, and books the closure ceremony.
+| Agency | Focus areas |
+| --- | --- |
+| Transportation | Parking enforcement and traffic calming |
+| Public Works | Street sweeping and zero waste |
+| Housing and Community Development | Code enforcement |
+| Recreation and Parks | Forestry backlog |
 
 ## Where to learn more
 
-- Innovation Lab overview: how the Lab works.
-- CitiStat Method Playbook: the Stat method that absorbs the work at sustain.
-- OPI Charter Template and Problem Statement Template: the artifacts every Tiger Team uses at kickoff.
-- Public Innovation Toolkit: the underlying method.
+The Johns Hopkins Bloomberg Center for Public Innovation publishes the
+[Path to Public Innovation Toolkit](https://publicinnovation.jhu.edu/programs/the-path/toolkit/).
+Use the Interview Guide in Phase 2 to prepare a conversation with staff.
+Phase 3 includes Prototype Planning and a Data and Feedback Plan.
+For a digital tool, see [how to plan a product test](../../about-us/our-teams/innovation-lab/digital-product-methodology.md#test-and-pilot).

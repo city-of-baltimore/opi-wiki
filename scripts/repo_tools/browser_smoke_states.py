@@ -105,8 +105,18 @@ def _check_org_chart_state(page: Any, scheme: str, navigation: str) -> list[str]
           const nodes = [...chart.querySelectorAll(".opi-org-chart__node")];
           const count = (level) =>
             chart.querySelectorAll(`.opi-org-chart__node[data-org-level='${level}']`).length;
+          const peers = [...chart.querySelectorAll(
+            ".opi-org-chart__pair [data-org-level=manager]"
+          )].filter(isVisible);
+          const boxes = peers.map(node => node.getBoundingClientRect());
+          const rem = parseFloat(getComputedStyle(document.documentElement).fontSize);
+          const axis = chart.clientWidth >= 17 * rem ? "top" : "left";
           return {
             chartVisible: isVisible(chart),
+            peersAligned: peers.length === 2 && boxes.every(box =>
+              Math.abs(box[axis] - boxes[0][axis]) < 1 &&
+              Math.abs(box.width - boxes[0].width) < 1
+            ),
             chartNames: nodes
               .filter(isVisible)
               .map((node) => node.querySelector(".opi-org-chart__name")?.textContent?.trim())
@@ -130,6 +140,8 @@ def _check_org_chart_state(page: Any, scheme: str, navigation: str) -> list[str]
     issues: list[str] = []
     if not result["chartVisible"]:
         issues.append(f"{label}: chart container had no visible dimensions.")
+    if not result["peersAligned"]:
+        issues.append(f"{label}: the Deputy Chief Data Officer's two managers were misaligned.")
     missing_chart = [name for name in ORG_CHART_NAMES if name not in result["chartNames"]]
     if missing_chart:
         issues.append(f"{label}: leadership names were not visible: {missing_chart}.")
@@ -137,9 +149,9 @@ def _check_org_chart_state(page: Any, scheme: str, navigation: str) -> list[str]
         "mayor": 1,
         "city": 1,
         "executive": 1,
-        "seniorLead": 3,
-        "manager": 2,
-        "staff": 16,
+        "seniorLead": 4,
+        "manager": 3,
+        "staff": 14,
     }
     actual_counts = result["counts"]
     if actual_counts != expected_counts:

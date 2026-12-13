@@ -1,22 +1,27 @@
 method:
   - meta: Framework
     title: "CitiStat Strategic Framework"
-    body: "The why: the strategic frame that gives every Stat session its bearings and ties the portfolio to citywide priorities."
+    body: "See when a problem needs City leaders’ attention and how a review of one place can reveal what a citywide average hides."
     href: strategic-framework/
+    link_label: When to use CitiStat
   - meta: Playbook
     title: "CitiStat Method Playbook"
-    body: "The how: the end-to-end CitiStat method, from issue selection to how a Stat session actually runs and follows up."
+    body: "Plan a session with an agency, agree on a decision and find out what changed after the meeting."
     href: method-playbook/
+    link_label: Plan a session
   - meta: "Quality standards"
     title: "CitiStat Quality Standards"
-    body: "The QA bar for code and data, visualization, pre-memos, sessions, and follow-up: the standards every Stat artifact must meet before it goes out."
+    body: "Check the numbers, explain a correction and decide what evidence would show that a follow-up is complete."
     href: quality-standards/
+    link_label: Check the evidence
   - meta: Templates
     title: "CitiStat Templates"
-    body: "The Stat artifact templates: pre-memo, deck, follow-up memo, plus stakeholder agendas and materials send-out standards."
+    body: "Find sample agendas and outlines for the meeting materials, follow-up memo and tracker."
     href: templates/
+    link_label: Find a template
 portfolio:
   - meta: Portfolio
     title: "CitiStat Portfolio"
-    body: "The full CitiStat portfolio: 19 Stat briefs spanning agency and thematic routines, from 311, Capital, and Clean to Police, Water, Workplace Safety, and Youth."
+    body: "Explore the scope, agencies, and management questions for each of the 19 Stat topics."
     href: portfolio/
+    link_label: Browse by topic

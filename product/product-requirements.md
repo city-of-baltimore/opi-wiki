@@ -94,7 +94,9 @@ step without requiring knowledge of OPI's org chart.
 Teams, services, programs, and products are different things. The distinction
 must stay consistent in navigation, landing pages, definitions, and individual
 pages. Innovation Lab is both a team and a service. CitiStat is a program
-supported by all teams. Cross-Agency Delivery is a service, not a staffed team.
+supported by all teams. The Baltimore Intelligence Center is a program that
+helps OPI expand the Data Platform and launch products. Performance coordinates
+agreed steps across agencies. The Innovation Lab leads Tiger Teams.
 
 ### Prefer one maintained explanation
 
@@ -148,7 +150,7 @@ Officers need to understand what OPI offers and which routine fits a problem.
 They need service boundaries, engagement paths, inputs, outputs, decision
 rights, and links to the full method. They should be able to distinguish a
 CitiStat question from a data request, product discovery, or a
-Cross-Agency Delivery activation.
+request to coordinate work across agencies.
 
 ### City leadership and the City Council
 
@@ -246,10 +248,10 @@ as Innovation Lab does as both a team and a service.
 
 | Type | Meaning | Current members |
 | --- | --- | --- |
-| Team | A group with staff and budget | Director's Office; Performance; Data and Analytics; Innovation Lab |
-| Service | What OPI delivers | AdminOps; Citywide Performance Management; Citywide Data and Analytics; Innovation Lab; Cross-Agency Delivery |
-| Program | An ongoing routine that may span teams | CitiStat; Data Governance; Open Data; Citywide Data Network |
-| Product | A tool, platform, or resource OPI builds or supports | Baltimore Intelligence Center; Baltimore City Data Platform; Baltimore City Performance Portal; Baltimore 311 Explorer |
+| Team | A group with staff and budget | Director's Office, Performance, Data & Analytics, Innovation Lab |
+| Service | What OPI delivers | CitiStat and Performance Management, Citywide Data and Analytics, Innovation Lab, OPI Administration and Operations |
+| Program | Ongoing work that may span teams | CitiStat, Baltimore Intelligence Center, Data Governance, Open Data, Citywide Data Network |
+| Product | A tool, platform, or resource OPI builds or supports | Baltimore City Data Platform, Baltimore City Performance Portal, Baltimore 311 Explorer, Neighborhood Intelligence (in development), Digital Twin (in development) |
 
 Navigation must express these distinctions. Search terms and cross-links may
 connect them, but no page should silently reclassify an item to make a local
@@ -270,7 +272,7 @@ criteria live in [User Stories](user-stories.md).
 | Review accountability | “What is OPI responsible for and what should result?” | A leader or Council reader can compare mandate, service, owner, and intended outcomes. |
 | Understand City data work | “How does Baltimore govern, publish, and use data?” | The reader reaches the relevant program, service, product, or open-data destination. |
 | Explore 311 or performance | “Where can I inspect service requests or performance measures?” | The reader reaches the correct OPI product and understands its purpose. |
-| Understand governed intelligence | “What is the Baltimore Intelligence Center?” | The reader understands the documented purpose and boundaries without being promised undefined access. |
+| Understand the BIC program | “What is the Baltimore Intelligence Center?” | The reader can distinguish the program, the platform and products in development without assuming access. |
 | Learn or reuse a method | “How does Baltimore run this practice?” | The reader finds a canonical playbook, definition, or method and its context. |
 | Propose a correction | “This page is wrong or incomplete.” | The reader can submit the page, problem, and proposed correction through a maintained route. |
 | Report an accessibility barrier | “I cannot complete this reading task.” | The reader can report the page, task, behavior, and technology without sharing sensitive information. |
@@ -537,7 +539,7 @@ core journey.
 | --- | --- | --- |
 | Purpose and office model | Homepage, onboarding, section pages, glossary, and operating-model source align. | Audience priority and measured comprehension |
 | Teams, services, and programs | Canonical sections, intentional navigation, metadata, and cross-links exist. | AdminOps routing and Citywide Data Network scope |
-| Product catalog | Four OPI products have canonical pages and a shared landing page. | Open Baltimore classification, Data Platform users, BIC audience, and roadmap expectations |
+| Product catalog | The Products page distinguishes current tools from products in development and links to the Baltimore Intelligence Center program. | Open Baltimore classification, Data Platform users, BIC audience, and roadmap expectations |
 | Findability | Navigation, breadcrumbs, search, cards, strict build, and built-link checks exist. | Ordinary-language search success, stale-bookmark recovery, and a task baseline |
 | Contribution and governance | Edit and email paths, metadata, and review rules exist. | Inert general issue card, reader-visible metadata, and response measurement |
 | Accessibility | A detailed standard and layered automated proof exist. | Dated human screen-reader, zoom, text-spacing, language-access, and browser-support decisions |
@@ -660,14 +662,13 @@ purpose, and how someone participates.
 
 **Owner:** Deputy Chief Data Officer
 
-The current pages refer to authorized users and governed City data, which is a
-sound boundary but not a complete audience definition. The website does not say
-which roles can use which capabilities, how access is decided, or which
-capabilities are only conceptual.
+The Baltimore Intelligence Center is the program supporting Data Platform
+development and product launches. Keep audience and access decisions specific
+to each product. Naming a product in development does not establish its
+availability or authorize access.
 
-The owner should define the intended audiences and the level of access detail
-that belongs on this website. Detailed authorization rules should remain in the
-system that enforces them.
+The owner should define which audiences and access details belong on the
+website. Detailed authorization rules belong in the system that enforces them.
 
 ### Decision 6: Who directly uses the Baltimore City Data Platform?
 
@@ -698,16 +699,13 @@ tracking code is added.
 
 **Owner:** Chief of Staff, with each named product owner
 
-The products landing page says a product has a roadmap, an owner, and users,
-but individual pages do not consistently name all three. The Baltimore
-Intelligence Center navigation also names an “Architecture and Roadmap” source
-file whose rendered page contains architecture but no roadmap. A metadata
-owner cannot safely stand in for product ownership.
+The Baltimore Intelligence Center program describes the Data Platform and
+products in development. The existing architecture address remains available
+for bookmarks. The page makes no release commitments.
 
-The owners should decide the minimum product-page contract, whether roadmap
-content belongs here or in another City system, and whether the Baltimore
-Intelligence Center page should gain roadmap content or use an
-architecture-only name.
+The owners should decide which ownership and roadmap details belong on each
+product page and which belong in another City system. A metadata owner cannot
+safely stand in for product ownership.
 
 ### Decision 9: Should pages show their owner and review date?
 

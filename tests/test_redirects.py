@@ -63,6 +63,44 @@ def test_redirect_loader_rejects_duplicate_yaml_keys(tmp_path: Path) -> None:
         load_redirect_map(config_path)
 
 
+def test_former_team_and_organization_urls_go_straight_to_the_current_page() -> None:
+    """Bookmarks for each merged page should resolve without a redirect chain."""
+
+    redirects = load_redirect_map(MKDOCS_CONFIG)
+    for team, topic in (
+        ("directors-office", "admin-ops"),
+        ("performance", "performance"),
+        ("data-and-analytics", "data-analytics"),
+        ("innovation-lab", "innovation-lab"),
+    ):
+        base = f"about-us/our-teams/{team}"
+        assert redirects[f"{base}/about-{topic}.md"] == f"{base}/index.md"
+    for slug in ("index", "org-structure"):
+        assert redirects[f"how-we-work/organization/{slug}.md"] == (
+            "about-us/our-teams/org-structure.md"
+        )
+
+
+def test_bic_bookmarks_link_directly_to_the_program_and_its_guides() -> None:
+    """Product and Innovation Lab bookmarks should land on the matching BIC guidance."""
+
+    redirects = load_redirect_map(MKDOCS_CONFIG)
+    program = "what-we-do/programs/baltimore-intelligence-center"
+    former = "what-we-do/products/baltimore-intelligence-center"
+    lab = "our-teams/innovation-lab/baltimore-intelligence-center"
+    for page in ("index", "architecture-and-roadmap", "products-and-capabilities"):
+        target = f"{program}/{page}.md"
+        assert redirects[f"{former}/{page}.md"] == target
+        assert target not in redirects
+        assert (DOCS_DIR / target).is_file()
+    assert redirects[f"{lab}/index.md"] == f"{program}/index.md"
+    assert redirects[f"{lab}/operating-model.md"] == f"{program}/architecture-and-roadmap.md"
+    assert redirects[f"{lab}/workstreams.md"] == f"{program}/products-and-capabilities.md"
+    assert redirects[f"{program}/responsible-data-and-ai.md"] == (
+        "what-we-do/programs/data-governance/index.md"
+    )
+
+
 def test_redirect_allowlist_stays_small_and_explicit() -> None:
     """Intentional many-to-one redirects should remain rare and documented."""
 
@@ -72,17 +110,16 @@ def test_redirect_allowlist_stays_small_and_explicit() -> None:
         "about-us/our-teams/team-and-roles.md",
         "what-we-do/services/cross-agency-delivery/service-definition.md",
         "what-we-do/services/cross-agency-delivery/index.md",
-        "how-we-work/organization/org-structure.md",
+        "about-us/our-teams/org-structure.md",
         "how-we-work/index.md",
         "how-we-work/how-work-moves-through-opi.md",
         "about-us/our-teams/performance/index.md",
-        "about-us/our-teams/performance/about-performance.md",
-        "about-us/our-teams/data-and-analytics/about-data-analytics.md",
-        "about-us/our-teams/innovation-lab/about-innovation-lab.md",
-        "about-us/our-teams/directors-office/about-admin-ops.md",
-        "what-we-do/products/baltimore-intelligence-center/index.md",
-        "what-we-do/products/baltimore-intelligence-center/architecture-and-roadmap.md",
-        "what-we-do/products/baltimore-intelligence-center/products-and-capabilities.md",
+        "about-us/our-teams/data-and-analytics/index.md",
+        "about-us/our-teams/innovation-lab/index.md",
+        "about-us/our-teams/directors-office/index.md",
+        "what-we-do/programs/baltimore-intelligence-center/index.md",
+        "what-we-do/programs/baltimore-intelligence-center/architecture-and-roadmap.md",
+        "what-we-do/programs/baltimore-intelligence-center/products-and-capabilities.md",
         "what-we-do/programs/citistat/method-playbook.md",
         "what-we-do/programs/data-governance/index.md",
     }

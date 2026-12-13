@@ -1,24 +1,36 @@
 # How to Engage OPI
 
-{{ page_header(summary="For partner agencies: how to work with OPI and request a service.", category="OPI · FOR PARTNERS") }}
+{{ page_header(summary="City agencies can ask OPI for help or bring a question to CitiStat.", category="For agency staff") }}
 
-This page is for **partner agencies** working with the Mayor's Office of Performance and Innovation. It explains how OPI works and how to request help.
+## Contact for agency staff { #contact }
 
-## How OPI works, in one minute
+Email [opi@baltimorecity.gov](mailto:opi@baltimorecity.gov) with the service you’re working on, what you want to improve, and where you need help. If you’re preparing for a CitiStat review, you can also raise the issue with your agency’s analyst.
 
-OPI moves work from a problem to a fix in a set sequence. CitiStat identifies a problem, Data and Analytics explains it, the Innovation Lab designs and tests a fix, Cross-Agency Delivery coordinates the work when it spans multiple agencies, and AdminOps sustains it. See [How Work Moves Through OPI](../how-we-work/how-work-moves-through-opi.md) for the full model.
+Leave names, addresses, case numbers and other private details out of your
+email to OPI. If you need to share records, check with your agency about
+which approved City channel to use.
 
-## How to request a service
+## Which team can help?
 
-| If you need… | Reach out about… |
+You can bring us the question even if you’re unsure which team can help.
+
+| What’s happening? | Where to start |
 | --- | --- |
-| A recurring performance problem worked through leadership | [Citywide Performance Management](services/citywide-performance-management.md) / CitiStat |
-| Trustworthy data or analytics | [Citywide Data and Analytics](services/citywide-data-and-analytics.md) |
-| A service redesigned or prototyped, or a tool built | [Innovation Lab](services/innovation-lab.md) |
-| A stalled problem that spans multiple agencies | [Cross-Agency Delivery](services/cross-agency-delivery/index.md) |
+| You’re writing an agency performance plan and need a measure for a service goal. | [Performance](services/citywide-performance-management.md#agency-performance-planning) can help define the measure, the target, and how to track results. |
+| Two departments know the next steps but disagree on who goes first. | [Performance](services/citywide-performance-management.md) can bring them together to agree on responsibilities and dates. |
+| The totals in your report and a dashboard differ. | [Data & Analytics](services/citywide-data-and-analytics.md) can compare definitions and records with the agency that supplies the data. |
+| Residents or frontline staff report a recurring problem with a service. | The [Innovation Lab](services/innovation-lab.md) can observe the process and test a change with the people involved. |
 
-Cross-Agency Delivery activations need a sponsoring Authorizer at the Deputy Mayor or City Administrator level; OPI helps you frame the request and identify that sponsor.
+Your agency keeps responsibility for the service. A request starts a conversation.
+If a project needs people or funding, agree on scope and available support before work begins.
+See [how agencies work together](../how-we-work/how-work-moves-through-opi.md#working-across-agencies).
 
-## Contact
+## Responding to a CitiStat request
 
-Email **[opi@baltimorecity.gov](mailto:opi@baltimorecity.gov)**, or raise the issue through your agency's CitiStat process.
+Start with the question in the request and the period it covers. If there was an
+earlier follow-up, say what happened and what’s still open. If a number changed
+since the last meeting, show what changed in the underlying records.
+
+For a decision that needs City leadership, explain the options, your recommendation
+and what would happen next. See [how to prepare for CitiStat](programs/citistat/index.md)
+and [the pre-meeting memo outline](programs/citistat/templates.md#template-1-pre-meeting-memo).

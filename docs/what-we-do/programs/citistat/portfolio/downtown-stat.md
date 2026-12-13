@@ -1,44 +1,21 @@
 # Downtown Stat
 
-{{ page_header(summary="CitiStat brief for Downtown.") }}
+Downtown Stat looks at the conditions that affect people who live, work, run a business, or visit Downtown Baltimore. Its scope includes Downtown RISE priorities, economic activity, safety, cleanliness, and the use and upkeep of public spaces.
 
-| **Field**                      | **Value**                                                                                                                                       |
-|--------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
-| Government Cluster             | Community and Economic Development                                                                                                              |
-| Stat Type                      | Thematic Stat                                                                                                                                   |
-| Executive Sponsor / Authorizer | Deputy Mayor for Community and Economic Development                                                                                             |
-| Primary Agency / Agencies      | BDC, Downtown partners, DOT, DPW, Police, DHCD, DGS, Finance, and other Downtown RISE partners                                                  |
-| OPI lead                        | Deputy Mayor-led / OPI-supported                                                                                                                |
-| Core Data Product              | Downtown RISE performance dashboard                                                                                                             |
+**Agencies and partners**<br>
+City agencies, Baltimore Development Corporation, and downtown partners.
 
-## Purpose
+## Conditions on individual blocks
 
-Downtown Stat focuses on the health, safety, cleanliness, economic vitality, and public realm conditions of Downtown Baltimore. Downtown is a civic, employment, and business center; its performance affects residents, workers, visitors, and the city’s reputation.
+Review Downtown RISE commitments alongside requests for service, the condition of public spaces, and information on business activity and tenant retention.
 
-## Staff Purpose
+## Core management questions
 
-Staff use Downtown Stat to coordinate implementation of Downtown RISE priorities, track public safety and cleanliness conditions, support tenant retention and business activity, align agency work, and resolve place-based barriers.
+- Which blocks or corridors need coordinated action?
+- Where are public space conditions and business activity improving or getting worse?
 
-## Core Management Questions
+## Related work
 
-- Are Downtown RISE priorities moving from plan to implementation?
-- Which blocks, corridors, or assets need coordinated action?
-- How are safety, cleanliness, economic activity, and public realm conditions changing?
-- What decisions are needed from leadership or partners to keep momentum?
+[Clean Stat](clean-stat.md) covers persistent cleanliness issues across the city. Downtown Stat considers those conditions alongside other Downtown priorities.
 
-## Starter Focus Areas
-
-- Downtown RISE action tracking
-- Block-level service demand and public realm conditions
-- Tenant retention, economic vitality, and partner coordination
-
-## Standard Artifacts and Data Products
-
-- Pre-meeting memo, Stat deck, follow-up memo, and follow-up tracker.
-- Core data product: Downtown RISE performance dashboard.
-
-## Tiger Team / Delivery Triggers
-
-- Downtown action item stalled across agencies
-- Corridor or block condition requiring coordinated city response
-- Partner or resource issue requiring executive authorizer decision
+[All Stat briefs](index.md) · [Preparing for a Stat](../index.md#new-to-citistat-start-here) · [Follow-up memo](../templates.md#template-3-follow-up-memo)

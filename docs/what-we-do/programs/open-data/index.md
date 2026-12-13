@@ -1,61 +1,40 @@
 # Open Data
 
-Open Data is OPI's standing program for making city data public. Through Open Baltimore, the City publishes datasets openly so residents, the Council, journalists, researchers, and partners can verify what the City reports and build on its data.
+Find City datasets in the [Open Baltimore Data Catalog](https://data.baltimorecity.gov/search). Search by topic or agency, then open a dataset to see who published it, what each record represents and which dates it covers.
 
-The program is not optional. [Baltimore City Code, Article 1, Subtitle 9](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/9) establishes the Open Data Program and assigns it to the City's Chief Data Officer. OPI's Executive Director serves as Chief Data Officer, so the duties in the law sit with this office.
+## Check the file before using it
 
-## What the law requires
+Check what each row represents, the period covered, and the update schedule. Look for missing fields and changes in definitions. If you use the file in your own work, save the dataset link, the date you downloaded it, and the filters you applied.
 
-Subtitle 9 sets a default of openness. Under § 9-6, the Chief Data Officer must run a program that proactively releases all publishable city data, free and in open formats, with no restrictions on how it is used or reused. "Open format" means nonproprietary, platform-independent, and machine-readable, so the data can be processed automatically rather than read one page at a time. The law also asks the program to publish with real documentation, to limit what is withheld while still protecting what must be protected, and to encourage people to build things with city data.
+**Found an error?** Use the contact or feedback option on the dataset’s page. Identify the field, date, and discrepancy. Leave personal or restricted details out of public comments.
 
-## What counts as publishable
+## What the City can publish
 
-The law sorts city data into three categories, and only one of them gets published.
+[Baltimore City Code, Article 1, § 9-1](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/9-1) defines what qualifies for publication.
 
-| Category | What it means |
-| --- | --- |
-| Publishable | Neither protected nor sensitive. This is released proactively. |
-| Protected | Data the City must withhold under the Maryland Public Information Act or other law. |
-| Sensitive | Data whose release could raise privacy, confidentiality, or security concerns, or could jeopardize public health and safety, in a way that outweighs the benefit of publishing it. |
+- **Protected information** includes records or fields an agency must withhold or may legally withhold under the Maryland Public Information Act or another applicable law.
+- **Sensitive information** poses risks to privacy, confidentiality, security or public health, safety or welfare that outweigh the public benefit of release.
+- **Publishable data** excludes both protected and sensitive information.
 
-These categories are the legal test. OPI applies them through the four sensitivity tiers in the [Data Governance Framework](../../../about-us/our-teams/data-and-analytics/data-governance-framework.md), which is where a dataset actually gets classified. Classification is not permanent: data that cannot be released as collected is often publishable once it is aggregated, redacted, or de-identified.
+The Chief Data Officer oversees a program to release publishable data proactively, free of charge, in open formats with documentation. The Code requires an open license for reuse, including commercial use. See [§ 9-6](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/9-6) and [§ 9-8](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/9-8). Check a dataset’s limitations before relying on it. The City does not guarantee completeness, accuracy or suitability for a particular use under [§ 9-15](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/9-15).
 
-## What agencies have to do
+## Who reviews the data
 
-Subtitle 9 puts obligations on every City agency, not just on OPI. Under § 9-7, each agency:
+Under [§ 9-7](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/9-7), the Chief Data Officer works with agencies to identify a lead open data coordinator for each agency, inventory datasets and prioritize releases. Together they establish reviews for risk, public benefit, quality, format and timeliness. The work includes a public release schedule, bulk downloads and opportunities for feedback.
 
-- names a lead open data coordinator;
-- keeps a current inventory of the datasets it holds and expects to publish;
-- assesses the risk and the public benefit before treating information as sensitive;
-- prioritizes which datasets to publish, weighing public interest, City priorities, the value of the data, and the cost of releasing it;
-- reviews each dataset before publication for format, quality, timeliness, and the exclusion of protected and sensitive information;
-- supports a public timeline for upcoming releases; and
-- makes published datasets available for bulk download.
+The open data coordinator manages the agency’s participation in this program. A principal agency’s data-driven officer manages its [CitiStat](../citistat/index.md) process under [§ 61-5](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/61-5).
 
-The Chief Data Officer oversees implementation and is required to create regular opportunities for agencies and the public to give feedback and collaborate.
+By June 30 each year, the Chief Data Officer must report to the Mayor and City Council on progress, agency compliance, published datasets and the timeline for planned releases. See [§ 9-9](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/9-9).
 
-## The portal
+## What agencies do
 
-Open Baltimore is the City's official open data portal under § 9-8. Everything on it carries an open license: anyone may copy, publish, redistribute, modify, or use the data for any purpose, commercial or not. There is no permission to request and no use case to justify.
+- Identify who knows the source records and which datasets the agency maintains.
+- Work with the open data coordinator to identify priorities for publication and any limits on release.
+- Document the fields, definitions, coverage, update schedule, and known gaps.
+- Check releases for accuracy and unintended disclosure. Tell users when a correction changes how they should read the data.
 
-## The annual report
+## Limits of the catalog
 
-Under § 9-9, the Chief Data Officer reports to the Mayor and the City Council on or before June 30 each year. The report covers progress toward the program's goals, how well agencies are complying, the datasets currently published, and what is expected to publish in the year ahead, with a timeline. It is the program's main accountability moment, and it is public.
+A public dataset may cover fewer years, fields, or locations than the agency’s operational records. Review the description and contact the publisher before treating a missing entry as evidence that an event never happened.
 
-## What OPI does day to day
-
-OPI publishes and maintains the datasets on Open Baltimore and sets the standards that keep them usable: plain language, accessibility, metadata, and a stated refresh schedule. It applies the classification that decides what can be released, generalizing or withholding precise or sensitive fields. It coordinates the agency open data coordinators and the inventory behind the annual report. And it feeds the [Citywide Data Network](../citywide-data-network/index.md), so partners and residents have something to build on.
-
-## Limits worth knowing
-
-The law is candid about what open data is and is not. Data on the portal is published for information only. The City makes no warranty about a dataset's completeness, accuracy, or fitness for any particular use, and is not liable for a dataset or for a third-party application built on one. Subtitle 9 also creates no private right of action, and failing to comply with it creates no liability for the City. These disclaimers are required to appear on the portal itself.
-
-None of that lowers the bar OPI holds internally. The legal floor is a disclaimer. The working standard is data a resident or a Council member can rely on.
-
-## Read alongside
-
-- [Data and Analytics](../../../about-us/our-teams/data-and-analytics/index.md): the team that runs Open Baltimore.
-- [Data Governance](../data-governance/index.md): the classification that decides what is publishable.
-- [Data Governance Framework](../../../about-us/our-teams/data-and-analytics/data-governance-framework.md): the sensitivity tiers and the review that applies them.
-- [Baltimore City Data Platform](../../products/baltimore-city-data-platform.md): the governed foundation open datasets come from.
-- [Citywide Data Network](../citywide-data-network/index.md): the partners who build on the published data.
+See the [Data Governance Framework](../../../about-us/our-teams/data-and-analytics/data-governance-framework.md) for questions about access and reuse.

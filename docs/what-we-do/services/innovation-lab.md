@@ -1,32 +1,43 @@
 # Innovation Lab
 
-{{ page_header(summary="We design and build digital tools that residents and City staff actually use, making services easier to access, track, and complete.", category="OPI · SERVICE") }}
+The [Innovation Lab](../../about-us/our-teams/innovation-lab/index.md) works with agencies, residents, and frontline staff to design and improve City services.
 
 ## What this service does
 
-This service operates OPI's Innovation Lab. The Lab uses human-centered design, product management, and civic technology to improve city services and internal operations. It does service design, user research, process mapping, prototyping, product discovery, workflow improvement, and resident and staff engagement. It runs responsible AI pilots and builds operational tools: performance management portals, data-collection systems, service-workflow applications, and other products that support agency operations and service delivery.
+The Lab helps agencies understand a problem from the perspective of people who experience it. The Lab works with agency staff and OPI’s [Civic Designer](../../about-us/our-teams/team-and-roles.md#data-and-analytics) to map a process, develop ideas, build prototypes, and test changes. The result may be a simpler procedure, a redesigned service, or a digital product.
+
+The Lab leads [Tiger Teams](../../resources/reference/tiger-teams-playbook.md#when-to-use-a-tiger-team) for problems that need sustained investigation and testing. If agencies already know what to do and need help coordinating their next steps, [Performance](citywide-performance-management.md) can help.
+
+## Where to ask for help { #ask-opi-about-a-service-problem }
+
+**City agency staff** can email [opi@baltimorecity.gov](mailto:opi@baltimorecity.gov) or raise the issue through your agency’s CitiStat review. One recent example is enough to start.
+
+- What was someone trying to do? Where did they get stuck?
+- What could they see at that moment? What did they have to ask someone else to look up?
+- What has your team tried? Who could walk through the task with us?
+
+Leave names, addresses, case numbers and other private details out of your
+email to OPI. If you need to share records, check with your agency about
+which approved City channel to use.
 
 ## The goal
 
-Help agencies design, test, and implement practical solutions that make services easier to use, easier to manage, and more responsive to resident and staff needs.
-
-## Mandate
-
-Baltimore City Code, Article 1, Subtitle 61 (Innovation Lab / continuous improvement).
-
-## Priority outcomes
-
-- Residents can access, track, and complete city services more easily.
-- Agencies absorb and own improved processes and tools after the Lab steps back.
-- A small portfolio of credible, visible service improvements ships each year.
-- Emerging methods like AI are used only where they solve a real operational problem.
+Make it easier for people to use a City service and for the agency to keep the improvement working.
 
 ## What this means for people
 
-Residents want to track a 311 request without calling multiple times. Small business owners want to know where a permit stands and what's needed next. Analysts want tools that support their workflow instead of slowing it down. And city leaders want dashboards that show progress clearly and honestly.
+Residents and staff can help shape a change before the City commits to it. The agency can try an idea on a small scale, see where it falls short, and decide whether to expand it.
 
-## Read alongside
+## Priority outcomes
 
-- [How Work Moves Through OPI](../../how-we-work/how-work-moves-through-opi.md): where this service sits in the loop
-- [Digital Product Methodology](../../about-us/our-teams/innovation-lab/digital-product-methodology.md)
-- [Innovation Lab](../../about-us/our-teams/innovation-lab/index.md)
+- People can complete a task with fewer unnecessary steps or repeat visits.
+- Agency staff have evidence that a change helps the people it was meant to serve.
+- The agency knows who will operate, support, and maintain the change.
+
+## Resources for trying a change
+
+The [Path to Public Innovation Toolkit](https://publicinnovation.jhu.edu/programs/the-path/toolkit/) includes an interview guide and a prototype planning worksheet. For software, see [Digital Product Methodology](../../about-us/our-teams/innovation-lab/digital-product-methodology.md#test-and-pilot).
+
+## Mandate
+
+[Baltimore City Code, Article 1, § 61-1(i) and (k)](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/61-1) includes an innovation lab in the City’s Data-Driven Program to address problems that CitiStat identifies.

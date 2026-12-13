@@ -1,44 +1,21 @@
 # Water Stat
 
-{{ page_header(summary="CitiStat brief for Water.") }}
+Water Stat focuses on Baltimore’s water and wastewater utilities. It covers service reliability, leaks and main breaks, sewer problems, maintenance, and the connections among operations, engineering, and customer billing.
 
-| **Field**                      | **Value**                                                                                                                                           |
-|--------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
-| Government Cluster             | Operations and Infrastructure                                                                                                                       |
-| Stat Type                      | Agency Stat                                                                                                                                         |
-| Executive Sponsor / Authorizer | Deputy Mayor for Operations                                                                                                                         |
-| Primary Agency / Agencies      | DPW Water, Wastewater, Engineering and Construction Management, Finance / billing partners as needed                                                |
-| OPI lead                        | OPI-operated / Performance Team                                                                                                                     |
-| Core Data Product              | Water and wastewater utility performance dashboard                                                                                                  |
+**Agencies and partners**<br>
+Department of Public Works utility and engineering staff, with billing partners as needed.
 
-## Purpose
+## Utility operations
 
-Water Stat focuses on the utility operations that provide safe, reliable water and wastewater services for Baltimore. This is separate from Solid Waste because the operating model, infrastructure, regulation, and risk profile are different.
+Review response to main breaks, leaks, sewer overflows, and reports of water in basements. Look separately at treatment operations and cases involving billing.
 
-## Staff Purpose
+## Core management questions
 
-Staff use Water Stat to review water main breaks, sewer overflows, water-in-cellar calls, wastewater treatment, billing-related operational issues, and compliance risks.
+- Where are water or wastewater problems recurring?
+- Which issues need a repair, an infrastructure decision, or coordination with billing staff?
 
-## Core Management Questions
+## Related work
 
-- Are water and wastewater services reliable, safe, and responsive?
-- Where are leaks, breaks, overflows, or water-in-cellar issues recurring?
-- Which infrastructure, billing, or capital coordination issues require executive attention?
-- What data or process gaps limit utility performance management?
+[Capital Stat](capital-stat.md) covers major infrastructure projects. [Solid Waste Stat](solid-waste-stat.md) covers Public Works sanitation services.
 
-## Starter Focus Areas
-
-- Water main breaks, leaks, and response performance
-- Sewer overflows, water-in-cellar calls, and wastewater treatment indicators
-- Utility billing and infrastructure coordination issues
-
-## Standard Artifacts and Data Products
-
-- Pre-meeting memo, Stat deck, follow-up memo, and follow-up tracker.
-- Core data product: Water and wastewater utility performance dashboard.
-
-## Tiger Team / Delivery Triggers
-
-- Utility issue requiring coordination with Finance, DGS, DOT, Law, or capital partners
-- Recurring service issue requiring field validation or data quality sprint
-- Infrastructure risk requiring executive action
+[All Stat briefs](index.md) · [Preparing for a Stat](../index.md#new-to-citistat-start-here) · [Follow-up memo](../templates.md#template-3-follow-up-memo)

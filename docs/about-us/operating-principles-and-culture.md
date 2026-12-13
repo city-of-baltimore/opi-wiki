@@ -2,15 +2,11 @@
 
 {{ page_header(summary="How we work together: the rules of the road inside OPI.", tagline="How we work, how we treat each other, and how we hold the line on quality.") }}
 
-## How this connects to the operating model
-
-Culture shows up in the handoffs: choosing the right routine, naming the owner, documenting the decision, and planning sustainment before launch. Read these principles alongside [How Work Moves Through OPI](../how-we-work/how-work-moves-through-opi.md).
-
 ## The culture we choose
 
-OPI runs on a small number of operating principles. They are deliberately memorable, because they show up in the small daily decisions (how a meeting opens, who gets credit, how a memo is reviewed, how we say no), not just in onboarding.
+These ten operating principles grew out of OPI team listening sessions, reflections, and discussions about our work. They guide small decisions every day, from how we open a meeting to how we give credit, review a memo, and say no.
 
-They are paired with the OPI core values: GRIT, CANDOR, OWNERSHIP, HUMILITY, INTENTION, IMPACT.
+They go hand in hand with [OPI’s six core values](mission-vision-identity.md#values) of GRIT, CANDOR, OWNERSHIP, HUMILITY, INTENTION, and IMPACT.
 
 ## Operating principles
 
@@ -58,25 +54,25 @@ Raw data is not a deliverable. Information is data with structure. Knowledge is 
 
 ## Ownership model
 
-Most cross-agency conflict comes from unclear ownership. This is the model we use to sort it out, mapped across the city operating stack.
+A project can involve City Hall, OPI, an agency, and Baltimore City Information Technology (BCIT). Agree early on who makes each decision and who will run the service.
 
-| **Layer**                                    | **Owner**                  | **What they own**                                                                                                                                                                  |
-|----------------------------------------------|----------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| User experience and resident-facing channels | City Hall (Mayor’s Office) | Citywide narrative, resident communications, resident channels, and the executive view of how the city shows up.                                                        |
-| Data, method, and performance discipline     | OPI                        | Citywide performance routines, KPI standards, data infrastructure and governance, service design method, cross-agency delivery, executive briefings, knowledge management. |
-| Workflow and operations                      | Agencies                   | Day-to-day service delivery, agency-specific operations, agency systems of record, frontline staff, agency performance plans.                                                      |
-| Infrastructure and technology                | BCIT                       | Enterprise IT, security, identity, networking, production environments, integration architecture, city technology procurement.                                                     |
+| Who | Responsibilities |
+| --- | --- |
+| City Hall | Citywide priorities, resident communications, and decisions that require executive authority. |
+| OPI | Performance reviews, data standards and shared infrastructure, service design, coordination across agencies, and executive briefings. |
+| Agencies | Day-to-day operations, frontline staff, source records, and decisions about how to deliver their services. |
+| BCIT | Enterprise technology, security, identity, networks, and City technology infrastructure. |
 
-Where any layer is unclear in a specific engagement, the engagement charter resolves it before delivery starts. We do not let ownership be implicit.
+[How Work Moves Through OPI](../how-we-work/how-work-moves-through-opi.md) explains how teams share work and agree on a handoff.
 
 ## How we plan team time
 
-The 70 / 20 / 10 model structures how we spend our hours to guard against burnout. It is a working baseline reviewed each fiscal year, a guide rather than a rule.
+We use the 70 / 20 / 10 model as a planning guide. Teams need room for urgent work and time to learn as well as time to deliver commitments.
 
-| **Allocation** | **What it covers**                                                                                                             | **Why it matters**                                                                                                      |
-|----------------|--------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|
-| 70%            | Project-based work: chartered initiatives, Stat portfolios, data products, service redesigns, delivery activations.           | This is where we ship. Predictable scope, named owners, milestones, and sustainment plans.                              |
-| 10–20%         | Ad-hoc and reactive efforts: leadership requests, escalations, urgent agency support, time-sensitive analysis.                | City government runs on unplanned needs. We budget for them on purpose so they do not eat into chartered work.          |
-| 10%            | Flight capacity: experimentation, learning, prototyping new methods, attending conferences, building communities of practice. | This is how we stay sharp. Without protected time for learning, we slowly become a delivery machine that cannot evolve. |
+| Share of time | What it covers |
+| --- | --- |
+| 70% | Planned work, including Stat portfolios, data products, and service redesigns. |
+| 10–20% | Time-sensitive analysis, leadership requests, and urgent agency support. |
+| 10% | Learning, experiments, prototypes, and communities of practice. |
 
-Practical implications: we draft an annual capacity plan per service. We track actuals against the model in monthly retros. We say no, or not now, when accepting new work would push any allocation out of bounds.
+When a new request would crowd out an existing commitment, [decide what can move](../how-we-work/handbook/operations/staff-working-norms.md#when-priorities-change) and tell the people counting on it.

@@ -1,20 +1,34 @@
-# Service Crosswalk: Mandate to Outcomes
+# Service Crosswalk
 
-{{ page_header(summary="One scannable view of OPI's five services: who delivers them, their legal mandate, their goal, and their outcomes.", category="OPI · ACCOUNTABILITY") }}
+{{ page_header(summary="Compare what OPI contributes with the decisions that stay with an agency.", category="Responsibilities and evidence") }}
 
-This page maps each service to its City Code mandate, the goal it pursues, and
-the outcomes it is accountable for, so oversight can see how OPI's structure
-delivers public value. Per-service activity detail lives on each
-[service page](../../what-we-do/services/index.md).
+## What to check
 
-| Service | Delivered by | Mandate (Baltimore City Code) | Goal | Outcomes it is accountable for |
-| --- | --- | --- | --- | --- |
-| [Citywide Performance Management](../../what-we-do/services/citywide-performance-management.md) | Performance team (runs CitiStat) | Article 1, Subtitle 61 (CitiStat) | Use timely, accurate information to improve service delivery and address problems before they become chronic | Problems addressed before chronic; commitments kept with evidence; performance visible without spreadsheets |
-| [Citywide Data and Analytics](../../what-we-do/services/citywide-data-and-analytics.md) | Data and Analytics team | Article 1, Subtitle 9 (Open Data) | Make city data accurate, reliable, accessible, and useful for decisions and transparency | Decisions on trusted, current data; public data that's clear and current; one official record per dataset; AI readiness |
-| [Innovation Lab](../../what-we-do/services/innovation-lab.md) | Innovation Lab | Article 1, Subtitle 61 (Innovation Lab / continuous improvement) | Design, test, and implement practical solutions that make services easier to use and manage | Easier resident access/tracking; agencies own improvements after handoff; a few visible wins each year |
-| [Cross-Agency Delivery](../../what-we-do/services/cross-agency-delivery/index.md) | Activated across teams (no standing team) | Operationally required by Subtitles 61 and 9 | Resolve cross-agency barriers, clarify ownership, and deliver what no single department can alone | Cross-agency issues resolved; clear ownership and sequencing; progress without new task forces; durable sustainment |
-| [AdminOps](../../what-we-do/services/admin-ops.md) | Director's Office | Operationally required by Subtitles 61 and 9 | Keep OPI's work coordinated, documented, resourced, and clearly communicated | Priority work driven and tracked; clear partner timelines; commitments delivered and transparent |
+| Service | OPI’s part | Who decides | Evidence to bring back |
+| --- | --- | --- | --- |
+| [CitiStat and Performance Management](../../what-we-do/services/citywide-performance-management.md) | Performance helps agencies develop plans, runs CitiStat, and coordinates agreed work. | Agencies run their services. City leaders address decisions that need their authority. | For a plan, check the target and review date. For CitiStat follow-up, compare the agreed action with what changed. |
+| [Citywide Data and Analytics](../../what-we-do/services/citywide-data-and-analytics.md) | Data & Analytics checks measures and reports with the source agency. | The responsible agency confirms the source record and handles corrections. | Trace the calculation to its inputs and explain any remaining gaps. |
+| [Innovation Lab](../../what-we-do/services/innovation-lab.md) | The Lab investigates a problem and tests a change with users. | The agency decides whether to adopt the change. Support needs an agreed owner. | Observe whether people can complete the task and how staff handle exceptions. |
+| [OPI Administration and Operations](../../what-we-do/services/admin-ops.md) | The Chief of Staff leads office operations, communications, and partnerships. | The authorized City officials make staffing, purchasing and other approvals. | Confirm resource approvals and check public statements with the program team. |
 
-## Read alongside
+## Goals and outcomes
 
-- [Services](../../what-we-do/services/index.md): the five services in detail
+| Service | Goal | What to look for |
+| --- | --- | --- |
+| CitiStat and Performance Management | Improve performance and follow-through. | Agencies can show what changed after a review and what still needs action. |
+| Citywide Data and Analytics | Make data dependable and usable across agencies. | Staff can reproduce a measure, identify its source, and explain its limits. |
+| Innovation Lab | Improve how people use and deliver a service. | Residents or staff can complete the task more easily and the agency can sustain the change. |
+| OPI Administration and Operations | Give OPI the support to meet its commitments. | Staff can get approvals, find records, and respond to partners on time. |
+
+## Where to check a legal requirement
+
+Baltimore City Code, Article 1, sets out the duties of the
+[CitiStat Program in § 61-4](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/61-4)
+and [principal agencies in § 61-5](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/61-5).
+For the program definitions, including the innovation lab, see
+[§ 61-1](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/61-1).
+For Open Data publication, see [§ 9-6](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/9-6).
+
+For a decision involving several departments, see
+[working across agencies](../../how-we-work/how-work-moves-through-opi.md#working-across-agencies).
+To request assistance, [contact OPI](../../what-we-do/how-to-engage-opi.md).

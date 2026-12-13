@@ -1,44 +1,21 @@
 # Rec Stat
 
-{{ page_header(summary="CitiStat brief for Rec.") }}
+Rec Stat covers access to Baltimore’s recreation programs and the condition of parks and other public spaces. It includes youth sports, activities for older adults, therapeutic recreation, care of public trees, and the availability of facilities across neighborhoods.
 
-| **Field**                      | **Value**                                                                                                          |
-|--------------------------------|--------------------------------------------------------------------------------------------------------------------|
-| Government Cluster             | Health and Human Services                                                                                          |
-| Stat Type                      | Agency Stat                                                                                                        |
-| Executive Sponsor / Authorizer | Deputy Mayor for Health and Human Services                                                                         |
-| Primary Agency / Agencies      | Department of Recreation and Parks                                                                                 |
-| OPI lead                        | OPI-operated / Performance Team                                                                                    |
-| Core Data Product              | Recreation, parks, and forestry performance dashboard                                                              |
+**Agencies and partners**<br>
+Baltimore City Recreation and Parks.
 
-## Purpose
+## Participation, maintenance, and forestry
 
-Rec Stat focuses on recreation centers, parks, forestry, senior programming, youth sports, therapeutic recreation, and public spaces that shape neighborhood quality of life.
+Compare participation with program capacity, review staffing and facility needs, and examine outstanding forestry requests.
 
-## Staff Purpose
+## Core management questions
 
-Staff use Rec Stat to monitor recreation participation, program capacity, forestry backlogs, facility maintenance, safety and security conditions, and capital or operational needs affecting parks and recreation services.
+- Which programs and facilities are residents using?
+- Where are access, maintenance, or forestry needs going unmet?
 
-## Core Management Questions
+## Related work
 
-- Are recreation programs and facilities accessible, safe, and well-used?
-- Where are forestry, facility, or maintenance backlogs affecting neighborhoods?
-- Are priority populations being served by recreation and parks programming?
-- What operational or capital barriers need executive attention?
+[Capital Stat](capital-stat.md) covers major investments in facilities and public spaces.
 
-## Starter Focus Areas
-
-- Forestry backlog and service request performance
-- Recreation participation and program capacity
-- Facility maintenance, safety, and staffing readiness
-
-## Standard Artifacts and Data Products
-
-- Pre-meeting memo, Stat deck, follow-up memo, and follow-up tracker.
-- Core data product: Recreation, parks, and forestry performance dashboard.
-
-## Tiger Team / Delivery Triggers
-
-- Forestry or facility backlog requiring tiger team support
-- Safety or security issue requiring interagency coordination
-- Program capacity or staffing issue affecting service access
+[All Stat briefs](index.md) · [Preparing for a Stat](../index.md#new-to-citistat-start-here) · [Follow-up memo](../templates.md#template-3-follow-up-memo)

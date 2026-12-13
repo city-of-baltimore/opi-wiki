@@ -1,6 +1,6 @@
 # On Innovation and Civic Design
 
-{{ page_header(summary="What it means to bring innovation discipline and civic design into city hall.") }}
+{{ page_header(summary="What does it mean to bring innovation and civic design into City Hall?") }}
 
 **Innovation Is Practice, Not Theater.**
 
@@ -84,10 +84,10 @@ Mayor’s Office of Performance and Innovation
 
 ## How this shows up in Tiger Teams
 
-A Tiger Team is where civic design becomes operational. The team does not simply study a problem or produce a deck. It goes into the service, listens to the people closest to the work, tests practical changes, and leaves behind a routine the agency can keep using. When more than one agency must move together, Cross-Agency Delivery supplies the authority and cadence that help the change stick.
+The [Innovation Lab leads Tiger Teams](../../resources/reference/tiger-teams-playbook.md) to investigate a service problem and test changes with residents and staff. The agency decides what to adopt and how to run the service. When several agencies have agreed on a change, [Performance helps them coordinate the work](../../how-we-work/how-work-moves-through-opi.md#working-across-agencies).
 
 ## Read alongside
 
 **[Digital Product Methodology](../our-teams/innovation-lab/digital-product-methodology.md):** *how OPI designs, builds, and ships digital products.*
 
-**[About OPI: Innovation Lab](../our-teams/innovation-lab/about-innovation-lab.md):** *who is on the team and how to engage them.*
+**[About OPI: Innovation Lab](../our-teams/innovation-lab/index.md):** *who is on the team and how to engage them.*

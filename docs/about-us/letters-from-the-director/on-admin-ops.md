@@ -1,6 +1,6 @@
 # On AdminOps
 
-{{ page_header(summary="Why an office's operations and administration matter as much as its strategy.") }}
+{{ page_header(summary="Why an office’s operations and administration matter as much as its strategy.") }}
 
 **The Quiet Work That Makes Public Service Possible**
 
@@ -70,4 +70,4 @@ Mayor’s Office of Performance and Innovation
 
 ## Read alongside
 
-- [About AdminOps](../our-teams/directors-office/about-admin-ops.md): who the team is and what they own.
+See how the [Director’s Office handles day-to-day operations](../our-teams/directors-office/index.md#office-operations).

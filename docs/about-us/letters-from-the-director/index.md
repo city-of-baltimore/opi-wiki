@@ -1,7 +1,7 @@
 # Letters from the Director
 
-> Periodic letters from OPI's Executive Director and Chief Data Officer on what the office is building and why. Plain language, no jargon.
+Letters from OPI’s Executive Director and Chief Data Officer on what the office is building, what we’re learning, and why it matters for Baltimore.
 
-## Pages in this section
+## In this collection
 
 {{ card_grid_from("about-us/letters-from-the-director/index.cards.yml") }}

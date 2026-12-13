@@ -69,13 +69,14 @@ Within that structure, four content types must remain distinct:
 
 | Type | Plain-language meaning | Examples |
 | --- | --- | --- |
-| Team | A group with staff and budget | Director's Office; Performance; Data and Analytics; Innovation Lab |
-| Service | What OPI delivers | AdminOps; Citywide Performance Management; Citywide Data and Analytics; Innovation Lab; Cross-Agency Delivery |
-| Program | An ongoing routine that may span teams | CitiStat; Data Governance; Open Data; Citywide Data Network |
-| Product | A tool or platform OPI builds or supports | Baltimore Intelligence Center; Baltimore City Data Platform; Baltimore City Performance Portal; Baltimore 311 Explorer |
+| Team | A group with staff and budget | Director's Office; Performance; Data & Analytics; Innovation Lab |
+| Service | What OPI delivers | CitiStat and Performance Management, Citywide Data and Analytics, Innovation Lab, OPI Administration and Operations |
+| Program | Ongoing work that may span teams | CitiStat, Baltimore Intelligence Center, Data Governance, Open Data, Citywide Data Network |
+| Product | A tool or platform OPI builds or supports | Baltimore City Data Platform, Baltimore City Performance Portal, Baltimore 311 Explorer, Neighborhood Intelligence (in development), Digital Twin (in development) |
 
-Two distinctions prevent recurring confusion:
+Three distinctions prevent recurring confusion:
 
+- The Baltimore Intelligence Center is the program that helps expand the Data Platform and launch new data products.
 - Innovation Lab is both a team and a service.
 - CitiStat is a program supported by all four teams, not a fifth team. In the
   current structure, OPI's Executive Director also serves as CitiStat Director.

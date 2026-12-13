@@ -1,177 +1,87 @@
 # Data Governance Framework
 
-{{ page_header(summary="The framework OPI uses to govern city data assets.", category="STRATEGY FRAMEWORK", tagline="A framework for trustworthy data, responsible use, open data, privacy, sharing, and AI readiness.") }}
-
-This framework sets the rules for how Baltimore City manages its data as shared civic infrastructure. It covers how data is created, accessed, shared, published, protected, and retired, and it applies whether the data supports an internal decision, a performance review, an open data release, work between agencies, an external partnership, or an AI tool. The point is to make city data reliable and safe to use, share, and publish.
-
-This document is written as a strategy framework that could evolve into legislation, executive order, administrative policy, or agency guidance. It does not assume that governance should slow the City down. It starts from the opposite premise: clear governance lets the City move at responsible speed.
-
-Good stewardship is the foundation for every modern data and AI capability. Without shared definitions, quality standards, access rules, privacy protections, data inventories, and ownership models, the City cannot responsibly scale analytics, open data, dashboards, AI pilots, or cross-agency decision support.
-
-## Purpose and scope
-
-**A citywide approach across the data lifecycle**
-
-The purpose of the framework is to establish a citywide approach for managing data across its lifecycle: creation, collection, access, sharing, use, publication, retention, and disposal. It applies to data created or maintained by City agencies, data created by contractors on behalf of the City, data shared between agencies, data published to the public, and data used in analytics or AI-enabled tools.
-
-The framework is meant to balance openness against protection. It should expand transparency, data sharing, and AI use while still protecting privacy and security, so the City does not trade one for the other or drift into shadow systems and ungoverned automation.
+This framework helps City staff decide how to collect, define, use, share, and publish data. It covers agency records, shared measures, maps, analytical tools, and data used in automated systems.
 
 ## Guiding principles
 
-**How the framework should behave**
+OPI uses eight principles to guide decisions about City data.
 
-**1. Data is a City asset.**
-
-Data created or maintained by City agencies should be managed as a shared public asset, not as isolated departmental property.
-
-**2. Open where possible, protected where necessary.**
-
-The City should proactively publish and share data unless privacy, security, legal, or safety considerations require limits.
-
-**3. Stewardship enables use.**
-
-Governance exists to make data reliable and usable at scale, not to create unnecessary gatekeeping.
-
-**4. Residents deserve privacy and transparency.**
-
-The City must clearly protect sensitive information while explaining how data is used to make decisions.
-
-**5. One definition per metric.**
-
-Priority KPIs and shared data elements should have a single official definition, an owner, and documented methodology.
-
-**6. Human judgment remains accountable.**
-
-AI and advanced analytics should support public servants, not obscure responsibility for decisions.
-
-**7. Reuse over rebuild.**
-
-Shared datasets, reusable pipelines, and common standards should reduce duplicate work across agencies.
-
-**8. Be readable from the outside.**
-
-Data sources, owners, definitions, caveats, and approved uses should be understandable to oversight bodies and the public where appropriate.
+1. Data is a City asset.
+2. Open where possible, protected where necessary.
+3. Stewardship enables use.
+4. Residents deserve privacy and transparency.
+5. One definition per metric.
+6. Human judgment remains accountable.
+7. Reuse over rebuild.
+8. Be readable from the outside.
 
 ## Governance structure and roles
 
-**Authority that already matters in practice**
-
-The framework should formalize roles that already matter in practice and give them consistent authority. The Chief Data Officer should own citywide data strategy, open data stewardship, governance standards, and major data-sharing decisions. The Deputy Chief Data Officer and Data and Analytics leadership should operate the governance practice day to day.
-
-| **Role**                                    | **Core responsibility**                                                                                               |
-|---------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|
-| Chief Data Officer                          | Owns citywide data strategy; resolves major questions of data sharing, publication, risk, and governance scope.       |
-| Data Governance Council                     | Cross-agency forum for standards, shared definitions, data quality, access issues, and stewardship decisions.         |
-| Open Data Council                           | Prioritizes open data publication, public feedback, dataset quality, and Open Baltimore roadmap decisions.            |
-| Agency Data-Driven Officers / Data Stewards | Own agency-side data quality, definitions, refresh cadence, and coordination with OPI.                                |
-| BCIT                                        | Owns enterprise infrastructure, security, identity, production environments, and technology architecture partnership. |
-| Law / Privacy / Security partners           | Advise on legal risk, privacy, sensitive data, records retention, security, and public release.                       |
-| Executive Sponsors                          | Resolve cross-agency barriers and authorize major policy or operational shifts.                                       |
+| Role | Responsibility |
+| --- | --- |
+| Source agency | Explains how records are created, checks accuracy, and handles corrections at the source. |
+| Data & Analytics | Works with agencies on standards, shared definitions, quality checks, documentation, and appropriate reuse. |
+| Agency open data coordinator | Coordinates the agency’s participation in the Open Data Program. |
+| Technology, privacy, legal, and records staff | Review questions within their areas, including access, retention, and restrictions on sharing. |
+| Staff using the data | Confirm the intended use, check limits, and report errors to the responsible team. |
 
 ## Enterprise data inventory and classification
 
-**Knowing what we have and how it can be used**
+Record the owner, purpose, source system, fields, update frequency, and access requirements. Use the following categories to discuss handling with the agency. The applicable City policy, law, and agreements govern each decision.
 
-The City should maintain an enterprise data inventory that identifies major datasets held by agencies and contractors. Each inventory entry should include dataset name, description, owning agency, data steward, system of record, refresh cadence, sensitivity level, publication status, known quality issues, and related KPIs or public products.
+| Category | What it covers | What to check |
+| --- | --- | --- |
+| Public | Information approved for public release. | Which fields and versions may be published? |
+| Protected | Information for authorized City operations. | Which purposes and staff roles have approval? |
+| Confidential | Information whose disclosure could harm people or the City. | Who needs identifiable details, and why? |
+| Restricted | Records subject to specific limits under law, an agreement, or an investigation. | Who has authorization for this use? |
 
-Every dataset carries one of four sensitivity tiers, aligned to the State of Maryland's four-tier scheme. The tier governs how the data may be accessed, shared, published, or used in AI:
-
-| Tier | What it covers |
-| --- | --- |
-| **Public** | Approved for publication and reuse; no harm from disclosure. |
-| **Protected** | City operational use; controlled access; not for automatic public release. |
-| **Confidential** | Could harm individuals or the City if disclosed — most PII and precise geolocation; access is named and justified. |
-| **Restricted** | Governed by law, contract, or investigation; disclosure carries regulatory or criminal exposure; individually authorized. |
-
-Using any tier's data in AI, whether for model training or AI-enabled output, requires additional review first, regardless of tier. Classification is not permanent: data may become publishable after aggregation, redaction, or de-identification, or need tighter controls as risks become clearer, so the inventory is reviewed regularly.
+When permission is unclear, withhold access until the responsible office confirms the use. Check public release separately under the [Open Data requirements](../../../what-we-do/programs/open-data/index.md#what-the-city-can-publish).
 
 ## Data quality, metadata, and methodology
 
-**Quality is a governance requirement**
+A **key performance indicator (KPI) dictionary** gives people using a measure one place to find its definition. For each entry, record the owner, source, unit, calculation, geographic coverage, period, exclusions, and handling of missing values. Include the update schedule and known limitations.
 
-Data quality is not a technical nicety. It is a governance requirement. Every priority dataset should have a documented owner, refresh cadence, quality checks, and known caveats. Every public or executive-facing metric should have a methodology card that explains the definition, formula, source, exclusions, limitations, and update schedule.
+## Find the source and check the count
 
-For priority KPIs, the City should maintain a KPI dictionary. The dictionary should prevent competing definitions and ensure the same metric means the same thing in CitiStat, budget documents, dashboards, open data, and public reports. Where data is incomplete or unreliable, products should name the limitation rather than hide it.
+Compare a figure with the source agency’s records. Confirm what each row represents and check how the calculation treats duplicate records and corrections. Document the steps and date of the last update so another analyst can repeat the calculation. [Data & Analytics](index.md) can help trace a difference between two reports.
 
-The City should also identify authoritative sources for commonly used reference data such as addresses, neighborhoods, agency names, service request types, permit statuses, facilities, fleet assets, and employee or position identifiers where appropriate. This reduces confusion across systems and supports better integration.
+For a map, check how many records lack a usable location. Explain where those gaps could affect a comparison between neighborhoods.
 
-## Inter-agency data sharing
+## Check who may use the records
 
-**A presumption of responsible sharing**
+Describe the purpose, intended audience, fields needed and how long you need the information. Ask the agency what restrictions apply to this use. Being able to open a file tells you little about whether you can send a copy to someone else.
 
-Baltimore should adopt a presumption of responsible internal sharing. Agencies should be able to share data with one another for legitimate City operations, policymaking, service delivery, performance management, and public accountability unless a legal, privacy, security, or contractual restriction prevents it.
+A map can reveal details about a household even without names. Consider whether someone could recognize a home from a small count, a date or another public file. Ask the officials responsible for privacy, legal review, security or records management to resolve questions within their authority before sharing. Baltimore City Information Technology can advise on access and technical safeguards.
 
-This does not mean unmanaged access. It means a clear path. The City should maintain standard data-sharing agreements, access request processes, and escalation routes for disputes. The Data Governance Council should help resolve definition conflicts, access questions, and quality disputes. Sensitive data should be shared only with documented purpose, approved users, retention expectations, and security controls.
+## Sharing with another agency or outside partner
+
+Check whether an existing public dataset answers the question. If a partner needs more detail, confirm who can authorize the exchange and what agreements apply. These questions help define the request.
+
+- Which fields does the partner need? Who may see them?
+- Where can the partner work with the data? May they combine it with another file or pass it on?
+- Who will review a map or report before release and correct any errors later?
+- When should access end, and which rules apply to keeping or disposing of copies?
+
+Use the approved channel for any restricted records. For an initial [question to OPI](../../../what-we-do/how-to-engage-opi.md), describe the issue without including case details.
 
 ## Open data and public transparency
 
-**Public accountability infrastructure**
+The Chief Data Officer oversees the [Open Data Program](../../../what-we-do/programs/open-data/index.md). [Baltimore City Code, Article 1, § 9-6](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/9-6) calls for the City to release all publishable data proactively in open formats through [Open Baltimore](https://data.baltimorecity.gov/). Under [§ 9-1](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/9-1), protected and sensitive information falls outside the definition of publishable data.
 
-Open Baltimore should be treated as public accountability infrastructure. The City should proactively publish high-value datasets that are current, documented, machine-readable, and usable. High-value datasets should be prioritized based on public interest, service impact, Council oversight needs, research value, and alignment to mayoral and agency priorities.
+The [agency’s lead open data coordinator](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/9-7) manages its participation in open data. A principal agency’s [data-driven officer](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/61-5) manages its CitiStat process. Involve the open data coordinator when considering a public release.
 
-Every high-value open dataset should include metadata, a data dictionary or methodology card where appropriate, update frequency, responsible steward, caveats, and a feedback path. Publication should not be treated as the end of the work. Open data requires maintenance, user support, and continuous improvement.
+Give readers the source, the period covered, the counting rules and a way to flag errors. For example, explain whether a blank area means there were no requests or the map lacks records for that area. If the agency corrects the data, check which maps and reports need updating.
 
-The City should also publish a public open data roadmap that identifies planned dataset releases, improvements, and refresh priorities. This helps residents, journalists, researchers, and civic technologists understand what is coming and hold the City accountable for follow-through.
+## Using artificial intelligence
 
-## Privacy, security, and responsible access
+For an AI pilot, document what the tool would change and how the agency would oversee it.
 
-**Transparency balanced with protection**
+1. Identify the person responsible for the service and the person responsible for the technology.
+2. List the approved data sources, their sensitivity, and who can use them.
+3. Specify who makes the decision and how they can check, override, or correct a result.
+4. Test accuracy, usefulness, and potential bias against the current process. Include cases where data are missing or the tool fails.
+5. Explain the limits of the tool and when staff should avoid using it.
+6. Agree on who monitors results, how to respond to problems, and when to expand, revise, or retire the tool.
 
-Transparency must be balanced with privacy and security. The City should clearly define sensitive and protected information, require privacy review for high-risk projects, and ensure that access to sensitive data is role-based, logged, and limited to a legitimate public purpose.
-
-Privacy impact assessments should be required for new systems, data-sharing arrangements, public releases, or analytics projects that involve sensitive personal information or could materially affect residents. The review should ask what data is collected, why it is needed, who can access it, how long it is retained, whether it can be minimized, and how residents are protected from misuse.
-
-Contracts with vendors should require data protection terms, breach notification, limits on secondary use, return or deletion of City data at the end of the engagement, and compliance with City governance standards. Data created by contractors on behalf of the City should be treated as City data unless a specific legal agreement says otherwise.
-
-## AI and algorithmic accountability
-
-**Governance scales to algorithms**
-
-AI readiness should be governed through the same stewardship principles that govern data. The City should maintain an intake and review process for AI and algorithmic use cases. Each proposed use case should identify the problem, users, data sources, risk tier, decision impact, human oversight, evaluation method, logging approach, and sunset criteria.
-
-No production AI use case should operate without:
-
-- A named business owner and technical owner.
-
-- Approved data sources and sensitivity review.
-
-- A clear statement of where human judgment remains responsible.
-
-- Testing for accuracy, usefulness, bias, and failure modes.
-
-- Documentation of limitations and appropriate use.
-
-- Monitoring, incident response, and a decision point for scale, redesign, or retirement.
-
-For higher-risk algorithmic systems, the City should consider a public registry or plain-language disclosure describing the purpose of the system, the data used, the decision supported, and the oversight mechanism. The goal is not to freeze innovation. The goal is to ensure innovation remains explainable, fair, and accountable.
-
-## External data partnerships
-
-**Capacity expansion through clear agreements**
-
-The City should support responsible partnerships with universities, nonprofits, philanthropy, civic technologists, other governments, and private vendors. These partnerships can expand capacity and insight, but they must operate through clear data-use agreements.
-
-Any external sharing of non-public data should document the purpose, dataset, permitted use, security requirements, retention period, publication restrictions, and responsibilities of the receiving party. When external partners produce data products, analyses, or models on behalf of the City, the City should retain sufficient rights, documentation, and access to sustain the work.
-
-## Implementation roadmap
-
-**Phased adoption over 18+ months**
-
-| **Phase**                 | **Timeframe** | **Priority actions**                                                                                                                                                     |
-|---------------------------|---------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Phase 1: Organize         | 0–6 months    | Confirm governance roles; launch Data Governance Council; define classification model; inventory priority datasets; publish standard templates.                          |
-| Phase 2: Standardize      | 6–12 months   | Build KPI dictionary; publish methodology card template; stand up open data roadmap; adopt data-sharing agreement templates; begin AI use case review process.           |
-| Phase 3: Operationalize   | 12–18 months  | Apply quality rules to priority datasets; resolve definition conflicts; expand open data publication; implement privacy review for high-risk projects; track compliance. |
-| Phase 4: Institutionalize | 18+ months    | Convert framework into executive order, legislation, or administrative rules where appropriate; publish annual governance report; continue annual policy refresh.        |
-
-## Pathway to legislation or executive order
-
-**A staged approach**
-
-This strategy can evolve into formal authority through a staged approach. First, OPI can issue administrative standards and templates under the Chief Data Officer’s role. Second, the City Administrator or Mayor can issue an executive directive establishing governance routines, agency responsibilities, and AI review expectations. Third, City Council can codify core responsibilities such as the data inventory, open data roadmap, annual report, agency data stewards, and governance councils.
-
-The framework should survive leadership transitions. Strong data governance should not depend on one person, one platform, or one initiative. It should become part of how Baltimore City operates.
-
-## Closing
-
-Comprehensive data governance is the foundation for trustworthy data, better decisions, public transparency, responsible AI, and service improvements that last. Baltimore can build a governance model that is practical, enabling, clear to people outside the office, and worthy of public trust.
+See [questions for reviewing an AI proposal](../../../what-we-do/programs/data-governance/index.md#responsible-ai) and [how to check a summary against its source](../../../what-we-do/programs/data-governance/index.md#checking-a-summary-against-its-source).

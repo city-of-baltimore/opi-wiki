@@ -1,46 +1,21 @@
 # Police Stat
 
-{{ page_header(summary="CitiStat brief for Police.") }}
+Police Stat examines crime trends, including violent crime, and public safety concerns across Baltimore neighborhoods. The review connects changes in those outcomes with community priorities and work that requires coordination among City agencies.
 
-| **Field**                      | **Value**                                                                                                                                  |
-|--------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
-| Government Cluster             | Public Safety                                                                                                                              |
-| Stat Type                      | Agency Stat                                                                                                                                |
-| Executive Sponsor / Authorizer | Deputy Mayor for Public Safety                                                                                                             |
-| Primary Agency / Agencies      | Baltimore Police Department; MONSE, Law, Health, Fire, and other partners as needed                                                        |
-| OPI lead                        | Deputy Mayor-led / OPI-supported                                                                                                           |
-| Core Data Product              | Public safety performance dashboard                                                                                                        |
+**Agencies and partners**<br>
+Baltimore Police Department and City partners responsible for community safety.
 
-Public safety is where the [place-based model](../strategic-framework.md#the-place-based-model) extends next, after Housing and DOT. Police Stat runs today as a Deputy Mayor-led agency Stat; as the model reaches public safety, sessions will increasingly focus on the specific places where a priority safety outcome is concentrated.
+## Crime trends and resident follow-up
 
-## Purpose
+Examine trends by location, concerns about nuisance businesses that involve several agencies, and the quality of follow-up after someone reports a problem by phone.
 
-Police Stat focuses on public safety outcomes, crime trends, operational coordination, community safety priorities, and the systems that support effective policing. This Stat is Deputy Mayor-led, with OPI analytics and performance support.
+## Core management questions
 
-## Staff Purpose
+- Which public safety outcomes have changed, and where?
+- Which concerns need coordination with other agencies or community partners?
 
-Staff use Police Stat to review violent crime trends, operational priorities, reporting and service issues, nuisance business coordination, multi-agency enforcement, and data quality.
+## Related work
 
-## Core Management Questions
+[Youth Stat](youth-stat.md) covers youth safety alongside education, employment, and other opportunities for young people.
 
-- What public safety outcomes are improving or worsening, and where?
-- Which priority places, people, or issues require coordinated attention?
-- Are follow-ups from reporting, enforcement, or multi-agency strategies being completed?
-- Where is data quality limiting decision-making?
-
-## Starter Focus Areas
-
-- Violent crime and priority area trends
-- Nuisance business and multi-agency coordination
-- Telephone reporting, resident service, and follow-up quality
-
-## Standard Artifacts and Data Products
-
-- Pre-meeting memo, Stat deck, follow-up memo, and follow-up tracker.
-- Core data product: Public safety performance dashboard.
-
-## Tiger Team / Delivery Triggers
-
-- Public safety issue requiring coordinated city resources beyond BPD
-- Data quality or reporting issue affecting public safety decisions
-- Place-based priority needing cross-agency delivery support
+[All Stat briefs](index.md) · [Preparing for a Stat](../index.md#new-to-citistat-start-here) · [Follow-up memo](../templates.md#template-3-follow-up-memo)

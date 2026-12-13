@@ -1,12 +1,20 @@
-- meta: Document
-  title: "Mission, Vision, and Values"
-  body: "Why this office exists, where it's heading, and what it stands for."
+- meta: Purpose
+  title: Mission, Vision, and Values
+  body: Who we serve, what we want for Baltimore, and the six values we share.
   href: mission-vision-identity/
-- meta: Document
-  title: "Operating Principles and Culture"
-  body: "How we work together: the rules of the road inside OPI."
+  link_label: Read the mission
+- meta: Practice
+  title: Operating Principles and Culture
+  body: The ten principles our team developed and how we share responsibility for the work.
   href: operating-principles-and-culture/
-- meta: Section
-  title: "Letters from the Director"
-  body: "Periodic letters from OPI's Executive Director."
+  link_label: Read the principles
+- meta: People
+  title: Our Teams
+  body: Find the organization chart, staff roles, and the work each of OPI’s four teams leads.
+  href: our-teams/
+  link_label: Meet the teams
+- meta: Perspective
+  title: Letters from the Director
+  body: Read the Director’s reflections on running a performance and innovation office.
   href: letters-from-the-director/
+  link_label: Browse the letters

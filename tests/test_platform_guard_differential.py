@@ -43,7 +43,13 @@ def _materialize_repository(tmp_path: Path) -> Path:
 
     repository = tmp_path / "repository"
     shutil.copytree(REPOSITORY_ROOT, repository, ignore=COPY_IGNORE)
-    source_config = REPOSITORY_ROOT / ".git" / "config"
+    # A linked worktree has a .git file. Ask Git for its shared config so
+    # the copy carries the same real origin as a standalone checkout.
+    git = shutil.which("git")
+    assert git is not None, "The platform comparison needs Git to locate the repository config."
+    config = _run((git, "rev-parse", "--git-path", "config"), REPOSITORY_ROOT)
+    assert config.returncode == 0, config.stderr
+    source_config = REPOSITORY_ROOT / config.stdout.strip()
     if source_config.is_file():
         git_directory = repository / ".git"
         git_directory.mkdir(exist_ok=True)

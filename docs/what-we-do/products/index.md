@@ -1,18 +1,23 @@
 # Products
 
-> The tools and platforms OPI builds and supports for the City.
+## Explore City performance and service requests
 
-A **product** is a tool, platform, or resource OPI builds or maintains. Products are distinct from services (what OPI delivers) and programs (ongoing routines): a product is a lasting thing with a roadmap, an owner, and users. Products often draw on more than one team: the [Innovation Lab](../../about-us/our-teams/innovation-lab/index.md) for design and build, and [Data and Analytics](../../about-us/our-teams/data-and-analytics/index.md) for the data layer.
+- [Baltimore City Performance Portal](baltimore-city-performance-portal.md) shows agency plans, the targets agencies set and the results they publish.
+- [Baltimore 311 Explorer](baltimore-311-explorer.md) lets you look for patterns in service requests by type, neighborhood and date.
 
-| Product | What it is | Status |
-| --- | --- | --- |
-| [Baltimore Intelligence Center](baltimore-intelligence-center/index.md) | Governed intelligence and responsible-AI capabilities built on city data | In build |
-| [Baltimore City Data Platform](baltimore-city-data-platform.md) | The governed data foundation behind the city's analytics and AI | In build |
-| [Baltimore City Performance Portal](baltimore-city-performance-portal.md) | Agency plans, services, and performance measures for residents, partners, and City staff | Live |
-| [Baltimore 311 Explorer](baltimore-311-explorer.md) | An explorer that lets anyone browse the City's 311 service requests | Live |
+## How the City prepares and uses data
 
-## Read alongside
+The [Baltimore City Data Platform](baltimore-city-data-platform.md) is where OPI prepares data with agencies for use in analysis, dashboards and public reporting. For help with a dataset or a measure, see [Citywide Data and Analytics](../services/citywide-data-and-analytics.md).
 
-- [Innovation Lab](../../about-us/our-teams/innovation-lab/index.md): the team behind most OPI products
-- [Citywide Data and Analytics](../services/citywide-data-and-analytics.md): the service that powers the data products
-- [How this site is organized](../../index.md#how-this-site-is-organized)
+## Products in development
+
+OPI is developing these products through the [Baltimore Intelligence Center](../programs/baltimore-intelligence-center/index.md) program.
+
+- [Neighborhood Intelligence](../programs/baltimore-intelligence-center/architecture-and-roadmap.md#neighborhood-intelligence) would help staff compare records about the same place on a map.
+- The [Digital Twin](../programs/baltimore-intelligence-center/architecture-and-roadmap.md#digital-twin) would show selected places in three dimensions using dated images and laser scans.
+
+## Who builds and supports products?
+
+The [Innovation Lab](../../about-us/our-teams/innovation-lab/index.md) helps design and build tools around the people who use them. [Data & Analytics](../../about-us/our-teams/data-and-analytics/index.md) works with agencies to check the records, definitions and permissions behind those tools.
+
+For guidance on assessing a proposed use of artificial intelligence, see [Responsible AI](../programs/data-governance/index.md#responsible-ai).
