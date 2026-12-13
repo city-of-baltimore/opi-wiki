@@ -93,11 +93,11 @@ Choose the description that best fits the commitment. Agree in advance on what w
 
 ## Stat artifact templates
 
-Use the [quality checklists](quality-standards.md) alongside these outlines. The [housing example](index.md) illustrates how a question can carry from one memo to the next.
+Use the [quality checklists](quality-standards.md) alongside these outlines.
 
 ### Template 1: Pre-meeting memo
 
-Open with the decision. For example, which requests for cleaning and boarding could Public Works receive directly when a Vacant Building Notice is already in place?
+Open with the decision the agency needs and why it matters now.
 
 | Section | Include |
 | --- | --- |

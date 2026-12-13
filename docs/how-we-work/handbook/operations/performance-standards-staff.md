@@ -13,8 +13,8 @@ process.
 
 City policy, Civil Service requirements, applicable law, official forms, and
 collective bargaining agreements control whenever they differ from this guide.
-For formal employment matters, use the current City process and seek guidance
-from Human Resources and labor relations.
+Human Resources and labor relations must confirm any use of this page in a
+formal employment decision.
 
 ## What good work looks like
 

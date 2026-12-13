@@ -1,21 +1,21 @@
 # Police Stat
 
-{{ page_header(summary="When someone makes a report by phone, how can the City check what happened next?") }}
+Police Stat examines crime trends, including violent crime, and public safety concerns across Baltimore neighborhoods. The review connects changes in those outcomes with community priorities and work that requires coordination among City agencies.
 
-Police Stat can examine public safety trends alongside the experience of residents reporting concerns. The [2025 report, page 36](https://www.baltimorecity.gov/media/document/citistat-annual-report-20250pdf#page=38) recommended better documentation and review of follow-up from telephone reports.
+**Agencies and partners**<br>
+Baltimore Police Department and City partners responsible for community safety.
 
-A change in reporting options can affect the figures. If people gain another way to file a report, do reports rise overall or shift between channels?
+## Crime trends and resident follow-up
 
-## What to check
+Examine trends by location, concerns about nuisance businesses that involve several agencies, and the quality of follow-up after someone reports a problem by phone.
 
-Compare counts across channels over the same period. Look at how reports are recorded, whether they reached the right office and what follow-up is documented. Use aggregate examples that protect residents and avoid attributing a change in reported incidents to a single cause.
+## Core management questions
 
-## What to decide and bring back
+- Which public safety outcomes have changed, and where?
+- Which concerns need coordination with other agencies or community partners?
 
-Ask the Police Department which step needs attention. If another agency must respond, confirm how that office receives the request. Check a later sample for evidence of follow-up and communication with residents.
+## Related work
 
-## Read alongside
+[Youth Stat](youth-stat.md) covers youth safety alongside education, employment, and other opportunities for young people.
 
-For a question about City service requests, see [311 Stat](311-stat.md).
-
-See the [CitiStat Portfolio](index.md) for related briefs and the [follow-up memo outline](../templates.md#template-3-follow-up-memo) for recording commitments.
+[All Stat briefs](index.md) · [Preparing for a Stat](../index.md#new-to-citistat-start-here) · [Follow-up memo](../templates.md#template-3-follow-up-memo)

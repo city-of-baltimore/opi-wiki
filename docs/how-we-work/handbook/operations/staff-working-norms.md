@@ -11,9 +11,8 @@ City policy, applicable law, and collective bargaining agreements control.
 
 ## When priorities change
 
-If two assignments are due Friday and there’s time for one, bring both
-deadlines to your manager. Agree on which moves and who will tell the
-person waiting.
+When deadlines conflict, bring the commitments to your manager. Agree on
+what takes priority, what can move, and who will tell the people waiting.
 
 Staff should not be expected to hide a workload problem through unpaid time,
 skipped checks, or silent delay. Managers are responsible for helping resolve

@@ -2,31 +2,27 @@
 
 {{ page_header(summary="OPI staff call this service AdminOps. It helps teams arrange the people, funding, equipment and approvals they need to keep their commitments.", category="OPI · SERVICE") }}
 
-Suppose a Council member asks at a hearing how many residents a new service reached. The team has a count of applications. Some people may have applied twice. Who can check the count, and who will get back to Council?
-
 ## What this service does
 
-AdminOps coordinates OPI’s communications, partnerships and Council follow-up. In this example, the team preparing the answer checks what the records support with the agency and [Data Governance & Analytics](citywide-data-and-analytics.md). AdminOps helps the team explain the figure, arrange review and track the reply.
-
-The Chief of Staff leads AdminOps. Its daily work includes coordinating OPI’s budget, purchases, hiring, onboarding, access, facilities and records. If you need help, tell AdminOps what you’re trying to do, who depends on it, what still needs approval and when a delay would affect the work.
+The Chief of Staff leads AdminOps in the [Director’s Office](../../about-us/our-teams/directors-office/about-admin-ops.md). The service coordinates the office’s budget, purchasing, hiring, onboarding, facilities, access, and records. It also supports partnerships, public communications, Council testimony, and executive briefings.
 
 ## When an OPI commitment is at risk
 
-If a support contract is about to expire, AdminOps checks the renewal dates and what the purchasing office has approved. A renewal request can still be pending when the existing contract ends.
-
-The Senior Portfolio Manager reports directly to the Executive Director and reviews commitments across OPI. If covering support would delay another project, the manager explains the tradeoff so the Executive Director can decide which work takes priority. See [how the Director’s Office works](../../about-us/our-teams/directors-office/about-admin-ops.md).
+Tell AdminOps what you need, what still needs approval, who depends on it, and when a delay would affect the work. The Senior Portfolio Manager tracks commitments and risks across OPI. The Executive Director resolves competing office priorities.
 
 ## The goal
 
-Keep work moving when a deadline approaches, an approval takes longer than expected or the usual contact is away.
+Give staff the resources, approvals, records, and support to deliver their work reliably.
 
 ## What this means for people
 
-The Council member should be able to tell whether the answer counts people or applications. If the number of residents is still unknown, say what the team can confirm and who will follow up.
+New staff can find the right person to help with access or equipment. Agency partners and Council staff can follow up on a question and get an answer checked by the team responsible for the work.
 
 ## Priority outcomes
 
-Look for a reply that answers the original question, a record of what the office promised and a colleague who can pick up any unfinished work. For a contract renewal, check whether people could still get help during the transition.
+- Purchases, staffing needs, and other requests reach the right decision maker in time.
+- Staff can find decisions and records when responsibilities change.
+- Briefings and public communications explain the work accurately and identify open commitments.
 
 ## Mandate
 

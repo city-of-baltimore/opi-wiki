@@ -8,8 +8,8 @@ policy, employment contract, or alternate management process.
 
 City policy, Civil Service requirements, applicable law, official forms, and
 collective bargaining agreements control whenever they differ from this page.
-For formal employment matters, use the current City process and seek guidance
-from Human Resources and labor relations.
+Human Resources and labor relations must confirm any use of these norms in a
+formal employment decision.
 
 ## When leadership falls short
 
@@ -25,9 +25,6 @@ protection against retaliation provided by law, policy, or a bargaining
 agreement.
 
 ## Set priorities people can use
-
-If a second report is due Friday and only one can be checked in time, choose
-which one goes first. Tell the person waiting when they can expect the other.
 
 Name the result, owner, decision-maker, and main constraint. Explain what comes
 first and what can wait. When new work becomes urgent, identify which earlier

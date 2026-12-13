@@ -1,21 +1,21 @@
 # Architecture
 
-{{ page_header(summary="How the Baltimore Intelligence Center could turn approved records into a comparison someone can check.") }}
+The Baltimore Intelligence Center (BIC) is designed to build on the [Baltimore City Data Platform](../baltimore-city-data-platform.md). It uses the platform’s approved outputs. The platform remains responsible for bringing in source records and checking them.
 
-## What counts as time to repair?
+## The layered architecture
 
-Start with the question on the [Baltimore Intelligence Center overview](index.md). To compare streetlight repair times across neighborhoods, a team first needs to agree on when the wait begins and ends.
-
-| Part of the design | How it would work for streetlights |
+| Layer | What it does |
 | --- | --- |
-| Source records | Use data prepared on the [Baltimore City Data Platform](../baltimore-city-data-platform.md). Check that the agency has approved this use of the reports and repair records. |
-| Shared definitions | Ask the agency which event confirms the repair. Agree on how to match several calls about the same outage to one repair. |
-| Calculation | Measure the time from the first report to the confirmed repair for each outage. Show how long unresolved cases have been open separately. |
-| Questions in plain language | If someone asks about “response time,” clarify whether they mean first contact, inspection or repair. |
-| Results | Show the period, neighborhoods, calculation and missing records. Give authorized reviewers a way to trace a result to the underlying evidence. |
+| **Data foundation** | Ingests approved sources, applies governance and quality checks, and publishes trusted data products. |
+| **Definitions and context** | Keeps shared measures, dimensions, and relationships consistent across use cases. |
+| **Analytical services** | Supports reusable analysis and carefully evaluated decision-support methods. |
+| **AI interaction layer** | Supports plain-language questions grounded in approved definitions and sources. |
+| **User experiences** | Presents approved information for specific city-service and performance workflows. |
 
-## How to check the answer
+Shared definitions and access rules need to carry through each layer. If a source or calculation changes, staff should be able to trace which results depend on it.
 
-Pick an outage with two reports and one repair. Calculate the wait by hand, then look for that same case in the comparison. If the two answers differ, check which report started the clock and whether the second call counted as another outage.
+## Read alongside
 
-See [Data Governance](../../programs/data-governance/index.md) for how to review who may see the records and how to raise a concern.
+- [Baltimore City Data Platform](../../products/baltimore-city-data-platform.md): the data foundation and its pipeline.
+- [Capabilities](products-and-capabilities.md): what this architecture can support.
+- [Data Governance](../../programs/data-governance/index.md): the governance that runs through every layer.

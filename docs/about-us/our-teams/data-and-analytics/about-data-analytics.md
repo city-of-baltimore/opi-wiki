@@ -1,27 +1,31 @@
 # About Data Governance & Analytics
 
-{{ page_header(summary="A map shows 80 properties. An agency report lists 100 inspections. How can an analyst tell whether any records are missing?", category="ABOUT · TEAM") }}
+The Data Governance & Analytics team builds and runs Baltimore’s shared data infrastructure. Analysts and engineers work with agencies to turn records from day-to-day operations into data that staff can use for decisions and residents can use to understand City services.
 
-## Follow one property through both reports
+## What the team does
 
-Suppose the inspector visited a building in April and returned in June. The building might appear once on the map and twice in the report. Ask the agency which records describe separate visits. Then check the dates and how the map matches each visit to a location.
+- **Data engineering.** Build and maintain the processes that bring agency records into the [Baltimore City Data Platform](../../../what-we-do/products/baltimore-city-data-platform.md). Document changes so other teams can reuse the data.
+- **Governance and quality.** Work with agencies to define measures, check the data, identify who can correct errors, and agree on appropriate access.
+- **Analysis and mapping.** Prepare reusable datasets, maps, dashboards, and analysis for agency operations, performance reviews, and public reporting.
+- **Open data.** Help agencies identify information suitable for publication, describe it clearly, and keep it current.
+- **Support for City data teams.** Share methods, definitions, and practical experience through the [Citywide Data Network](../../../what-we-do/programs/citywide-data-network/index.md).
 
-Count the distinct properties and the inspection visits separately. Look for records with no matching location, too. Two visits to the same building explain part of the difference. A missing address could keep another building off the map entirely.
+## What the team owns
 
-## Who can fix the problem?
+The team maintains shared data infrastructure and the methods used to prepare and explain City data. For a performance measure, document the definition, calculation, source, owner, update schedule, and limits. The [Data Governance Framework](data-governance-framework.md) explains what to check before sharing or reusing the result.
 
-Agency staff maintain the source records and correct mistakes there. Data Governance & Analytics checks how the records move between systems, investigates missing matches and helps document the rules behind each count. For a map, that can include checking geographic boundaries or how the system locates an address.
+## What the source agency owns
 
-[Performance](../performance/about-performance.md) works with the agency to choose the measure that fits its question. The [Innovation Lab](../innovation-lab/about-innovation-lab.md) can test whether staff can use the information in a digital tool.
+The agency that records the work understands how its records are created. It checks the underlying facts and corrects source records. If a shared report combines the records incorrectly, the team maintaining the report fixes the calculation and tells people who used the earlier result.
 
-## What the team maintains
+For example, one building can have several inspections. A count of buildings and a count of inspections answer different questions. Agree on the unit before comparing the figures.
 
-The Deputy Chief Data Officer leads [Citywide Data and Analytics](../../../what-we-do/services/citywide-data-and-analytics.md) with support from the Data Governance and Analytics Manager. The team operates the [Baltimore City Data Platform](../../../what-we-do/products/baltimore-city-data-platform.md) and maintains the data feeds, shared definitions and checks that support reports, maps and products such as the [Baltimore Intelligence Center](../../../what-we-do/products/baltimore-intelligence-center/index.md).
+## How the team partners across OPI
 
-The team runs [Open Baltimore](https://data.baltimorecity.gov/) under the Chief Data Officer’s oversight. It works with agencies on what each public file covers, when it changes and how to flag a correction.
+[Performance](../performance/index.md) and agency staff identify the decision a measure needs to inform. The [Innovation Lab](../innovation-lab/index.md) designs the tools staff and residents use. Data Governance & Analytics works with both teams to define the data those tools need and test the results against the source.
 
-For a proposed use of artificial intelligence, the team can assess data quality, risks and how people will review the results. Authorized City officials decide questions of privacy, access and release. See the [Data Governance Framework](data-governance-framework.md) for questions to raise with them.
+## What success looks like
 
-## Can another analyst repeat the comparison?
+Someone in another department can reproduce a figure, understand its limits, and reach the person who can correct it. Agencies can use shared data without rebuilding the same calculation each time.
 
-Ask a colleague to reproduce both counts after the next update. Can they explain which properties had repeat visits, which records are still missing a location and how those gaps affect a neighborhood comparison? If they have to reconstruct the rules, add that detail to the dataset description.
+See [Team and Roles](../team-and-roles.md) and [Citywide Data and Analytics](../../../what-we-do/services/citywide-data-and-analytics.md).

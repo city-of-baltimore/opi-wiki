@@ -6,33 +6,31 @@
 
 At [CitiStat](index.md), City leaders, agency staff and the Mayor’s Office of Performance and Innovation (OPI) examine how a City service is working. The purpose is to make a decision that can change someone’s experience of that service.
 
-Take illegal dumping. Crews may be clearing sites faster across the city while the same blocks still need attention every week. The agency can look at when crews visit, how long the block stays clear and what residents say happens between visits. If a change depends on several agencies, the people who can agree on that change need to be part of the review.
-
 ### How CitiStat fits
 
-The Mayor’s Action Plan describes the City’s priorities. Agency performance plans identify the services and measures each agency will use to track progress. An agency’s own reviews help managers work out what they can change directly and where they need help.
+| Part of the work | What it tells us |
+| --- | --- |
+| Mayor’s Action Plan | Which citywide outcomes matter and what the City has committed to improving. |
+| Agency performance plans | What each agency will do and how it will measure progress. |
+| Internal agency reviews and CitiStat | Where results are falling short, which decisions are needed, and what happened after the last review. |
 
-CitiStat gives agency staff and City leaders a place to examine those questions together. A strategy review, sometimes called a stocktake, looks across commitments to a goal in the Mayor’s Action Plan. If a cleanup commitment matters to both reviews, use the same dates, observations and account of what the agencies have agreed to do. Explain any differences in what the reviews measure.
+A stocktake looks across the commitments behind a Mayor’s Action Plan strategy. CitiStat can bring an agency’s operational questions to City leaders for a decision and follow-up.
 
 ## What CitiStat should and should not be
 
-Keep the discussion focused on the decisions people can make. Invite agency staff to describe the work first. They may know why a promising change failed, which part of a report needs correction or what help would let them try again.
-
-| If the question is… | Start with… |
+| A useful Stat | What gets in the way |
 | --- | --- |
-| Can we change tomorrow’s route? | The agency manager who can adjust the work. |
-| Why do two reports count the same block differently? | The people responsible for the records and definitions. |
-| Can two agencies coordinate visits to the same block? | The agencies and OPI’s Performance team to agree on the sequence. |
-| Do we need a different approach, more resources or a decision across agencies? | The people with authority to decide, using CitiStat when a joint review and follow-up would help. |
+| An agency explains results and where it needs a decision. | A general update with no question for the group. |
+| Analysts and staff test explanations against the records and what people see in the field. | A debate over figures nobody has checked with the source. |
+| The people with authority agree on actions, dates, and evidence. | A list of requests without anyone responsible for the next step. |
+| The next review checks the effect on the service. | Treating completion of a task as proof of a better outcome. |
 
 ## The four tenets of Stat
 
-The [2025 CitiStat Annual Report, page 4](https://www.baltimorecity.gov/media/document/citistat-annual-report-20250pdf#page=6) sets out four principles. Here’s how they apply to repeat dumping.
-
-1. **Timely, accurate information.** Compare service requests with crew records and recent observations of the block. Identify any gaps.
-2. **Rapid deployment of resources.** If access is blocking a cleanup, bring in the person who can arrange access while the crew is available.
-3. **Effective tactics and strategies.** Ask why the problem returns. Decide what to try and what would make the agency change course.
-4. **Relentless follow-up and assessment.** Check whether the crew completed the work and whether dumping returned.
+1. **Timely, accurate information.** Use current records. Check definitions, sources, and limitations with the agency.
+2. **Rapid deployment of resources.** When the evidence supports action, get the decision to someone who can direct staff and resources.
+3. **Effective tactics and strategies.** Explain how a change should improve the service and what would lead the agency to try a different approach.
+4. **Relentless follow-up and assessment.** Return to the commitment and check what actually changed for residents or staff.
 
 ## The place-based model
 
@@ -96,9 +94,11 @@ A request for help leaves the current commitment and review date with the existi
 
 ## What success looks like
 
-A useful review leaves the agency clear about the decision and what to do next. A timely memo lets others check the agreement. Evidence of better service comes from what happens afterward.
-
-For the block in our example, check how long the site stayed clear, whether dumping moved nearby and what residents observed. A fall in calls could reflect a change in reporting. Say what the evidence supports, what still needs checking and when the agency will look again.
+| Check | Evidence to look for |
+| --- | --- |
+| Did the review produce a decision? | The follow-up memo records what was agreed, by whom, and when it is due. |
+| Did the work happen? | Agency records, inspection findings, or other direct evidence confirm what staff did. |
+| Did service improve? | Comparable measures and the experience of residents and staff show whether the result changed and lasted. |
 
 ## Read alongside
 

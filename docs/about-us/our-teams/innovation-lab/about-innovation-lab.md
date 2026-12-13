@@ -1,34 +1,42 @@
 # About the Innovation Lab
 
-{{ page_header(summary="Agency staff know what can go wrong on a busy shift. Lab researchers, designers and developers work with them to try a change before people have to rely on it.", category="ABOUT · TEAM") }}
+{{ page_header(summary="Baltimore's in-house civic innovation team, and how the city turns priority challenges into tested, adopted service improvements.", category="ABOUT · TEAM") }}
 
-In its [September 2026 update](https://www.linkedin.com/pulse/office-performance-innovation-september-coyte), OPI described how the Lab prepared views of upcoming building inspections for the Baltimore City Fire Department. Imagine testing a change to a list like that.
+The Innovation Lab is Baltimore's in-house civic innovation team. It works across agencies on the Mayor's priority challenges, using human-centered design, data, and disciplined delivery to turn service problems into solutions residents and staff actually use.
 
-## What happens when an inspection moves?
+The Lab adds research, design, and technical capacity to agency teams. People who use and deliver the service help shape the work from the beginning. The agency decides what to adopt and how to run it.
 
-A researcher might ask a supervisor to show how they plan a shift. What happens if someone reschedules a visit after the supervisor prints the list? How does the inspector find out?
+## What the Lab does
 
-A designer can sketch a way to mark changed visits. A developer can check how soon a new date reaches the list. An inspector can try finding the next stop using the revised view. A supervisor can say whether the change would also work for the next shift.
+The team interviews residents and staff, observes work in the field, maps how services fit together, and tests ideas with the people who will use them. It designs and builds digital products, including public-facing tools, staff workflows, and data collection systems. Sometimes a policy, staffing, or process change solves the problem without new software.
 
-If the delay starts in the source records, the agency and [Data Governance & Analytics](../data-and-analytics/about-data-analytics.md) can trace it together. A clearer label alone would still leave the inspector with yesterday’s information.
+## How the Lab works
 
-## How to plan a test
+The [Path to Public Innovation Toolkit](https://publicinnovation.jhu.edu/programs/the-path/toolkit/) offers methods the team can adapt to a project.
 
-The Lab adapts the [Path to Public Innovation Toolkit](https://publicinnovation.jhu.edu/programs/the-path/toolkit/) from the Bloomberg Center for Public Innovation at Johns Hopkins University. Here’s how its four phases can guide the inspection example.
+1. **Aim.** Agree with the agency on the outcome that matters to residents or staff and how to measure it.
+2. **Design.** Listen to the people closest to the work. Map the service, question assumptions, and develop ideas together.
+3. **Activate.** Make a rough version of an idea and test it. Try promising changes in real working conditions.
+4. **Sustain.** Agree with the agency on training, documentation, support, and how to check whether the change continues to help.
 
-1. Choose a result. Can staff find the latest assignment before they set out?
-2. Watch how staff handle a change now. Include someone who depends on a printed list.
-3. Test a sketch with staff. With agency approval, try a small pilot and check which changes still get missed.
-4. Agree on how the agency will train staff, report errors and check later shifts.
+## The team
 
-When the change involves software, the [Digital Product Methodology](digital-product-methodology.md) covers testing, release decisions and ongoing support.
+The work brings together civic design, research, data analysis, community engagement, engineering, operations, change management, and storytelling. See [Team and Roles](../team-and-roles.md).
+
+## What the Lab owns
+
+The Lab leads service design, user research, product discovery, prototypes, pilots, and [digital product development](digital-product-methodology.md). It leads [Tiger Teams](../../../resources/reference/tiger-teams-playbook.md) when a priority problem calls for sustained investigation, testing, and help with implementation.
 
 ## Who commits staff and who runs the service?
 
-The Innovation Program Manager leads the Lab. The Deputy Chief Data Officer oversees its portfolio. The Lab recommends what work to take on and the Executive Director decides what OPI can commit. The agency decides how to operate its service.
+The sponsor and agency lead agree on the scope, people, and resources available. The agency runs the service and decides whether to adopt a change. Before an existing project moves to the Lab, confirm the sponsor, the receiving lead, staff capacity, and the agency owner. Existing commitments stay with the current owner until the receiving lead accepts them.
 
-The Lab leads intensive improvement work and [Tiger Teams](../../../resources/reference/tiger-teams-playbook.md#when-to-use-a-tiger-team). Existing teams transfer individually. Confirm the sponsor, the agency official responsible for operations, the receiving Lab lead and available staff time. The current owner keeps each commitment and date until the receiving lead accepts that work.
+## How the Lab partners across OPI
 
-The agency and sponsor decide what to adopt within their authority. Agree who will answer questions and fix problems after a test. Continued OPI support for a product needs an explicit decision.
+[Performance](../performance/index.md) helps agencies coordinate commitments and review results. [Data Governance & Analytics](../data-and-analytics/index.md) works with the source agency on definitions, access, and quality. [AdminOps](../directors-office/about-admin-ops.md) supports procurement, communications, and records.
 
-See the [Innovation Lab service](../../../what-we-do/services/innovation-lab.md) for what to share when you bring OPI a problem.
+## What success looks like
+
+People can complete the task more easily, staff can support the change under everyday conditions, and the agency can see whether the improvement lasts.
+
+[Ask the Lab about a service problem](../../../what-we-do/services/innovation-lab.md#ask-opi-about-a-service-problem).

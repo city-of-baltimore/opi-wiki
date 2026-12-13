@@ -1,21 +1,33 @@
 # Capabilities
 
-{{ page_header(summary="Three questions the Baltimore Intelligence Center could help City staff investigate.") }}
+{{ page_header(summary="The analytical and AI capabilities BIC can support through governed city data.") }}
 
-## Where do the same problems keep coming back?
+## Product experiences
 
-A map could show repeated reports of a broken streetlight. Compare the [311 requests](../baltimore-311-explorer.md) with agency repair records. Several calls before one repair suggest a different problem from several outages after a crew restored the light.
+These are proposed uses of the [Baltimore Intelligence Center](index.md). Each depends on approved data, appropriate access, and a way for staff to check an answer.
 
-## What did the agency agree to do?
+### City Services Intelligence
 
-A search assistant could point staff to a commitment in an approved [CitiStat](../../programs/citistat/index.md) memo. Open the original, check whether the agency agreed to the action and look for a later decision. A request in a meeting memo can still be awaiting an answer.
+A situational view can combine trends, geography, and plain-language questions so an authorized user can explore city-service conditions from a citywide view to an appropriate local level. Answers remain grounded in governed data and shared definitions.
 
-## What might happen if we change the schedule?
+### StatGPT
 
-An analytical model could compare crew schedules using past work orders. Ask supervisors which assumptions about travel, staffing and job length hold up in the field. Check earlier predictions against actual work before using the model to recommend a change.
+A performance assistant can help authorized users find commitments, measures, and follow-ups in approved [CitiStat](../../programs/citistat/index.md) records. It is intended to make the performance record easier to search while preserving source references and access rules.
 
-## When an answer looks wrong
+### Machine learning for decision support
 
-Keep the question, source reference and date. Ask the agency responsible for the record to check the facts and the analyst to check the calculation. If the result could affect service, take the uncertainty to the person responsible for the decision before acting.
+Carefully evaluated analytical models can help teams compare scenarios and understand trade-offs for selected cross-agency problems. These uses require documented purpose, appropriate data, human review, and ongoing evaluation.
 
-See [Architecture](architecture-and-roadmap.md) for a worked example and [Data Governance](../../programs/data-governance/index.md) for reviewing a proposed use.
+## The capabilities behind them
+
+Shared definitions keep measures consistent. The design connects related City records while preserving the source. Analytical tools could compare options, and plain-language search could show the evidence behind an answer.
+
+## What makes them trustworthy
+
+Any tool built on this design would need to use approved data, respect access limits, and identify the source and definition behind an answer. Reviewers should be able to reproduce a result and identify the gaps. See [Data Governance](../../programs/data-governance/index.md).
+
+## Read alongside
+
+- [Architecture](architecture-and-roadmap.md): the layers these capabilities run on.
+- [Data Governance](../../programs/data-governance/index.md): how uses are approved, governed, and reviewed.
+- [CitiStat](../../programs/citistat/index.md): the performance program a performance assistant can support.

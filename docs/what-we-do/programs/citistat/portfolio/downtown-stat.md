@@ -1,21 +1,21 @@
 # Downtown Stat
 
-{{ page_header(summary="Several agencies have work on the same block. Which step comes first?") }}
+Downtown Stat looks at the conditions that affect people who live, work, run a business, or visit Downtown Baltimore. Its scope includes Downtown RISE priorities, economic activity, safety, cleanliness, and the use and upkeep of public spaces.
 
-The [2025 Downtown Stat account, page 24](https://www.baltimorecity.gov/media/document/citistat-annual-report-20250pdf#page=26) describes how City agencies and local partners reviewed Downtown RISE priorities. Those priorities bring together street conditions, public safety, business activity and the experience of people who live, work in or visit downtown.
+**Agencies and partners**<br>
+City agencies, Baltimore Development Corporation, and downtown partners.
 
-Consider a block where a repair and a cleanup are both planned. Completing the cleanup first may mean sending a crew back as soon as construction ends.
+## Conditions on individual blocks
 
-## What to check
+Review Downtown RISE commitments alongside requests for service, the condition of public spaces, and information on business activity and tenant retention.
 
-Bring a map of the affected block, the planned sequence, any open requests and observations from residents, businesses or service crews. Distinguish a change in street conditions from a longer-term change in business activity or tenant retention.
+## Core management questions
 
-## What to decide and bring back
+- Which blocks or corridors need coordinated action?
+- Where are public space conditions and business activity improving or getting worse?
 
-Ask the agencies and partners to agree on the order of work and when the block can be checked again. If a decision about resources is needed, identify who can make it. Compare the next visit with the original concern.
+## Related work
 
-## Read alongside
+[Clean Stat](clean-stat.md) covers persistent cleanliness issues across the city. Downtown Stat considers those conditions alongside other Downtown priorities.
 
-For recurring dumping across several blocks, see [Clean Stat](clean-stat.md).
-
-See the [CitiStat Portfolio](index.md) for related briefs and the [follow-up memo outline](../templates.md#template-3-follow-up-memo) for recording commitments.
+[All Stat briefs](index.md) · [Preparing for a Stat](../index.md#new-to-citistat-start-here) · [Follow-up memo](../templates.md#template-3-follow-up-memo)

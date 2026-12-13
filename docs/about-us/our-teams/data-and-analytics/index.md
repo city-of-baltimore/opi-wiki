@@ -1,11 +1,13 @@
 # Data Governance & Analytics
 
-One building can have several inspections. Data Governance & Analytics helps agencies check what each report counts, explain differences and decide which figures they can compare.
+The Data Governance & Analytics team builds the data foundation that makes OPI’s work trustworthy and useful. Its work includes data governance and quality, analytics, data engineering, open data, and geographic information systems (GIS). The team builds and runs the [Baltimore City Data Platform](../../../what-we-do/products/baltimore-city-data-platform.md).
 
-## Working with City data
+It turns the administrative data agencies already collect into shared, reusable datasets that OPI teams and data teams across City agencies can build on.
+
+## Pages in this section
 
 {{ card_grid_from("about-us/our-teams/data-and-analytics/index.cards.yml") }}
 
-To look up a public dataset, go to [Open Baltimore](https://data.baltimorecity.gov/). For help interpreting a report or bringing records together, see [Citywide Data and Analytics](../../../what-we-do/services/citywide-data-and-analytics.md).
+## Role overview
 
-[Team and Roles](../team-and-roles.md) describes who works on data quality, analysis and the systems that supply the data.
+See [Team and Roles](../team-and-roles.md) for role descriptions and [Citywide Data and Analytics](../../../what-we-do/services/citywide-data-and-analytics.md) for the services available to agencies.

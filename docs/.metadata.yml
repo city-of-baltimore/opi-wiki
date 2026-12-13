@@ -2,10 +2,10 @@ defaults:
   owner: OPI Director's Office
   last_reviewed: 2026-12-13
   next_review: 2027-01-31
-  change_log: Editorial review. Put the City service request link before the routes for data and agency help.
+  change_log: Editorial review. Explained OPI and its work alongside links for agency partners and residents.
 
 pages:
   index.md:
     owner: OPI Director's Office
     last_reviewed: 2026-12-13
-    change_log: Editorial review. Put the City service request link before the routes for data and agency help.
+    change_log: Editorial review. Explained OPI and its work alongside links for agency partners and residents.

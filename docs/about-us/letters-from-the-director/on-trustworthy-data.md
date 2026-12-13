@@ -1,10 +1,6 @@
 # On Trustworthy Data
 
-**Reading note.** See how [Data Governance & Analytics](../our-teams/data-and-analytics/index.md) works with agencies to check a number.
-
----
-
-{{ page_header(summary="Why trustworthy data is a precondition for everything else.") }}
+{{ page_header(summary="Why trustworthy data is the prerequisite for everything else.") }}
 
 **Trustworthy Data Is the Foundation of Smarter Government**
 
@@ -68,4 +64,4 @@ Mayor’s Office of Performance and Innovation
 
 **[Data Governance Framework](../our-teams/data-and-analytics/data-governance-framework.md):** *roles, standards, and decision rights for data stewardship.*
 
-**[About OPI: Data and Analytics](../our-teams/data-and-analytics/about-data-analytics.md):** *what the Data and Analytics team owns and how it partners.*
+**[About OPI: Data Governance & Analytics](../our-teams/data-and-analytics/about-data-analytics.md):** *what the Data and Analytics team owns and how it partners.*

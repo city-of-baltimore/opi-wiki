@@ -4,7 +4,7 @@
 
 ## How quality control runs
 
-Start by asking which decision the analysis will inform. If crews are taking longer to secure vacant buildings, the next step depends on where the delay occurs. Counting how quickly the City issues work orders could leave out the longest part of the wait.
+Start with the decision the analysis will inform. A work order can have separate dates for issue, assignment, and completion. Choose the date that answers the question and label it clearly.
 
 Identify the analyst responsible for the work and an independent reviewer who did not prepare it. Agree with the CitiStat Program Manager on the checks and who will clear the materials for distribution. Keep the review with the working records in the designated City system.
 

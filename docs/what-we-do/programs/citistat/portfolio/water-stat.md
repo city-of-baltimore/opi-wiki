@@ -1,21 +1,21 @@
 # Water Stat
 
-{{ page_header(summary="When another leak is reported on the same block, is it the same problem?") }}
+Water Stat focuses on Baltimore’s water and wastewater utilities. It covers service reliability, leaks and main breaks, sewer problems, maintenance, and the connections among operations, engineering, and customer billing.
 
-Public Works handles water and wastewater operations. A review may examine recurring main breaks, leaks, sewer overflows, water in basements, treatment operations and coordination with billing staff.
+**Agencies and partners**<br>
+Department of Public Works utility and engineering staff, with billing partners as needed.
 
-The [2025 Public Works review, page 26](https://www.baltimorecity.gov/media/document/citistat-annual-report-20250pdf#page=28) covered both utility and sanitation work. These services need different measures. A utility repair can involve several reports about a single event.
+## Utility operations
 
-## What to check
+Review response to main breaks, leaks, sewer overflows, and reports of water in basements. Look separately at treatment operations and cases involving billing.
 
-Compare locations, report times, work records and repair notes. Check when service was restored and whether a later report describes an unresolved issue at the same location or a separate incident nearby.
+## Core management questions
 
-## What to decide and bring back
+- Where are water or wastewater problems recurring?
+- Which issues need a repair, an infrastructure decision, or coordination with billing staff?
 
-Ask operations staff whether a return visit is needed. If a wider pattern emerges, bring the evidence to the people who plan infrastructure work. Keep a related billing correction with the office that can authorize it and check both results.
+## Related work
 
-## Read alongside
+[Capital Stat](capital-stat.md) covers major infrastructure projects. [Solid Waste Stat](solid-waste-stat.md) covers Public Works sanitation services.
 
-See [Capital Stat](capital-stat.md) for infrastructure decisions and [Finance Stat](finance-stat.md) for recurring payment issues.
-
-See the [CitiStat Portfolio](index.md) for related briefs and the [follow-up memo outline](../templates.md#template-3-follow-up-memo) for recording commitments.
+[All Stat briefs](index.md) · [Preparing for a Stat](../index.md#new-to-citistat-start-here) · [Follow-up memo](../templates.md#template-3-follow-up-memo)

@@ -1,27 +1,37 @@
-# About the Director’s Office
+# About AdminOps
 
-{{ page_header(summary="When an OPI commitment is at risk, bring the Director’s Office the decision you need, who depends on it and how long they can wait.", category="ABOUT · TEAM") }}
+{{ page_header(summary="The operations and communications team that lets a small office deliver citywide work.", category="ABOUT · TEAM") }}
 
-Suppose a support contract ends next month. The vendor handles calls from City staff who use a tool every day. The renewal is still pending. Who can keep those calls from going unanswered?
+AdminOps keeps OPI running. A small office doing citywide work still has to
+coordinate requests, manage resources and records, and explain the work to
+leadership, the City Council, partners, and residents. AdminOps does that so the
+Performance, Data Governance & Analytics, and Innovation Lab teams can focus on their work.
 
-## Who checks the renewal?
+The Chief of Staff leads [OPI Administration and Operations](../../../what-we-do/services/admin-ops.md), or AdminOps, within the Director’s Office.
 
-The Chief of Staff leads [OPI Administration and Operations](../../../what-we-do/services/admin-ops.md), or AdminOps. The team checks the dates, finds out what the purchasing office has approved and helps the service lead understand what options remain. The authorized City office decides whether to approve a purchase.
+## Office operations
 
-The Chief of Staff is responsible for the calendar of contracts, training, personnel actions and required submissions. The Project Manager helps maintain that calendar and reports to the Deputy Chief Data Officer. Service leads remain responsible for the work on it.
+AdminOps helps route requests, coordinate fiscal and procurement work, support hiring and onboarding, manage records and facilities, and keep guidance up to date. It helps teams prepare materials for leadership, Council, and the public.
 
-## Who decides what can wait?
+The Senior Portfolio Manager reports directly to the Executive Director and tracks commitments, risks, and decisions across the office. Service leads stay responsible for delivery. The Executive Director resolves competing priorities when the teams need a decision.
 
-If another OPI team could cover calls, its manager can estimate how much time that would take. The **Senior Portfolio Manager** reports directly to the Executive Director and leads officewide portfolio governance and delivery assurance. That means looking across OPI’s commitments, identifying conflicts and checking that decisions lead to action.
+## Communications
 
-The manager uses the **Book of Business**, OPI’s record of the work it has taken on, to show what covering calls would delay. The Executive Director sets priorities and decides how to use OPI resources. Managers continue to supervise their staff and service leads direct their programs.
+OPI explains what changed, what we learned, what is still hard, and what comes next. AdminOps coordinates briefings, talking points, testimony, and hearing preparation. It also supports the website, editorial planning, and partner communications.
 
-## Who needs to hear the decision?
+## What AdminOps owns
 
-The service lead can explain what support is available and how to reach it. The Partnerships and Storytelling Lead works with the Chief of Staff on communications, Council hearings and legislative follow-up. If the office has promised an update to a partner, include when they can expect it and who will send it.
+AdminOps coordinates OPI’s administrative processes, communications, executive and Council support, and records. It checks that the people responsible for the work have reviewed material before it goes out.
 
-## How to check coverage
+## What other teams own
 
-Ask an authorized backup to find the current instructions and handle a sample request while the usual lead is still available. Can they sign in, find the right contact and explain what to do if the problem needs more help? After the contract date, check whether callers actually reached support.
+- [Performance](../performance/index.md) leads Stat preparation, performance reviews, and follow-up.
+- [Data Governance & Analytics](../data-and-analytics/index.md) works with agencies on shared measures, analysis, and publication.
+- The [Innovation Lab](../innovation-lab/index.md) leads service design, product development, and Tiger Teams.
+- City agencies make operational decisions and administer the City systems they oversee.
 
-See [Team and Roles](../team-and-roles.md) for responsibilities across the office and the [organization chart](../../../how-we-work/organization/org-structure.md) for reporting lines.
+## What success looks like
+
+Staff can find the current decision, know who has the next step, and get the approvals or resources they need. Residents, Council members, and partners can understand what the office did and what remains open.
+
+See [Team and Roles](../team-and-roles.md) and [How Work Moves Through OPI](../../../how-we-work/how-work-moves-through-opi.md).

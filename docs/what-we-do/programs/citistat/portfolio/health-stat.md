@@ -1,21 +1,21 @@
 # Health Stat
 
-{{ page_header(summary="How long do residents wait for an inspection after reporting a concern?") }}
+Health Stat covers Baltimore City Health Department programs, including environmental health, animal services, maternal and child health, clinical services, overdose response, and support for older adults. It examines whether services reach the people they are intended to serve.
 
-The Baltimore City Health Department’s work includes environmental health, animal services, maternal and child health, clinical services, older adult support and substance use response. Each service needs a measure that reflects what the person seeking help experienced.
+**Agencies and partners**<br>
+Baltimore City Health Department and its program partners.
 
-The [2025 report, page 7](https://www.baltimorecity.gov/media/document/citistat-annual-report-20250pdf#page=9) examines how often the department met 311 response targets. An inspection example shows what to check alongside an on-time rate.
+## Program delivery
 
-## What to check
+Review environmental health and animal services, coordination on overdose prevention, and how staffing, contracts, and grants affect access to services.
 
-Compare the dates of the initial report, the visit and the follow-up. Separate urgent and routine cases, include people still waiting and ask whether staffing, contracts or a handoff affected the timeline. Use aggregate data to protect privacy.
+## Core management questions
 
-## What to decide and bring back
+- Who is experiencing delays or gaps in service?
+- Are staffing, contracts, or grant requirements affecting the delivery of a program?
 
-If visits happen promptly but follow-up stalls, ask the office handling the next step what it needs. After a change, check time to follow-up as well as time to inspection.
+## Related work
 
-## Read alongside
+[Fire and EMS Stat](fire-and-ems-stat.md) addresses emergency response. Health Stat includes prevention and ongoing public health services.
 
-For coordination with emergency responders, see [Fire and EMS Stat](fire-and-ems-stat.md).
-
-See the [CitiStat Portfolio](index.md) for related briefs and the [follow-up memo outline](../templates.md#template-3-follow-up-memo) for recording commitments.
+[All Stat briefs](index.md) · [Preparing for a Stat](../index.md#new-to-citistat-start-here) · [Follow-up memo](../templates.md#template-3-follow-up-memo)

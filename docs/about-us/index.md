@@ -1,23 +1,15 @@
 # About Us
 
-The Mayor’s Office of Performance and Innovation (OPI) helps Baltimore agencies
-find out where a City service falls short and work with residents and staff to
-improve it. Agencies run their services and decide how to change them.
-
-Take a request to board a vacant building. Was the wait before the City issued the order, before a crew got the assignment or before the work was done? [See how CitiStat examines a delay](../what-we-do/programs/citistat/index.md)
-and the records that can help answer that question.
-
-## Who does what
-
-Meet [our teams](our-teams/index.md), look up [a role](our-teams/team-and-roles.md)
-or see [who reports to whom](../how-we-work/organization/org-structure.md).
-If you work for a City agency, [bring us a problem](../what-we-do/how-to-engage-opi.md).
-For a service request, use [Baltimore 311](https://www.baltimorecity.gov/311services).
+The Mayor’s Office of Performance and Innovation (OPI) works with Baltimore agencies, residents, and frontline staff to improve City services. We bring together performance management, data, and design in one office.
 
 ## Pages in this section
 
 {{ card_grid_from("about-us/index.cards.yml") }}
 
-[How work moves through OPI](../how-we-work/how-work-moves-through-opi.md)
-follows one example across agencies. The [glossary](../resources/reference/glossary.md)
-explains terms you may hear at a meeting.
+## Recommended reading order
+
+1. Start with [our mission, vision, and values](mission-vision-identity.md) and the [operating principles our team developed](operating-principles-and-culture.md).
+2. Meet [our teams](our-teams/index.md) and see [what we do](../what-we-do/index.md).
+3. Read [How Work Moves Through OPI](../how-we-work/how-work-moves-through-opi.md) to see how staff and agencies share responsibility for the work.
+
+You can also [look up a term](../resources/reference/glossary.md), [find a role](our-teams/team-and-roles.md), or [contact OPI](../what-we-do/how-to-engage-opi.md).

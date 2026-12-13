@@ -1,21 +1,21 @@
 # Workplace Safety Stat
 
-{{ page_header(summary="After winter training, can crews get the equipment they need at the start of a shift?") }}
+Workplace Safety Stat brings together agencies responsible for employee safety. The review covers injury trends, workplace hazards, training, safety plans, and how departments respond to risks identified by staff.
 
-Workplace Safety Stat looks at how agencies prepare staff for the job and respond to recurring risks. Training records, safety committee work, vehicle incidents and injury trends answer different questions.
+**Agencies and partners**<br>
+Risk management, Human Resources, and the departments responsible for the work.
 
-The [2025 report, page 37](https://www.baltimorecity.gov/media/document/citistat-annual-report-20250pdf#page=39) describes reviews of vehicle incidents and agency safety practices. The winter example shows how a review can connect training to daily work.
+## Prevention and readiness
 
-## What to check
+Consider training completion, safety committee participation, vehicle incidents, workers’ compensation trends, protective equipment, and seasonal readiness.
 
-Compare training completion with equipment availability and what crews report across shifts. Check how much work or driving took place before comparing incident counts. Use aggregate figures and protect individual injury and compensation records.
+## Core management questions
 
-## What to decide and bring back
+- Which injury patterns or hazards need attention?
+- What do agencies need to carry out safety plans and meet training requirements?
 
-If staff know the procedure but lack equipment, identify who can supply it and check availability on a later shift. If the obstacle affects several agencies, ask the appropriate risk management or operations lead what decision is needed.
+## Related work
 
-## Read alongside
+[HR and Labor Stat](hr-and-labor-stat.md) covers broader workforce and staffing issues.
 
-See [DGS Stat](dgs-stat.md) for vehicle availability and building maintenance.
-
-See the [CitiStat Portfolio](index.md) for related briefs and the [follow-up memo outline](../templates.md#template-3-follow-up-memo) for recording commitments.
+[All Stat briefs](index.md) · [Preparing for a Stat](../index.md#new-to-citistat-start-here) · [Follow-up memo](../templates.md#template-3-follow-up-memo)

@@ -1,95 +1,95 @@
 - meta: "CitiStat Brief"
   title: "311 Stat"
-  body: "Did the right crew get the report, and did the resident get an accurate answer?"
+  body: "Service requests from intake through closure."
   href: 311-stat/
   link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Capital Stat"
-  body: "A project has funding, but crews are still waiting. What would let work begin?"
+  body: "Capital projects, costs, and delivery schedules."
   href: capital-stat/
   link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Clean Stat"
-  body: "After crews clear a block, does dumping return?"
+  body: "Neighborhood cleanliness and recurring dumping."
   href: clean-stat/
   link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "DGS Stat"
-  body: "When a repair order closes, can the agency use its building or vehicle again?"
+  body: "City buildings, vehicles, equipment, and maintenance."
   href: dgs-stat/
   link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "DOT Stat"
-  body: "What would make a particular crossing easier to use safely?"
+  body: "Street safety and transportation conditions by location."
   href: dot-stat/
   link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Downtown Stat"
-  body: "Several agencies have work on the same block. Which step comes first?"
+  body: "Downtown services, public spaces, and economic activity."
   href: downtown-stat/
   link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Finance Stat"
-  body: "How much time does an invoice spend waiting at each step?"
+  body: "Purchasing, vendor payments, revenue, and grants."
   href: finance-stat/
   link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Fire and EMS Stat"
-  body: "Where might repeated emergency calls point to a gap in ongoing support?"
+  body: "Fire prevention, emergency medical services, and readiness."
   href: fire-and-ems-stat/
   link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Health Stat"
-  body: "How long do residents wait for an inspection after reporting a concern?"
+  body: "Public health services and access to care."
   href: health-stat/
   link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Housing Stat"
-  body: "For buildings already known to be vacant, where did crews lose time?"
+  body: "Housing conditions, code enforcement, and home repairs."
   href: housing-stat/
   link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "HR and Labor Stat"
-  body: "A candidate accepted the job. What still needs to happen before their first day?"
+  body: "Hiring, vacancies, labor relations, and workforce planning."
   href: hr-and-labor-stat/
   link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Permit Stat"
-  body: "When an application comes back, can the applicant tell what to fix?"
+  body: "Permit applications and reviews across departments."
   href: permit-stat/
   link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Police Stat"
-  body: "When someone makes a report by phone, how can the City check what happened next?"
+  body: "Public safety trends and community priorities."
   href: police-stat/
   link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Rec Stat"
-  body: "A class is full. How many families still need a place?"
+  body: "Recreation centers, parks, forestry, and public programs."
   href: rec-stat/
   link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Solid Waste Stat"
-  body: "Which routes had missed pickups, and when did crews return?"
+  body: "Trash, recycling, street sweeping, and sanitation operations."
   href: solid-waste-stat/
   link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Tech Stat"
-  body: "After a system comes back online, can staff finish the cases that were waiting?"
+  body: "Technology reliability, support, and citywide projects."
   href: tech-stat/
   link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Water Stat"
-  body: "When another leak is reported on the same block, is it the same problem?"
+  body: "Water and wastewater services and infrastructure."
   href: water-stat/
   link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Workplace Safety Stat"
-  body: "After winter training, can crews get the equipment they need at the start of a shift?"
+  body: "Preventing workplace injuries and supporting City employees."
   href: workplace-safety-stat/
   link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Youth Stat"
-  body: "When a young person is referred to a career program, what happens next?"
+  body: "Early childhood, youth safety, education, and career pathways."
   href: youth-stat/
   link_label: Open the brief

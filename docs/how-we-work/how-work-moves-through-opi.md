@@ -1,57 +1,62 @@
 # How Work Moves Through OPI
 
-{{ page_header(summary="Start with the part of the problem your agency can’t resolve on its own.", category="Working with OPI") }}
+OPI works with agencies to understand a problem, decide who can act, and follow through. An agency can [ask for help](../what-we-do/how-to-engage-opi.md) directly. Work can also start with a performance review, a City priority, or a problem residents or staff bring to an agency.
 
 ## The short version
 
-An agency can [ask OPI for help](../what-we-do/how-to-engage-opi.md) directly.
-It doesn’t have to wait for a CitiStat meeting. Different parts of a problem
-can move at the same time. The agency remains responsible for serving residents.
+Start with the decision or service that needs to change. Identify the people affected, the agency responsible, and what would count as improvement. Bring in the teams that can help. Different parts of the work can happen at the same time.
 
-## The route is complete. Was the trash collected?
+## What each service owns
 
-Suppose a resident reports a missed pickup. The route log shows the truck
-finished its run and the 311 request is closed. Neither record tells the
-supervisor whether the crew emptied the cans on that block.
+| Service | What the team leads |
+| --- | --- |
+| [CitiStat and Performance Management](../what-we-do/services/citywide-performance-management.md) | Performance planning, CitiStat, stocktakes, coordination across agencies, and follow-up on commitments. |
+| [Citywide Data and Analytics](../what-we-do/services/citywide-data-and-analytics.md) | Data governance, shared infrastructure, quality, analysis, mapping, and open data. |
+| [Innovation Lab](../what-we-do/services/innovation-lab.md) | Research with residents and staff, service design, digital products, testing, and Tiger Teams. |
+| [OPI Administration and Operations](../what-we-do/services/admin-ops.md) | Office operations, communications, briefing support, resources, and records. |
 
-The supervisor can check with the crew and arrange any pickup still needed.
-The agency can do that while it investigates why the stop was missed.
+## How work moves from a problem to a fix
 
-If this is happening on your block, [contact Baltimore 311](https://www.baltimorecity.gov/311services).
-Use your request number if you have one.
+| What needs to happen? | Where to start |
+| --- | --- |
+| Review a recurring service problem with agency leaders and follow up on decisions. | [CitiStat](../what-we-do/programs/citistat/index.md) |
+| Review progress across a Mayor’s Action Plan strategy. | A stocktake with Performance and the agencies involved |
+| Resolve a difference in measures, data quality, access, or publication. | A review with [Data Governance & Analytics](../about-us/our-teams/data-and-analytics/index.md) and the source agency |
+| Understand where people get stuck using a service or test a new approach. | An [Innovation Lab engagement](../what-we-do/services/innovation-lab.md) |
+| Bring several specialties together for sustained work on a priority problem. | A [Tiger Team](../resources/reference/tiger-teams-playbook.md) led by the Lab |
+| Decide whether to build, release, or continue supporting a tool. | A [product review](../about-us/our-teams/innovation-lab/digital-product-methodology.md) with the agency owner |
+| Resolve a specific policy, resource, or executive question. | A decision memo with options, implications, and a recommendation for the person authorized to decide |
 
-### Two reports give different counts
+## Decision rules
 
-The [Data Governance & Analytics team](../what-we-do/services/citywide-data-and-analytics.md)
-can compare the records with the agency. One report might count every call.
-Another might count each missed stop once. If three neighbors called about
-one stop, both reports could be right. Agree on what counts as a stop before
-comparing routes.
+1. Name the problem and who experiences it. Agree on what needs to change.
+2. Choose the simplest way to reach the decision. A written answer may settle the question.
+3. Identify who can authorize the work, who will carry it out, and who will keep it running.
+4. Agree on a measure and the evidence needed to check the result.
+5. Plan support, training, and maintenance while designing the change.
+6. Record the decision, the owner, the next date, and what remains open.
 
 ## Working across agencies
 
-Suppose one office collects missed stops and another sends crews back. Staff
-know what to do, but the afternoon list reaches dispatch after the last truck leaves.
+Agencies keep responsibility for their services. When the next steps are clear but one department depends on another, **Performance** helps the agencies agree on responsibilities, dates, and how to resolve a delay.
 
-[Performance](../what-we-do/services/citywide-performance-management.md)
-can help the two offices decide when to send the list, who acknowledges it
-and who handles late additions. The next review should check whether the
-crews reached those blocks. Sending the list on time answers only part of the question.
+**For example**, when one agency transfers a 311 request for grounds maintenance, the two agencies need to agree on which properties each covers, how to send a request to the right crew, and how staff will know the receiving agency accepted it.
 
-If the offices can’t agree, identify the decision they need, the person with
-authority to make it and what residents face while it waits. A short decision
-memo may be enough. [CitiStat](../what-we-do/programs/citistat/index.md) can
-bring a recurring issue to City leaders for follow-up.
+## How Tiger Teams fit
 
-### The list arrived, but the crew still missed the stop
+When staff need to investigate why a process keeps failing and test a different approach, the **Innovation Lab** can lead a Tiger Team. A single agency may need that level of support. Several agencies may only need to agree on one decision.
 
-The [Innovation Lab](../what-we-do/services/innovation-lab.md) could watch
-a dispatcher add a stop and ask a driver to find it. A small test on one route
-could show whether the update reaches the truck.
+For an existing Tiger Team, confirm the sponsor, receiving lead, available staff time, and agency operating owner before transferring responsibility. Keep commitments in place during the transition.
 
-A [Tiger Team](../resources/reference/tiger-teams-playbook.md) is an option
-when the problem needs sustained investigation and testing across specialties.
-The number of agencies alone doesn’t determine that choice.
+## Standard handoffs
+
+| From | To | What to share |
+| --- | --- | --- |
+| CitiStat or an agency | Data Governance & Analytics | The decision, measure, definition, source, record owner, and the difference to investigate. |
+| CitiStat or an agency | Innovation Lab | The problem, people affected, current process, starting measure, and sponsor. |
+| Agencies with an agreed plan | Performance | The dependencies, commitments, decision makers, next dates, and unresolved barriers. |
+| Innovation Lab | Agency and support partners | The tested change, documentation, training, support contacts, known risks, and measures. |
+| Any team | AdminOps | The decision or resource needed, timing, and any communications or records to prepare. |
 
 ## Accepting a handoff
 
@@ -64,13 +69,14 @@ The current owner keeps the work and existing dates until the receiving lead
 accepts the specific responsibility. If nobody can take it on, raise that gap
 with the sponsor while the existing owner continues follow-up.
 
+## Function boundaries
+
+The Lab leads design for tools people use to deliver a service. Data Governance & Analytics leads shared datasets and analytical products. For products that combine both, agree on who owns the user experience, the underlying data, and ongoing support. Include Baltimore City Information Technology (BCIT) when enterprise technology or security decisions are needed.
+
+The Senior Portfolio Manager tracks OPI commitments across the office. The service lead and agency owner remain responsible for delivery. The Chief of Staff leads AdminOps.
+
 ## Checking the result
 
-For the missed pickup, a dated crew record or a site check can help confirm
-what happened. Then look at later collection days. A drop in calls alone
-can miss people who stopped reporting the problem.
+Compare the outcome with the starting point and check with the people who use the service. A closed request records a status. Establishing what happened may take an agency work record, an inspection, or a conversation with the person who reported it. Agree on when to check whether the change lasted.
 
-[OPI Administration and Operations](../what-we-do/services/admin-ops.md)
-can help keep OPI’s staffing, purchasing and contract work moving when a change
-depends on it. See [all four services](../what-we-do/services/index.md) or
-[look up a term](../resources/reference/glossary.md).
+See the [service crosswalk](../resources/reference/service-crosswalk.md), [operating principles](../about-us/operating-principles-and-culture.md), and [glossary](../resources/reference/glossary.md).

@@ -22,6 +22,6 @@ method:
 portfolio:
   - meta: Portfolio
     title: "CitiStat Portfolio"
-    body: "Browse agency and topic briefs, from permit delays to repeat dumping. Each brief suggests questions to ask and evidence to bring back."
+    body: "Explore the scope, agencies, and management questions for each of the 19 Stat topics."
     href: portfolio/
     link_label: Browse by topic

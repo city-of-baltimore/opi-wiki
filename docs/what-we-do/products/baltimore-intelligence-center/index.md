@@ -1,17 +1,20 @@
 # Baltimore Intelligence Center
 
-{{ page_header(summary="The Baltimore Intelligence Center is designed to help City staff ask questions about services and check the evidence behind an answer.", category="OPI · PRODUCT") }}
+The Baltimore Intelligence Center (BIC) is designed to help authorized City staff analyze service data, find records behind a measure, and ask questions in plain language.
 
-Did people in one neighborhood wait longer for streetlight repairs than people in another?
+## The problem it solves
 
-The [Performance Portal](../baltimore-city-performance-portal.md) shows how quickly Transportation inspected reported outages. The [311 Explorer](../baltimore-311-explorer.md) shows service requests. Neither figure alone tells us when a light came back on.
+Different systems can use the same word for different things. Staff need to know which source supplied a number, what it counts, when it changed, and whether they can use it for the decision at hand.
 
-## How the design would help
+## How it fits together
 
-With the right records and permission to use them, staff could ask the Baltimore Intelligence Center (BIC) to compare repair times. The agency would need to explain which lights it maintains, which reports describe the same outage and which date confirms a repair.
+The [Baltimore City Data Platform](../baltimore-city-data-platform.md) prepares and checks data with the agencies that own the records. The BIC design uses these approved datasets and definitions for analysis. Access to the underlying records still depends on the user’s role and the intended use.
 
-A useful answer would show the dates and records behind the comparison. It would also say how many outages were still open. Leaving the longest waits out of the calculation could make a neighborhood look better served than it was.
+## What it is designed to do
 
-## Explore the design
+The design includes a way to explore City service trends by place, a search assistant for approved CitiStat records, and tools for comparing possible courses of action. Any answer needs to show the supporting sources and their limitations so staff can check it.
 
-[Architecture](architecture-and-roadmap.md) follows that question from agency records to a calculation a person can check. [Capabilities](products-and-capabilities.md) describes possible uses for analysis and artificial intelligence, including the questions staff should ask before relying on an answer.
+## In this section
+
+- [Architecture](architecture-and-roadmap.md) explains how information moves from approved datasets to the person asking a question.
+- [Capabilities](products-and-capabilities.md) describes the proposed tools and the checks each would need.

@@ -1,8 +1,37 @@
 # Data Governance Framework
 
-{{ page_header(summary="Before you use City data for a new purpose, find out what the records contain, who maintains them and who can approve that use.", category="STRATEGY FRAMEWORK") }}
+This framework helps City staff decide how to collect, define, use, share, and publish data. It covers agency records, shared measures, maps, analytical tools, and data used in automated systems.
 
-Suppose a neighborhood group asks for a map of home repair requests. A City worker needs an address to arrange a visit. The neighborhood group may only need a count by area. Start by asking what decision the map will help people make.
+## Guiding principles
+
+Start with the public purpose. Use only the information needed, document its source and limits, and make it possible for someone else to check the work. Identify a person who can correct mistakes.
+
+## Governance structure and roles
+
+| Role | Responsibility |
+| --- | --- |
+| Source agency | Explains how records are created, checks accuracy, and handles corrections at the source. |
+| Data Governance & Analytics | Works with agencies on standards, shared definitions, quality checks, documentation, and appropriate reuse. |
+| Agency open data coordinator | Coordinates the agency’s participation in the Open Data Program. |
+| Technology, privacy, legal, and records staff | Review questions within their areas, including access, retention, and restrictions on sharing. |
+| Staff using the data | Confirm the intended use, check limits, and report errors to the responsible team. |
+
+## Enterprise data inventory and classification
+
+Record the owner, purpose, source system, fields, update frequency, and access requirements. Use the following categories to discuss handling with the agency. The applicable City policy, law, and agreements govern each decision.
+
+| Category | Handling question |
+| --- | --- |
+| Public | Which fields have been reviewed and approved for publication? |
+| Protected | Which operational uses and staff roles have been approved? |
+| Confidential | Could an individual or organization be identified or harmed by disclosure? |
+| Restricted | Does a law, agreement, or investigation limit who can see or use these records? |
+
+When permission is unclear, withhold access until the responsible office confirms the use. Check public release separately under the [Open Data requirements](../../../what-we-do/programs/open-data/index.md#what-the-city-can-publish).
+
+## Data quality, metadata, and methodology
+
+Record the unit of analysis, formula, geography, period, exclusions, treatment of missing values, and date of the last update. Compare the result with the source. Document differences and any corrections so a second analyst can reproduce it.
 
 ## Find the source and check the count
 
@@ -39,8 +68,6 @@ Give readers the source, the period covered, the counting rules and a way to fla
 
 ## Using artificial intelligence
 
-Suppose someone wants a model to sort requests for staff review. Which cases might wait longer if it makes a mistake? Compare the model with the current process, including cases with missing addresses and descriptions in different languages.
+Document the decision a tool would support, the permitted inputs, and the official responsible for that decision. Check performance on known cases and identify who might be affected by errors. Explain how a person can challenge a result, correct it, and stop using the tool if its results become unreliable.
 
-Before a trial, confirm whether the data may be used with the proposed tool. Agree who reviews and can override a result, where people can report mistakes and what would warrant stopping. Check errors across groups and over time. A decision to expand calls for fresh evidence about how the tool affects the service.
-
-The [Data Governance program](../../../what-we-do/programs/data-governance/index.md) explains how OPI works with agencies. For the systems that supply shared data, see the [Baltimore City Data Platform](../../../what-we-do/products/baltimore-city-data-platform.md).
+See the [Data Governance program](../../../what-we-do/programs/data-governance/index.md) and [About Data Governance & Analytics](about-data-analytics.md).

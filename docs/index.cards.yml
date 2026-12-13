@@ -1,20 +1,20 @@
-- meta: Neighborhoods
-  title: Explore 311 requests
-  body: Compare reports by place and date. Find out what a closed request can tell you.
-  href: what-we-do/products/baltimore-311-explorer/
-  link_label: Try a neighborhood search
+- meta: About us
+  title: Meet OPI
+  body: Our mission, our teams, and the principles we developed together.
+  href: about-us/
+  link_label: Get to know the office
+- meta: How we work
+  title: How work moves through OPI
+  body: See who leads, when to bring in another team, and how to hand off work.
+  href: how-we-work/how-work-moves-through-opi/
+  link_label: Explore the operating model
 - meta: City agencies
   title: Ask OPI for help
-  body: Describe a service problem or respond to a CitiStat follow-up.
+  body: Find the right service or bring us a question about your agency’s work.
   href: what-we-do/how-to-engage-opi/
-  link_label: Find the agency contact
-- meta: Agency staff
+  link_label: Contact OPI
+- meta: CitiStat
   title: Prepare for CitiStat
-  body: See what happens between meetings and find the memo and slide outlines.
+  body: Find the Stat briefs, meeting guidance, and memo and slide outlines.
   href: what-we-do/programs/citistat/
   link_label: Plan for a Stat
-- meta: Agency partners
-  title: Test a change to a service
-  body: See what parking officers helped change and when to bring a problem to the Innovation Lab.
-  href: what-we-do/services/innovation-lab/
-  link_label: See how a pilot works

@@ -2,7 +2,7 @@
 
 ## Look up a City service
 
-- [Baltimore City Performance Portal](baltimore-city-performance-portal.md) shows agency plans, the targets agencies set and the results they publish. For example, how quickly does Transportation inspect a reported streetlight outage?
+- [Baltimore City Performance Portal](baltimore-city-performance-portal.md) shows agency plans, the targets agencies set and the results they publish.
 - [Baltimore 311 Explorer](baltimore-311-explorer.md) lets you look for patterns in service requests by type, neighborhood and date. To report a problem or check a request, use [Baltimore 311](https://www.baltimorecity.gov/311services).
 
 ## See how the City prepares and uses data

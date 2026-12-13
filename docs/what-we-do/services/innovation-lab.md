@@ -1,18 +1,12 @@
 # Innovation Lab
 
-{{ page_header(summary="How can a Baltimore parking officer tell if someone on the next block has already called 311?", category="OPI · SERVICE") }}
-
-Baltimore’s Department of Transportation, Baltimore City Information Technology and OPI designed an app that uses an officer’s location to show nearby requests. Traffic enforcement officers tried it on the job. In 2026, the [parking Tiger Team](https://www.linkedin.com/pulse/opi-july-mayors-office-of-performance-and-i-6yzhe) tested the app and a new way of handling requests in two pilots.
-
-Seeing a request gives an officer a chance to act while nearby. To learn whether that helped residents, we’d need to check how quickly officers arrived and what happened to the reported problem.
+The [Innovation Lab](../../about-us/our-teams/innovation-lab/about-innovation-lab.md) works with agencies, residents, and frontline staff to design and improve City services.
 
 ## What this service does
 
-When people follow the instructions and still get stuck, the [Innovation Lab team](../../about-us/our-teams/innovation-lab/about-innovation-lab.md) can watch them try the task, ask what got in the way and test a change with them. The Lab also designs and builds digital services.
+The Lab helps agencies understand a problem from the perspective of people who experience it. Researchers, designers, and developers work with agency staff to map a process, develop ideas, build prototypes, and test changes. The result may be a simpler procedure, a redesigned service, or a digital product.
 
-Some projects start with a resident trying to request a trash or recycling can. Others start with City staff who need a tool, like the view of upcoming building inspections the Lab prepared for the Fire Department. OPI described both projects in its [September 2026 update](https://www.linkedin.com/pulse/office-performance-innovation-september-coyte).
-
-If several agencies know the next steps and need help coordinating them, [Performance](citywide-performance-management.md) can help. When a priority problem needs sustained investigation, testing and help putting a change into practice, the Lab can lead a [Tiger Team](../../resources/reference/tiger-teams-playbook.md#when-to-use-a-tiger-team). This temporary group brings people with different skills together to work alongside the agency.
+The Lab leads [Tiger Teams](../../resources/reference/tiger-teams-playbook.md#when-to-use-a-tiger-team) for problems that need sustained investigation and testing. If agencies already know what to do and need help coordinating their next steps, [Performance](citywide-performance-management.md) can help.
 
 ## Where to ask for help { #ask-opi-about-a-service-problem }
 
@@ -30,23 +24,21 @@ which approved City channel to use.
 
 ## The goal
 
-Make it easier for someone to finish a task and for the agency to keep the change working under ordinary conditions.
+Make it easier for people to use a City service and for the agency to keep the improvement working.
 
 ## What this means for people
 
-With the agency’s approval, try the change on another shift. If an assignment goes missing, can the next supervisor find it? Can staff tell the person who called what happened and what to expect next?
+Residents and staff can help shape a change before the City commits to it. The agency can try an idea on a small scale, see where it falls short, and decide whether to expand it.
 
 ## Priority outcomes
 
-Look for fewer missed assignments, fewer repeat calls about the same problem and a change that works across shifts. Check actual cases with staff to see why the numbers moved.
-
-The agency decides how to run its service. Before expanding a pilot, agree on who will handle problems, maintain any new tool and check whether the change still helps. Continued OPI support takes a separate decision.
+- People can complete a task with fewer unnecessary steps or repeat visits.
+- Agency staff have evidence that a change helps the people it was meant to serve.
+- The agency knows who will operate, support, and maintain the change.
 
 ## Resources for trying a change
 
-The [Path to Public Innovation Toolkit](https://publicinnovation.jhu.edu/programs/the-path/toolkit/) has an Interview Guide in Phase 2 and a Prototype Planning worksheet in Phase 3. If the change involves software, use OPI’s [questions for testing a digital product](../../about-us/our-teams/innovation-lab/digital-product-methodology.md#test-and-pilot).
-
-For the original parking assignment, see page 23 of the [2025 CitiStat Annual Report](https://www.baltimorecity.gov/media/document/citistat-annual-report-20250pdf#page=25).
+The [Path to Public Innovation Toolkit](https://publicinnovation.jhu.edu/programs/the-path/toolkit/) includes an interview guide and a prototype planning worksheet. For software, see [Digital Product Methodology](../../about-us/our-teams/innovation-lab/digital-product-methodology.md#test-and-pilot).
 
 ## Mandate
 

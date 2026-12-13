@@ -1,8 +1,8 @@
 - meta: Team
   title: "About Data Governance & Analytics"
-  body: "Trace conflicting counts with an agency and see who can correct the source or fix the way reports use it."
+  body: "How the team builds shared infrastructure and works with agencies on data quality and analysis."
   href: about-data-analytics/
-  link_label: Check a number
+  link_label: Meet the team
 - meta: Framework
   title: "Data Governance Framework"
   body: "Check the purpose, quality and limits of a dataset before sharing it or using it for a new task."

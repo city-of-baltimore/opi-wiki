@@ -1,20 +1,20 @@
 - meta: Team
   title: "Director’s Office"
-  body: "What takes priority when two commitments need the same staff? Who can help with office operations or communications?"
+  body: "Office priorities, portfolio oversight, administration, and communications."
   href: directors-office/
   link_label: See office responsibilities
 - meta: Team
   title: "Performance"
-  body: "Where has a service fallen behind? Which agencies need to act, and when will they check the result?"
+  body: "CitiStat, agency performance plans, stocktakes, and coordination across agencies."
   href: performance/
   link_label: See how reviews work
 - meta: Team
   title: "Data Governance & Analytics"
-  body: "Why do two reports disagree? Which records can we use, and what can we share?"
+  body: "Shared data, governance, analytics, open data, and mapping."
   href: data-and-analytics/
-  link_label: Check a measure
+  link_label: Explore the data team
 - meta: Team
   title: "Innovation Lab"
-  body: "Where do people get stuck using a service? How can we try a change with the people who use it?"
+  body: "Service design, research with residents and staff, digital products, and Tiger Teams."
   href: innovation-lab/
   link_label: Learn about the Lab

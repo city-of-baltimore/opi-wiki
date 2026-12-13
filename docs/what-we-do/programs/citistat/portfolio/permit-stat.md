@@ -1,21 +1,21 @@
 # Permit Stat
 
-{{ page_header(summary="When an application comes back, can the applicant tell what to fix?") }}
+Permit Stat examines how residents, homeowners, contractors, developers, and small businesses navigate permitting. It follows applications across departments, including the information applicants receive, the time each review takes, and what happens when another agency needs to act.
 
-A permit application may move between Housing, Transportation, Public Works, Fire, Planning and other reviewers. A long wait can include several separate reviews and time an applicant spends trying to understand a correction.
+**Agencies and partners**<br>
+Permitting staff and the agencies responsible for each review.
 
-The [2025 report, pages 33–34](https://www.baltimorecity.gov/media/document/citistat-annual-report-20250pdf#page=35) records a follow-up from the December Permit Stat. Staff began mapping review steps in January. A map like this can help pinpoint where an application waits.
+## Review times and applicant communication
 
-## What to check
+Compare the backlog and time spent at each stage with the steps applicants are told to follow. Check whether applicants can see when action is required of them.
 
-Compare time in review with time awaiting a response. Check whether two reviews happened at once. Ask applicants to explain a correction notice in their own words, and look for repeat submissions for the same issue.
+## Core management questions
 
-## What to decide and bring back
+- Which review steps account for the longest waits?
+- Can applicants tell what information is missing and who needs to act next?
 
-If one review is waiting unnecessarily for another, ask the agencies to agree on the sequence. If instructions are unclear, the Innovation Lab could help test a clearer notice. Check repeat submissions, elapsed time and what applicants understood.
+## Related work
 
-## Read alongside
+[Housing Stat](housing-stat.md) covers rental licensing, inspections, and housing conditions.
 
-See [how the Innovation Lab tests a change](../../../services/innovation-lab.md).
-
-See the [CitiStat Portfolio](index.md) for related briefs and the [follow-up memo outline](../templates.md#template-3-follow-up-memo) for recording commitments.
+[All Stat briefs](index.md) · [Preparing for a Stat](../index.md#new-to-citistat-start-here) · [Follow-up memo](../templates.md#template-3-follow-up-memo)

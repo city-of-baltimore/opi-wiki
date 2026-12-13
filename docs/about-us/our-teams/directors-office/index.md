@@ -2,7 +2,7 @@
 
 The Executive Director sets OPI’s priorities. The Chief of Staff leads office operations. The Senior Portfolio Manager reports directly to the Executive Director on progress and risks across OPI’s commitments.
 
-## Who can resolve a conflict?
+## Office operations and communications
 
 {{ card_grid_from("about-us/our-teams/directors-office/index.cards.yml") }}
 

@@ -1,21 +1,21 @@
 # HR and Labor Stat
 
-{{ page_header(summary="A candidate accepted the job. What still needs to happen before their first day?") }}
+HR and Labor Stat looks at the City’s ability to hire, retain, and support the workforce agencies need. It covers vacancies, recruiting, position classification, onboarding, labor relations, and staffing risks across agencies.
 
-Human Resources and Labor reviews can help the Department of Human Resources, the Office of the Labor Commissioner and agency leaders distinguish hiring delays from barriers to starting work.
+**Agencies and partners**<br>
+Department of Human Resources, Office of the Labor Commissioner, and agency HR leads.
 
-For example, an agency may have filled several positions on paper and still lack enough staff to cover a shift.
+## Hiring and workforce planning
 
-## What to check
+Compare vacancies and time to fill positions across agencies. Examine where position requests, classification, labor processes, or onboarding are delaying staffing.
 
-Compare time spent getting a position authorized, confirming its classification, recruiting, making an offer and preparing for the first day. Use aggregate figures and include positions still open. Keep individual applications, personnel and labor matters in their designated systems.
+## Core management questions
 
-## What to decide and bring back
+- Which vacancies affect priority services?
+- Where do requests to fill positions slow down between approval and a new employee’s first day?
 
-Ask which office can resolve a recurring delay. A missing access request may need a change in onboarding. A classification or labor question needs the appropriate decision-maker. Check whether new hires can start the work their agency planned for them.
+## Related work
 
-## Read alongside
+For individual employment questions, see the [Staff Guide](../../../../how-we-work/handbook/index.md).
 
-For office-specific onboarding guidance, see the [OPI Staff Guide](../../../../how-we-work/handbook/index.md).
-
-See the [CitiStat Portfolio](index.md) for related briefs and the [follow-up memo outline](../templates.md#template-3-follow-up-memo) for recording commitments.
+[All Stat briefs](index.md) · [Preparing for a Stat](../index.md#new-to-citistat-start-here) · [Follow-up memo](../templates.md#template-3-follow-up-memo)

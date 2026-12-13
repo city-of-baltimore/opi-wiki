@@ -1,10 +1,6 @@
 # On Innovation and Civic Design
 
-**Reading note.** See [the Innovation Lab](../../what-we-do/services/innovation-lab.md) for current examples and how to bring the team a question.
-
----
-
-{{ page_header(summary="What it means to bring innovation discipline and civic design into city hall.") }}
+{{ page_header(summary="What does it mean to bring innovation and civic design into City Hall?") }}
 
 **Innovation Is Practice, Not Theater.**
 

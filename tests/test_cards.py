@@ -48,10 +48,10 @@ def test_define_env_registers_card_grid_macro() -> None:
 
     assert 'class="opi-card-grid"' in str(rendered)
     for title in (
-        "Explore 311 requests",
+        "Meet OPI",
+        "How work moves through OPI",
         "Ask OPI for help",
         "Prepare for CitiStat",
-        "Test a change to a service",
     ):
         assert title in str(rendered)
 

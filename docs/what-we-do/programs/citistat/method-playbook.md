@@ -2,7 +2,7 @@
 
 {{ page_header(summary="How to prepare a Stat with an agency, use the meeting to make a decision and follow up on the result.", category="CITISTAT · METHOD PLAYBOOK") }}
 
-Start with a question someone at the meeting can answer. For example, if Public Works crews wait for inspections at buildings the City already knows are vacant, which requests could go directly to a crew? The [housing example](index.md) shows why the date a work order goes out tells only part of the story.
+Start with the service, the decision needed, and the person who can make it. The [Performance team](../../../about-us/our-teams/performance/index.md) leads the review. Agencies retain authority over their operations.
 
 ## On this page
 
@@ -17,7 +17,7 @@ Start with a question someone at the meeting can answer. For example, if Public 
 ## Five things every Stat must have
 
 1. A specific problem and a reason it matters to people using the service.
-2. Someone who can make the decision or take it to the right official.
+2. A decision maker in the room. If nobody with authority can attend, arrange for an authorized designee or reschedule the decision.
 3. Evidence the agency and analyst have checked, with dates and limitations.
 4. A short memo that gives participants time to prepare.
 5. A way to check each commitment, including a responsible person, a date and evidence of completion.
@@ -32,7 +32,7 @@ Ask direct questions about missed commitments. If a memo says a property was sec
 
 ### The four tenets of Stat
 
-The [four tenets](strategic-framework.md#the-four-tenets-of-stat) guide the discussion. Share timely and accurate information, move resources quickly where needed, test whether the approach works and return to check the result. The [2025 CitiStat Annual Report, page 4](https://www.baltimorecity.gov/media/document/citistat-annual-report-20250pdf#page=6) describes how Baltimore used these principles.
+The [four tenets](strategic-framework.md#the-four-tenets-of-stat) guide the discussion. Share timely and accurate information, move resources quickly where needed, test whether the approach works and return to check the result.
 
 ## Roles and decision rights
 
@@ -44,7 +44,7 @@ OPI’s Executive Director serves as CitiStat Director and is accountable for th
 | Agency data-driven officer | Coordinates the agency’s own reviews, evidence and responses to prior commitments. |
 | OPI analyst | Agrees on the question with the agency, checks the data, prepares the meeting materials and follows up. |
 | CitiStat inspector | Plans field visits with agency staff and reports what was observed, where and when. |
-| CitiStat Program Manager | Coordinates preparation and reviews the analysis and materials with the lead. |
+| CitiStat Program Manager | Coordinates preparation and independently checks the analysis and meeting materials. |
 | Deputy Chief Performance Officer | Guides the agenda, checks decisions that need attention and helps resolve delays. |
 | Mayor’s Office leadership | Helps set priorities and identifies decisions that need executive attention. |
 | Session chair | Resolves questions within the chair’s authority and identifies who can decide the others. A City Administrator or Deputy Mayor may chair a session. |
@@ -61,7 +61,7 @@ The [templates](templates.md#stat-artifact-templates) call these the pre-meeting
 
 ### Planning the work
 
-The [2025 report, page 4](https://www.baltimorecity.gov/media/document/citistat-annual-report-20250pdf#page=6) describes that year’s meeting process. For example, staff shared a proposed focus with the City Administrator’s Office and the Deputy Mayor eight business days before a meeting. The steps below show how to plan around a meeting date. Use the dates and recipients agreed for your review.
+Work back from the meeting date. Confirm internal deadlines, participants, and recipients with the meeting lead.
 
 | When | What to do |
 | --- | --- |

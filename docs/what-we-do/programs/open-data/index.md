@@ -4,9 +4,9 @@ Find City datasets in the [Open Baltimore Data Catalog](https://data.baltimoreci
 
 ## Check the file before using it
 
-For example, the Department of Public Works publishes [surface water quality results for fiscal years 2017 through 2026](https://data.baltimorecity.gov/datasets/ef190c23e84d48369cb4d655546230f5/about). The online preview shows only 2,000 records. Download the file to see the full series. Before comparing sites, check for gaps in the sampling dates and read the notes about factors such as rainfall.
+Check what each row represents, the period covered, and the update schedule. Look for missing fields and changes in definitions. If you use the file in your own work, save the dataset link, the date you downloaded it, and the filters you applied.
 
-**Found an error?** Use the feedback link on the dataset’s page. Include the field, date and discrepancy you noticed. In the water quality example, the **feedback form** link in the summary opens a form for that dataset. For general questions or requests for new data, choose **Contact Us** on [Open Baltimore](https://data.baltimorecity.gov/).
+**Found an error?** Use the contact or feedback option on the dataset’s page. Identify the field, date, and discrepancy. Leave personal or restricted details out of public comments.
 
 ## What the City can publish
 
@@ -25,3 +25,16 @@ Under [§ 9-7](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/9-7
 The open data coordinator manages the agency’s participation in this program. A principal agency’s data-driven officer manages its [CitiStat](../citistat/index.md) process under [§ 61-5](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/61-5).
 
 By June 30 each year, the Chief Data Officer must report to the Mayor and City Council on progress, agency compliance, published datasets and the timeline for planned releases. See [§ 9-9](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/9-9).
+
+## What agencies do
+
+- Identify who knows the source records and which datasets the agency maintains.
+- Work with the open data coordinator to identify priorities for publication and any limits on release.
+- Document the fields, definitions, coverage, update schedule, and known gaps.
+- Check releases for accuracy and unintended disclosure. Tell users when a correction changes how they should read the data.
+
+## Limits of the catalog
+
+A public dataset may cover fewer years, fields, or locations than the agency’s operational records. Review the description and contact the publisher before treating a missing entry as evidence that an event never happened.
+
+See the [Data Governance Framework](../../../about-us/our-teams/data-and-analytics/data-governance-framework.md) for questions about access and reuse.

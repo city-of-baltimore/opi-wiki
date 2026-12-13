@@ -1,21 +1,21 @@
 # Capital Stat
 
-{{ page_header(summary="A project has funding, but crews are still waiting. What would let work begin?") }}
+Capital Stat follows major City investments from planning and funding through construction or implementation. It covers infrastructure, public facilities, public spaces, and technology projects. Staff use it to identify decisions that affect project cost, timing, or readiness.
 
-Capital Stat looks at the time between planning a public investment and putting it to use. A recreation center renovation, for example, may need a contract, a permit and utility work before construction can start.
+**Agencies and partners**<br>
+Agencies responsible for capital projects, with planning, budget, procurement, and legal staff.
 
-Start with the next milestone at risk. Ask the agency responsible for the project to distinguish money budgeted, funds available, approvals received and work underway.
+## Project readiness and risk
 
-## What to check
+Compare planned milestones with funding, contract, and permit status. Identify which neighborhoods depend on the project and what a delay means for them.
 
-Bring the planned and actual dates, the cost of a delay and the sequence of decisions still needed. Show which neighborhoods are affected and what people will be able to use once the work is complete.
+## Core management questions
 
-## What to decide and bring back
+- Which projects are at risk of missing a milestone?
+- What funding, contracting, permitting, or utility decisions could change the schedule?
 
-If one permit is holding up the work, identify the reviewing office and what it still needs. If costs have risen, take the options to the person who can decide on scope or funding. At the next review, check the start date against the work record and keep the public opening date separate.
+## Related work
 
-## Read alongside
+[Finance Stat](finance-stat.md) covers purchasing and financial processes across the City. Capital Stat follows the effect of those processes on a project.
 
-For a delay in purchasing or payment, see [Finance Stat](finance-stat.md).
-
-See the [CitiStat Portfolio](index.md) for related briefs and the [follow-up memo outline](../templates.md#template-3-follow-up-memo) for recording commitments.
+[All Stat briefs](index.md) · [Preparing for a Stat](../index.md#new-to-citistat-start-here) · [Follow-up memo](../templates.md#template-3-follow-up-memo)

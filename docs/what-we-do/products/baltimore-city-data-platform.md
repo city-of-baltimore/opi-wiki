@@ -1,22 +1,36 @@
 # Baltimore City Data Platform
 
-{{ page_header(summary="How City teams prepare records for analysis, public datasets and tools.", category="OPI · PRODUCT") }}
+The Baltimore City Data Platform gives City teams a common place to prepare and share data. The [Data Governance & Analytics team](../../about-us/our-teams/data-and-analytics/index.md) builds and operates it with input from the agencies that maintain the source records.
 
-The Baltimore City Data Platform gives agencies and [Data Governance & Analytics](../../about-us/our-teams/data-and-analytics/index.md) a shared place to prepare data for reuse. The agency explains how it collected the records. OPI helps check the data and document what other people need to know to use it.
+## What it is
 
-## From a water sample to a public dataset
+The platform brings approved data from City systems together so agencies can reuse it in reports, dashboards, applications, and open datasets. A shared definition lets two teams use the same measure without rebuilding the calculation independently.
 
-The Department of Public Works publishes [surface water quality results for fiscal years 2017 through 2026](https://data.baltimorecity.gov/datasets/ef190c23e84d48369cb4d655546230f5/about). Imagine comparing two sampling sites over time. Here is how a team could prepare those records on the platform.
+## How it works
 
-| Stage | What to check |
+Data moves through the platform in governed stages:
+
+| Stage | What happens |
 | --- | --- |
-| Receive | Confirm which sites and dates Public Works expected to send. A file can arrive on time and still be missing a month of samples. |
-| Store | Keep the source and collection dates with the records. Check who may use them and how long to keep them. |
-| Prepare and govern | Match site names, check units and distinguish an uncollected sample from a measured zero. Ask the agency about gaps before calculating a trend. |
-| Share | Review the fields for public release and explain limits on comparisons. For instance, rainfall can affect readings. |
+| Receive | Approved source data enters through managed, repeatable processes. |
+| Store | Data is retained according to its purpose, sensitivity, and records requirements. |
+| Prepare and govern | Data is standardized, tested, documented, and organized around shared definitions. |
+| Share | Approved data products support dashboards, open data, applications, and analysis. |
 
-## Before reusing the data
+The platform uses controlled access, documented changes, data-quality checks,
+and catalog and lineage records. Those safeguards help teams understand where
+data came from, how it changed, and whether it is appropriate for a given use.
 
-Permission to analyze agency records internally leaves a separate question about which details the City can publish. See [Data Governance](../programs/data-governance/index.md) for reviewing a new use and [Open Data](../programs/open-data/index.md) for publication requirements.
+## Governance built in
 
-For the water quality example, download the full file before comparing years. The dataset description warns that the online preview shows only 2,000 records.
+Data is classified and handled according to governance requirements. Published
+datasets and metrics must have a responsible owner, clear definitions,
+documented quality, and appropriate access controls. Personal and sensitive
+data is limited and protected. The governing principles are in the
+[Data Governance Framework](../../about-us/our-teams/data-and-analytics/data-governance-framework.md).
+
+## Read alongside
+
+- [Data Governance & Analytics](../../about-us/our-teams/data-and-analytics/index.md) explains who prepares data and who can correct a source record.
+- [Baltimore Intelligence Center](baltimore-intelligence-center/index.md) describes how analytical tools can use data the platform has already prepared.
+- [Open Data](../programs/open-data/index.md) explains the additional review for public release.

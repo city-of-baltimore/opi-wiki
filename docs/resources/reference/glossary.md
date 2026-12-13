@@ -88,7 +88,7 @@ An agency might ask which team runs CitiStat, which service to request or which 
 
 **Frame review.** A [discussion before a Stat](../../what-we-do/programs/citistat/templates.md#frame-review-agenda) to check the question, the evidence and who needs to be there.
 
-**Front door.** Informal language for [how an agency can ask OPI for help](../../what-we-do/how-to-engage-opi.md).
+**Front door.** An entry point for requesting help. An agency can [contact OPI](../../what-we-do/how-to-engage-opi.md) before it knows which team can help.
 
 ### H
 
@@ -116,7 +116,7 @@ An agency might ask which team runs CitiStat, which service to request or which 
 
 ### N
 
-**North star.** In earlier OPI writing, the [longer-term result](../../about-us/mission-vision-identity.md) that guides choices about how to improve a service.
+**North star.** “Respond when necessary. Build so we do not have to respond again.” OPI’s shorthand for choosing systemic, durable fixes over one-off responses.
 
 ### O
 

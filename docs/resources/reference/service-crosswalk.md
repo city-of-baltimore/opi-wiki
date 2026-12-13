@@ -11,6 +11,15 @@
 | [Innovation Lab](../../what-we-do/services/innovation-lab.md) | The Lab investigates a problem and tests a change with users. | The agency decides whether to adopt the change. Support needs an agreed owner. | Observe whether people can complete the task and how staff handle exceptions. |
 | [OPI Administration and Operations](../../what-we-do/services/admin-ops.md) | The Chief of Staff leads the office’s administrative work. | The authorized City officials make staffing, purchasing and other approvals. | Check whether the needed resource is available when the work starts. |
 
+## Goals and outcomes
+
+| Service | Goal | What to look for |
+| --- | --- | --- |
+| CitiStat and Performance Management | Improve performance and follow-through. | Agencies can show what changed after a review and what still needs action. |
+| Citywide Data and Analytics | Make data dependable and usable across agencies. | Staff can reproduce a measure, identify its source, and explain its limits. |
+| Innovation Lab | Improve how people use and deliver a service. | Residents or staff can complete the task more easily and the agency can sustain the change. |
+| OPI Administration and Operations | Give OPI the support to meet its commitments. | Staff can get approvals, find records, and respond to partners on time. |
+
 ## Where to check a legal requirement
 
 Baltimore City Code, Article 1, sets out the duties of the

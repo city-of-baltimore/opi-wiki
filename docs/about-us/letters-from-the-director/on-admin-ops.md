@@ -1,10 +1,6 @@
 # On AdminOps
 
-**Reading note.** For the work behind hiring and purchasing, see [OPI Administration and Operations](../../what-we-do/services/admin-ops.md).
-
----
-
-{{ page_header(summary="Why an office's operations and administration matter as much as its strategy.") }}
+{{ page_header(summary="Why an office’s operations and administration matter as much as its strategy.") }}
 
 **The Quiet Work That Makes Public Service Possible**
 

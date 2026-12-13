@@ -8,16 +8,13 @@ A useful first conversation starts with a case that staff can walk through.
 
 ## When to use a Tiger Team
 
-Consider a Tiger Team when a priority problem keeps happening, the cause is
-unclear and a change needs testing in real working conditions. The people who
-do the work need time to take part.
+Check five conditions before proposing a Tiger Team.
 
-In Baltimore’s [parking enforcement project](https://www.linkedin.com/pulse/opi-july-mayors-office-of-performance-and-i-6yzhe),
-officers helped shape how assignments and nearby requests appeared in an app.
-Transportation, Baltimore City Information Technology and OPI worked together.
-Two pilots gave the team a chance to test changes in the field.
-To judge the benefit to residents, you’d also want to know whether officers
-reached the right places and resolved the reported problems.
+1. Residents or staff can describe a specific service problem and who it affects.
+2. A sponsor has the authority to approve a pilot and resolve barriers.
+3. The work requires investigation, field observation, redesign, or testing.
+4. The team can agree on a defined scope, the time available, and evidence it can gather during that period.
+5. An agency owner can keep the improvement working after the Lab steps back.
 
 ### When not to use a Tiger Team
 
@@ -38,31 +35,29 @@ Keep the agreement short. Name the decision the test should inform, what’s
 outside its scope, the resources available and the dates for review and a
 planned end. Set those dates for the problem at hand.
 
-## A field test on one route
+## The method
 
-Imagine a dispatcher adds a missed stop after a truck leaves the yard.
-The driver never returns to the block. Would a change to the route list help?
+A Tiger Team can return to an earlier phase when it learns something that changes the problem or the proposed solution.
 
-### Observe the work
+### 1. Aim
 
-Watch the dispatcher add the stop and ask the driver to find it. Compare the
-time the update was sent with the time it reached the truck. Ask what happens
-when it arrives too late. A better list won’t help if no crew is available
-to return.
+Define the service, the people affected, and what the team wants to improve. Agree on a starting measure and who can authorize a change.
 
-### Try a change
+### 2. Design
 
-With the agency’s agreement, test a way for the driver to acknowledge a
-new stop on one route. Decide in advance how dispatch will handle a missing
-reply. Check how many stops crews actually reached and whether other pickups
-fell behind. Ask the driver what the extra step cost in time.
+Observe the work with residents and staff. Map what happens from the first request through completion. Compare the experience with the written procedure. Develop alternatives with the people who use the service.
 
-### Decide what to keep
+### 3. Activate
 
-Compare similar routes or collection days. If crews see the change sooner
-but can’t return, the agency may need to change how it assigns late stops.
-The team can revise the test, stop it or recommend wider use. Record what
-happened, including cases the team couldn’t verify.
+Try a prototype before committing to a wider change. Decide what to observe, how to gather feedback, and when to continue, adjust, or stop the pilot. Review results with agency staff.
+
+### 4. Sustain
+
+Agree on who will run the service, train staff, maintain tools, and monitor results. Record unfinished work, any support still needed from OPI, and the next decision.
+
+## Standard outputs
+
+A team can use a current and proposed process map, an assessment of staffing, contracts and equipment, and a review of the data and technology the service requires. Choose the materials that help the agency make and sustain a decision.
 
 ## Roles on a Tiger Team
 
@@ -73,6 +68,10 @@ happened, including cases the team couldn’t verify.
 | Lab lead | Organize the research and test, bring in the right specialists and explain what the evidence supports. |
 | Residents and frontline employees | Show how the process works in practice and help assess proposed changes. |
 | Data and performance staff | Check the baseline with the agency and help test whether improvements last. |
+
+## Cadence and routines
+
+Agree on working sessions, sponsor check-ins, and a date to review evidence with the agency. Use working sessions to compare field observations, plan the next test, and assign tasks. Bring the sponsor decisions that require authority or resources. Keep a clear record of what changed between reviews.
 
 ## Standard artifacts
 
@@ -87,6 +86,24 @@ outstanding work and decisions in the closing note. If support is missing,
 raise that with the sponsor while the current owner is still in place.
 [Responsibility changes when the receiving lead accepts the work](../../how-we-work/how-work-moves-through-opi.md#accepting-a-handoff).
 
+## Common failure modes
+
+- The sponsor cannot make the decision the pilot needs. Resolve that question before committing staff.
+- The scope grows beyond the time available. Return to the service problem the team agreed to test.
+- The team has a recommendation but no evidence from users. Try the change with staff or residents and record what happens.
+- A pilot works only while the project team is present. Check training, support, and ownership with the receiving agency.
+
+## Examples of the work
+
+In the first half of 2026, the City identified six areas for Tiger Team work. These examples illustrate the range of services involved.
+
+| Agency | Focus areas |
+| --- | --- |
+| Transportation | Parking enforcement and traffic calming |
+| Public Works | Street sweeping and zero waste |
+| Housing and Community Development | Code enforcement |
+| Recreation and Parks | Forestry backlog |
+
 ## Where to learn more
 
 The Johns Hopkins Bloomberg Center for Public Innovation publishes the
@@ -94,11 +111,3 @@ The Johns Hopkins Bloomberg Center for Public Innovation publishes the
 Use the Interview Guide in Phase 2 to prepare a conversation with staff.
 Phase 3 includes Prototype Planning and a Data and Feedback Plan.
 For a digital tool, see [how to plan a product test](../../about-us/our-teams/innovation-lab/digital-product-methodology.md#test-and-pilot).
-
-### Six focus areas in the first half of 2026
-
-OPI’s 2026 City Services Tiger Teams briefing identified parking enforcement
-and traffic calming with Transportation, street sweeping and zero waste with
-Public Works, code enforcement with Housing and Community Development, and
-the forestry backlog with Recreation and Parks. The [2025 CitiStat Annual Report](https://www.baltimorecity.gov/media/document/citistat-annual-report-20250pdf#page=25)
-describes the January 2026 start of the transportation work on printed page 23.

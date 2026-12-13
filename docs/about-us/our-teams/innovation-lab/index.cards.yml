@@ -1,11 +1,11 @@
 - meta: Team
   title: "About the Innovation Lab"
-  body: "See how agency staff, researchers, designers and developers can test an inspection list together."
+  body: "How the Lab works with residents, agency staff, designers, researchers, and developers."
   href: about-innovation-lab/
   link_label: Explore the team’s work
 - meta: Methodology
   title: "Digital Product Methodology"
-  body: "Follow a permit correction from the first sketch through a pilot, a release decision and support after launch."
+  body: "How the team designs and builds a product, tests it with users, and plans for support."
   href: digital-product-methodology/
   link_label: Plan a product test
 - meta: Product

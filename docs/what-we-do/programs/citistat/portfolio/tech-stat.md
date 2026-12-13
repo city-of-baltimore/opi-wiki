@@ -1,21 +1,21 @@
 # Tech Stat
 
-{{ page_header(summary="After a system comes back online, can staff finish the cases that were waiting?") }}
+Tech Stat covers the technology that City employees and agencies use to deliver services. It examines the reliability of shared systems, how agencies receive support, the progress of technology projects, and how technology decisions are coordinated.
 
-Baltimore City Information Technology (BCIT) and agency technology leads can compare system performance with the tasks staff and residents need to complete. A restored connection may leave agencies with work to recover.
+**Agencies and partners**<br>
+Baltimore City Information Technology and technology leads in operating agencies.
 
-The [2025 BCIT Stat account, page 9](https://www.baltimorecity.gov/media/document/citistat-annual-report-20250pdf#page=11) describes a review of City technology projects, staffing and purchasing. A service interruption illustrates how to examine the effect on agency operations.
+## Shared systems and agency support
 
-## What to check
+Review service desk performance and system reliability alongside the progress of major technology projects. Identify decisions that require several departments.
 
-Compare the time the system became available with the time users could complete the affected task. Count unfinished cases, failed retries and support requests. Keep sensitive incident details in the appropriate City systems.
+## Core management questions
 
-## What to decide and bring back
+- Which service issues recur across departments?
+- Where do technology projects need a decision about scope, resources, or responsibilities?
 
-Identify who can restore access, who can recover waiting work and who will tell people what to do next. After a change, ask the agency to confirm that staff can finish their tasks and report how long it took to clear the backlog.
+## Related work
 
-## Read alongside
+[Capital Stat](capital-stat.md) also covers technology investments that are part of the City’s capital program.
 
-For an issue with how 311 requests reach an agency, see [311 Stat](311-stat.md).
-
-See the [CitiStat Portfolio](index.md) for related briefs and the [follow-up memo outline](../templates.md#template-3-follow-up-memo) for recording commitments.
+[All Stat briefs](index.md) · [Preparing for a Stat](../index.md#new-to-citistat-start-here) · [Follow-up memo](../templates.md#template-3-follow-up-memo)

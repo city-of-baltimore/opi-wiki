@@ -1,15 +1,17 @@
-# Our teams
+# Our Teams
 
-OPI has four teams. Here’s who can help answer a question about the work. If you want to ask OPI for help with a particular problem, start with the [service directory](../../what-we-do/services/index.md).
+Four teams make up OPI. Together they run [our services](../../what-we-do/services/index.md), lead programs, and build products for the City.
 
-## Who can help?
+## Pages in this section
 
 {{ card_grid_from("about-us/our-teams/index.cards.yml") }}
 
+## How to read the team pages
+
+Each team describes its work, what it owns, and how it works with other teams and agencies. Use [Team and Roles](team-and-roles.md) for role descriptions and [Org Structure](../../how-we-work/organization/org-structure.md) for reporting relationships.
+
 ## How teams work together
 
-Imagine a resident has called twice about a repair that City records show as complete. Data Governance & Analytics can help the agency trace each call to the work order. Performance can bring the crews together to agree on the next action and a date to check it. If the same thing keeps happening, the Innovation Lab can test a change with the people taking calls and doing repairs. The Director’s Office can resolve competing demands on OPI staff time.
+An agency can raise a service problem during CitiStat or [contact OPI directly](../../what-we-do/how-to-engage-opi.md). Performance can help coordinate a decision across departments. Data Governance & Analytics can help agencies check a measure with the people who keep the records. The Innovation Lab works with staff and residents to design and test improvements. The Director’s Office sets priorities and makes sure OPI can support the work.
 
-The agency still runs the service. See [how work moves through OPI](../../how-we-work/how-work-moves-through-opi.md) for help deciding when to involve another team.
-
-Use [Team and Roles](team-and-roles.md) to look up a role or the [organization chart](../../how-we-work/organization/org-structure.md) to see reporting relationships.
+See [How Work Moves Through OPI](../../how-we-work/how-work-moves-through-opi.md) for decisions and handoffs.

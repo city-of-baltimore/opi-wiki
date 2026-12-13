@@ -1,21 +1,21 @@
 # Housing Stat
 
-{{ page_header(summary="For buildings already known to be vacant, where did crews lose time?") }}
+Housing Stat examines how Baltimore addresses vacant properties, enforces housing codes, licenses rental housing, and connects residents with repairs. Reviews can follow a property through inspection, enforcement, in rem foreclosure, and disposition, or examine how people reach home repair programs.
 
-Baltimore’s [2025 housing review, pages 20–21](https://www.baltimorecity.gov/media/document/citistat-annual-report-20250pdf#page=22) considered sending work directly to Public Works when a 311 cleaning and boarding request concerned a building with a Vacant Building Notice. At the time, the City waited for an inspection before assigning the work.
+**Agencies and partners**<br>
+Department of Housing and Community Development.
 
-The report describes a proposal. Before comparing results, check whether the process changed, when and for which buildings.
+## Property conditions and resident access
 
-## What to check
+Track where vacant property, inspection, and rental licensing cases wait. Look separately at how residents enter the home repair process and receive assistance.
 
-Identify properties with a notice in effect on the day of the call. Compare dates for the request, issuance of the work order, assignment to a crew and completion of boarding. Count buildings still waiting, too. A visit can establish conditions today. It takes a dated work record to establish when the building was secured.
+## Core management questions
 
-## What to decide and bring back
+- Where are inspections, licensing, or vacant property cases waiting for action?
+- How easily can residents reach repair assistance through [LIGHT](https://www.baltimorecity.gov/dhcd/resources-for-homeowners)?
 
-If assignments still wait for inspections, ask Housing and Public Works which cases could proceed directly. If assignments arrived earlier but boarding took just as long, bring in the crew schedulers. Agree when to compare the next group of cases.
+## Related work
 
-## Read alongside
+[Permit Stat](permit-stat.md) follows applications across reviewing agencies. Housing Stat focuses on property conditions and housing programs.
 
-Other housing questions include rental licensing, code enforcement, foreclosure proceedings, rehabilitation and access to home repairs. See [the CitiStat example](../index.md) for how to prepare a review.
-
-See the [CitiStat Portfolio](index.md) for related briefs and the [follow-up memo outline](../templates.md#template-3-follow-up-memo) for recording commitments.
+[All Stat briefs](index.md) · [Preparing for a Stat](../index.md#new-to-citistat-start-here) · [Follow-up memo](../templates.md#template-3-follow-up-memo)

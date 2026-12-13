@@ -1,34 +1,28 @@
 # CitiStat and Performance Management
 
-{{ page_header(summary="When a service falls behind, OPI helps agencies find out why, decide who can act and check what changed for residents.", category="OPI · SERVICE") }}
-
-Suppose a street stays closed after a utility repair. The paving crew needs to know when the site is ready. The repair crew marked its work complete on Friday. Did anyone tell the paving crew?
+The [Performance team](../../about-us/our-teams/performance/index.md) helps agencies set priorities, measure results, and follow through on decisions about City services.
 
 ## What this service does
 
-The [Performance team](../../about-us/our-teams/performance/about-performance.md) helps agencies coordinate work like this when they know the steps. In this example, the crews could agree on who sends the notice, who confirms receipt and when to check that the street reopened. Each agency decides how to run its part of the work.
-
-For recurring problems, Performance helps agencies set goals in their annual plans, choose measures and run their own reviews. [CitiStat](../programs/citistat/index.md) brings agency leaders together with OPI to examine results, make decisions and follow up on commitments.
-
-Performance also monitors the Mayor’s Action Plan. In a **stocktake**, the people responsible for a strategy compare progress with the plan and identify decisions that need attention. If a crew already agreed to act at CitiStat, bring that commitment and its review date to the stocktake.
+OPI works with agencies on performance plans and internal reviews. It runs [CitiStat](../programs/citistat/index.md), coordinates commitments across departments, and monitors the Mayor’s Action Plan. In a **stocktake**, the people responsible for a City strategy review progress together and identify decisions that need leadership attention.
 
 ## Ask for help with a decision
 
-[Contact OPI](../how-to-engage-opi.md) with the service affected, the decision you need and any action someone has already agreed to take. Explain who is waiting and when a delay would matter.
-
-If agency records disagree, [Citywide Data and Analytics](citywide-data-and-analytics.md) can help trace the difference. If crews keep missing the handoff even after they agree on the steps, the [Innovation Lab](innovation-lab.md) can help investigate and test a different approach. The current owner keeps the commitment and review date until someone accepts the work.
+[Contact OPI](../how-to-engage-opi.md) with the service affected, what has already been tried, and the decision you need. If the next step depends on another department, explain what each office has agreed to do and where the work is waiting.
 
 ## The goal
 
-Give agency managers enough information to act while there’s still time to prevent the next delay.
+Help agency and City leaders see where services are falling short and make informed decisions about what to change.
 
 ## What this means for people
 
-A resident wants to know when they can use their street again. A repair date alone leaves that question open. Ask the agency when paving finished and when the street reopened.
+An agency can explain what happened, who is working on it, and when it will check progress. Residents can follow the measures agencies publish through the [Performance Portal](../products/baltimore-city-performance-portal.md).
 
 ## Priority outcomes
 
-Look for fewer jobs waiting between crews and less time before streets reopen. Compare similar jobs over time and across neighborhoods. If the citywide average improves, check where people still wait longest.
+- Agency plans connect service goals to measurable results.
+- Leaders can identify and address delays between agencies.
+- Teams check what changed after a decision and act when a problem persists.
 
 ## Mandate
 

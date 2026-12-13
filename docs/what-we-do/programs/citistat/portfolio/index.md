@@ -1,8 +1,12 @@
 # CitiStat Portfolio
 
-Choose a brief by the question you have. [Solid Waste Stat](solid-waste-stat.md) covers collection routes, while [Clean Stat](clean-stat.md) looks at places where dumping returns even after a cleanup.
+Baltimore uses CitiStat to review both individual agencies and issues that involve several agencies. This guide describes 19 Stat topics, the work each covers, agencies and partners with a role in that work, and questions staff can use to prepare.
 
-These 19 briefs cover agency work and topics that cross agencies. Each one suggests a decision, evidence to bring and a way to check what happened. For a record of meetings held in 2025, see [Appendix A of the CitiStat Annual Report, page 43](https://www.baltimorecity.gov/media/document/citistat-annual-report-20250pdf#page=45). Confirm the date, chair and participants for your next review with the person organizing it.
+## What the portfolio is for
+
+Use the briefs to find the right subject for a review. For example, [Solid Waste Stat](solid-waste-stat.md) covers collection routes and sanitation operations. [Clean Stat](clean-stat.md) covers persistent neighborhood conditions that can require several departments to act together.
+
+An **agency Stat** focuses on a department’s services. A **thematic Stat** follows an issue across agencies. Either can use a [place-based review](../strategic-framework.md#the-place-based-model) to examine conditions in a defined area.
 
 <span id="master-stat-portfolio"></span>
 
@@ -10,23 +14,27 @@ These 19 briefs cover agency work and topics that cross agencies. Each one sugge
 
 {{ card_grid_from("what-we-do/programs/citistat/portfolio/index.cards.yml") }}
 
-## What the portfolio is for
-
-A resident can use a brief to understand what the City might check. Agency staff can use it to prepare for a decision. For example, a family waiting for a recreation program may want to know whether another session would open up places. The agency can bring registrations, attendance and any waiting list to the review.
-
 ## Governance
 
 OPI’s Executive Director serves as CitiStat Director. The Performance team operates the program with support from all OPI teams. Agencies make operating decisions and carry out their commitments. A meeting sponsor, the person leading the discussion and the person responsible for the work may be different people. See [roles and decision rights](../method-playbook.md#roles-and-decision-rights).
 
 ## Planning a review
 
-For the topic you choose, identify which agencies can act, which official can resolve a barrier and who will coordinate preparation. Agree on a measure, its source and what record, map or report will help the group decide. Confirm who will check progress afterward.
+Confirm the date and participants with the organizer. The briefs describe subject areas. Meeting arrangements and specific assignments can change.
+
+| What to confirm | Why it matters |
+| --- | --- |
+| Chair or authorizer | Who can make the decision or raise it with the right official? |
+| Agency lead and partners | Who runs the service and will carry out the work? |
+| OPI lead | Who coordinates the analysis, meeting materials, and follow-up? |
+| Evidence | Which records, measures, maps, or other data products support the decision? What are their limits? |
+| Previous commitments | What was due, what changed, and what still needs action? |
 
 ### What to prepare { #standard-artifact-suite }
 
 The [pre-meeting memo](../templates.md#template-1-pre-meeting-memo) and [slides](../templates.md#template-2-stat-deck) help participants prepare. The [follow-up memo](../templates.md#template-3-follow-up-memo) records the decision, commitments and requests. Use the [tracker](../templates.md#template-4-follow-up-tracker) to follow the work between meetings.
 
-## Admission and continuation criteria
+## When to revisit an issue { #admission-and-continuation-criteria }
 
 Check what needs another discussion. The [Method Playbook](../method-playbook.md#issue-selection-and-continuation) explains how to revisit a topic while preserving the [required principal-agency reviews](../strategic-framework.md#the-legal-mandate).
 

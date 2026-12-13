@@ -1,34 +1,34 @@
 # Citywide Data and Analytics
 
-{{ page_header(summary="One report counts closed 311 requests. Another counts completed repairs. Can you use either one to say how many potholes crews fixed?", category="OPI · SERVICE") }}
-
-Three neighbors might report the same pothole. A crew might fix it once. To count repairs, look for the crew’s record of completed work and check how it connects to each request. Check whether the report counts referrals as closed requests.
+The [Data Governance & Analytics team](../../about-us/our-teams/data-and-analytics/index.md) helps City agencies turn the information they collect into reliable measures, shared datasets, maps, and analysis.
 
 ## What this service does
 
-[Data Governance & Analytics](../../about-us/our-teams/data-and-analytics/about-data-analytics.md) helps City staff find the records they need, check what they mean and use them in reports, maps and digital services. It also helps assess whether data suit a proposed use of artificial intelligence. The team maintains shared datasets on the [Baltimore City Data Platform](../products/baltimore-city-data-platform.md) and runs [Open Baltimore](https://data.baltimorecity.gov/), the City’s public data portal.
+The team works with agencies on data quality, definitions, reporting, and appropriate access. It builds reusable data on the [Baltimore City Data Platform](../products/baltimore-city-data-platform.md), supports public releases through [Open Baltimore](https://data.baltimorecity.gov/), and helps staff assess whether information is suitable for a proposed use.
 
-Agency staff explain how they record the work and correct mistakes in their source records. OPI can trace how the records reach each report, check for duplicates or missing information and help explain a difference. [Performance](citywide-performance-management.md) works with the agency to decide which measure answers the service question.
+The agency explains how it records the work and corrects source records. OPI can trace how the data reach a report and help resolve differences.
 
 ## How to check two reports
 
-1. Compare the same area and time period. Check whether each date refers to the request, the repair or the update to the report.
-2. Ask how the agency handles duplicates, referrals and reopened cases. Follow a few examples through both reports with someone authorized to see them.
-3. Look for changes in the counting rules. If a report started excluding duplicates in July, mark that break before comparing June with July.
+1. Compare the definitions, time periods, and geographic areas.
+2. Check how each report treats duplicate entries, referrals, missing values, and corrections.
+3. Compare a few records with the source agency. Document what changed and how that affects the conclusion.
 
-[Ask OPI for help](../how-to-engage-opi.md) with the question you need to answer, links to the public reports and the dates that concern you. Leave personal details and restricted records out of the message.
+[Ask OPI for help](../how-to-engage-opi.md) with the question, links to any public reports, and the dates that concern you. Leave private records out of the message.
 
 ## The goal
 
-Make it possible for someone else to repeat the calculation and explain what the result tells us.
+Give people a common understanding of what City data mean and when they can use them.
 
 ## What this means for people
 
-To explore requests in your neighborhood, start with the [Baltimore 311 Explorer](../products/baltimore-311-explorer.md). Check the dates and the meaning of each status. To ask the City to fix a pothole, use [Baltimore 311](https://www.baltimorecity.gov/311services).
+Residents can see how the City measures a service. Agency staff can reuse a calculation and explain its limits to someone else.
 
 ## Priority outcomes
 
-City staff can reuse a dataset after the next update without rebuilding the calculation. A resident or reporter can find the source, see what the count leaves out and tell when a change in the records makes a comparison unreliable.
+- Shared measures have a clear definition, owner, and source.
+- Agencies can repeat an analysis and correct errors.
+- People can find published data and understand their limits.
 
 ## Mandate
 
