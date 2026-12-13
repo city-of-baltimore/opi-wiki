@@ -106,14 +106,14 @@ def _check_org_chart_state(page: Any, scheme: str, navigation: str) -> list[str]
           const count = (level) =>
             chart.querySelectorAll(`.opi-org-chart__node[data-org-level='${level}']`).length;
           const peers = [...chart.querySelectorAll(
-            ".opi-org-chart__reports--shared .opi-org-chart__node"
+            ".opi-org-chart__pair [data-org-level=manager]"
           )].filter(isVisible);
           const boxes = peers.map(node => node.getBoundingClientRect());
           const rem = parseFloat(getComputedStyle(document.documentElement).fontSize);
-          const axis = chart.clientWidth >= 29 * rem ? "top" : "left";
+          const axis = chart.clientWidth >= 17 * rem ? "top" : "left";
           return {
             chartVisible: isVisible(chart),
-            peersAligned: peers.length === 3 && boxes.every(box =>
+            peersAligned: peers.length === 2 && boxes.every(box =>
               Math.abs(box[axis] - boxes[0][axis]) < 1 &&
               Math.abs(box.width - boxes[0].width) < 1
             ),
@@ -141,7 +141,7 @@ def _check_org_chart_state(page: Any, scheme: str, navigation: str) -> list[str]
     if not result["chartVisible"]:
         issues.append(f"{label}: chart container had no visible dimensions.")
     if not result["peersAligned"]:
-        issues.append(f"{label}: the Deputy Chief Data Officer's direct reports were misaligned.")
+        issues.append(f"{label}: the Deputy Chief Data Officer's two managers were misaligned.")
     missing_chart = [name for name in ORG_CHART_NAMES if name not in result["chartNames"]]
     if missing_chart:
         issues.append(f"{label}: leadership names were not visible: {missing_chart}.")

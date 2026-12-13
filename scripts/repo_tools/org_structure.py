@@ -41,20 +41,32 @@ def _display_name(person: OrgPerson) -> str:
     return "(Vacant)" if person.is_vacant else person.name
 
 
-def _org_chart_node(person: OrgPerson, level: str, focus: str = "") -> str:
-    """Render a position once, with an optional description of its work."""
+def _supervisor_name(person: OrgPerson) -> str:
+    return escape(person.title if person.is_vacant else person.name)
+
+
+def _org_chart_node(
+    person: OrgPerson, level: str, supervisor: OrgPerson | None = None, focus: str = ""
+) -> str:
+    """Keep the supervisor with each position for readers who cannot see the lines."""
 
     scope = f'<span class="opi-org-chart__focus">{escape(focus)}</span>' if focus else ""
+    relation = (
+        '<span class="opi-org-chart__supervisor">'
+        f"Reporting to {_supervisor_name(supervisor)}</span>"
+        if supervisor
+        else ""
+    )
     return (
         f'<div class="opi-org-chart__node" data-org-level="{escape(level, quote=True)}">'
         f'<strong class="opi-org-chart__name">{escape(_display_name(person))}</strong>'
         f'<span class="opi-org-chart__title">{escape(person.title)}</span>'
-        f"{scope}</div>"
+        f"{scope}{relation}</div>"
     )
 
 
-def _reporting_groups(structure: OrgStructure) -> str:
-    """Use the directory's supervision rules, including reports from other teams."""
+def _reporting_tree(structure: OrgStructure) -> str:
+    """Lay out the four FY27 teams using the same relationships as the directory."""
 
     office, performance, data, lab = structure.portfolios
     reports: dict[OrgPerson, list[_Role]] = {}
@@ -62,51 +74,79 @@ def _reporting_groups(structure: OrgStructure) -> str:
         for role in _team_roles(structure, team):
             reports.setdefault(role.supervisor, []).append(role)
 
-    def group(supervisor: OrgPerson, layout: str = "list") -> str:
-        roles = reports.get(supervisor, [])
-        if not roles:
-            return ""
-        name = supervisor.title if supervisor.is_vacant else supervisor.name
-        lines = [
-            f'<div class="opi-org-chart__reports opi-org-chart__reports--{layout}">',
-            f'<div class="opi-org-chart__supervisor">Reporting to {escape(name)}</div>',
-            '<div class="opi-org-chart__people">',
-        ]
-        if supervisor is data.lead:
-            # Put the shared position between the two managers above their staff lists.
-            roles = sorted(
-                roles, key=lambda r: (r.person is lab.lead, r.person is not data.manager)
-            )
-        for role in roles:
-            focus = ""
-            if role.person is data.manager:
-                focus = data.label
-            elif role.person is lab.lead:
-                focus = lab.label
-            elif supervisor is data.lead and role.person.title == "Project Manager":
-                focus = "Product management for both teams"
-            lines.append(_org_chart_node(role.person, role.level, focus))
-        return "\n".join([*lines, "</div>", "</div>"])
+    def node(role: _Role, focus: str = "") -> str:
+        return _org_chart_node(role.person, role.level, role.supervisor, focus)
 
-    lines = [group(structure.executive_director, "executive")]
+    def label(supervisor: OrgPerson) -> str:
+        name = _supervisor_name(supervisor)
+        return f'<div class="opi-org-chart__label" aria-hidden="true">Reporting to {name}</div>'
+
+    def staff(supervisor: OrgPerson) -> str:
+        """A single rail connects siblings. Nested rails start at their own supervisor."""
+
+        if supervisor not in reports:
+            return ""
+        lines = ['<div class="opi-org-chart__staff">', label(supervisor)]
+        for role in reports[supervisor]:
+            lines.append('<div class="opi-org-chart__item">')
+            lines.append(node(role))
+            lines.append(staff(role.person))
+            lines.append("</div>")
+        return "\n".join([*lines, "</div>"])
+
+    def side(roles: list[_Role]) -> str:
+        """Show individual positions beside the line without implying another tier."""
+
+        lines = ['<div class="opi-org-chart__side">']
+        for role in roles:
+            shared = role.supervisor is data.lead and role.person.title == "Project Manager"
+            lines.append(node(role, "Product management for both teams" if shared else ""))
+        return "\n".join([*lines, "</div>"])
+
+    executive = structure.executive_director
+    direct = reports[executive]
+    lines = [
+        '<div class="opi-org-chart__city">',
+        _org_chart_node(structure.mayor, "mayor"),
+        _org_chart_node(structure.city_administrator, "city", structure.mayor),
+        "</div>",
+        _org_chart_node(executive, "executive", structure.city_administrator),
+        label(executive),
+        side([r for r in direct if r.person in office.executive_staff]),
+        '<div class="opi-org-chart__branches">',
+    ]
     for team in (office, performance, data):
-        shared = team is data
-        label = f"{data.label} and the {lab.label}" if shared else team.label
-        anchor = "data-and-innovation" if shared else team.key
+        lead = next(r for r in direct if r.person is team.lead)
+        anchor = "data-and-innovation" if team is data else team.key
         lines.extend(
             [
-                f'<section class="opi-org-chart__branch" id="{anchor}">',
-                f"<h3>{escape(label)}</h3>",
-                group(team.lead, "shared" if shared else "list"),
+                f'<section class="opi-org-chart__branch" id="{anchor}" data-team="{team.key}">',
+                node(lead, team.label if team is not data else ""),
             ]
         )
-        managers = [r.person for r in reports.get(team.lead, []) if r.person in reports]
-        if managers:
-            lines.append('<div class="opi-org-chart__staff">')
-            lines.extend(group(person) for person in managers)
+        if team is data:
+            # Product management serves both teams. The two managers share a row.
+            lines.append(label(team.lead))
+            deputy_reports = reports[team.lead]
+            managers = [
+                (role, lab if role.person is lab.lead else data)
+                for role in deputy_reports
+                if role.level == "manager"
+            ]
+            lines.append(side([r for r in deputy_reports if r.level != "manager"]))
+            lines.append('<div class="opi-org-chart__pair">')
+            for role, owner in managers:
+                lines.append(
+                    f'<div class="opi-org-chart__manager" data-team="{owner.key}">'
+                    f"{node(role, owner.label)}</div>"
+                )
+            for role, owner in managers:
+                lines.append(f'<div data-team="{owner.key}">{staff(role.person)}</div>')
             lines.append("</div>")
+        else:
+            lines.append(staff(team.lead))
         lines.append("</section>")
-    return "\n".join(lines)
+    return "\n".join([*lines, "</div>"])
 
 
 def render_org_structure(structure: OrgStructure, section: str) -> str:
@@ -115,16 +155,12 @@ def render_org_structure(structure: OrgStructure, section: str) -> str:
     if section == "leadership_chart":
         return "\n".join(
             [
-                '<figure class="opi-org-chart" aria-labelledby="opi-org-chart-caption">',
+                '<figure class="opi-org-chart" id="org-chart" '
+                'aria-labelledby="opi-org-chart-caption">',
                 '<figcaption id="opi-org-chart-caption" class="opi-org-chart__caption">',
                 "Mayor's Office of Performance and Innovation organizational structure",
                 "</figcaption>",
-                '<div class="opi-org-chart__leadership">',
-                _org_chart_node(structure.mayor, "mayor"),
-                _org_chart_node(structure.city_administrator, "city"),
-                _org_chart_node(structure.executive_director, "executive"),
-                "</div>",
-                _reporting_groups(structure),
+                _reporting_tree(structure),
                 "</figure>",
             ]
         )

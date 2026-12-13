@@ -139,6 +139,6 @@ def test_org_chart_reports_missing_names_and_hierarchy_drift() -> None:
 
     assert len(issues) == 4
     assert "no visible dimensions" in issues[0]
-    assert "direct reports were misaligned" in issues[1]
+    assert "two managers were misaligned" in issues[1]
     assert "leadership names were not visible" in issues[2]
     assert "hierarchy counts" in issues[3]

@@ -50,28 +50,35 @@ def test_leadership_chart_renders_the_full_org() -> None:
     assert "Gabriel Watson" in chart
     assert chart.index("Deputy Chief Data Officer") < chart.index("Gabriel Watson")
     # The chart names each supervisor in reading order, including on mobile.
-    groups = chart.split('class="opi-org-chart__supervisor">Reporting to ')[1:]
-    assigned = {group.split("<", 1)[0]: group for group in groups}
-    assert len(assigned) == len(groups)
-    executive = assigned["Dartanion Swift-Williams"]
-    for name in ("Roberto Herbruger", "Rakeim Young", "Danny Heller", "Dr. Nichole Stewart"):
-        assert name in executive
-    assert "Gabriel Watson" not in executive
-    assert "Audrey Randazzo" in assigned["Rakeim Young"]
-    assert "Roberto Herbruger" not in assigned["Rakeim Young"]
+    assigned: dict[str, list[str]] = {}
+    for node in chart.split('data-org-level="')[1:]:
+        if node.startswith('mayor"'):
+            continue
+        position = node.split("</div>", 1)[0]
+        name = position.split('class="opi-org-chart__name">')[1].split("<", 1)[0]
+        supervisor = position.split('class="opi-org-chart__supervisor">Reporting to ')[1].split(
+            "<", 1
+        )[0]
+        assigned.setdefault(supervisor, []).append(name)
+    assert assigned["Dartanion Swift-Williams"] == [
+        "Roberto Herbruger",
+        "Rakeim Young",
+        "Danny Heller",
+        "Dr. Nichole Stewart",
+    ]
+    assert assigned["Rakeim Young"] == ["Audrey Randazzo"]
     assert "Dr. Griffin Riddler" in assigned["Danny Heller"]
     assert "Darren Lu" in assigned["Danny Heller"]
-    assert "Rashaad Tillery" in assigned["Darren Lu"]
+    assert assigned["Darren Lu"] == ["Rashaad Tillery"]
+    assert assigned["Dr. Nichole Stewart"] == [
+        "Mallory Screws",
+        "Dr. Dylan Hayden",
+        "Gabriel Watson",
+    ]
     assert "Selenea Gibson" in assigned["Dr. Dylan Hayden"]
     assert "Chiemeka Okeoma" in assigned["Gabriel Watson"]
-    deputy_reports = assigned["Dr. Nichole Stewart"]
-    for name in ("Dr. Dylan Hayden", "Mallory Screws", "Gabriel Watson"):
-        assert name in deputy_reports
-    assert deputy_reports.count('class="opi-org-chart__node"') == 3
-    assert "Product management for both teams" in deputy_reports
+    assert "Product management for both teams" in chart
     assert chart.count("Mallory Screws") == 1
-    assert "Dr. Dylan Hayden" not in assigned["Gabriel Watson"]
-    assert "Gabriel Watson" not in assigned["Dr. Dylan Hayden"]
     assert chart.count("(Vacant)") == 3
     # Contractors are excluded from the organization source and chart.
     assert "Byron Roelofsz" not in chart
