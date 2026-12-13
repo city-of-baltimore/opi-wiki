@@ -2664,6 +2664,18 @@ document.addEventListener('click',e=>{
  if(a.hash===location.hash&&!a.hash.includes("--")){e.preventDefault();window.scrollTo(0,0)}
 });
 window.addEventListener('hashchange',show);show();
+// A reload can reset the scroll position after the preview has selected the page.
+const openingSection=location.hash;
+if(openingSection.includes('--')){
+ window.addEventListener('pageshow',event=>{
+  if(event.persisted)return;
+  requestAnimationFrame(()=>{
+   if(location.hash!==openingSection || window.scrollY!==0)return;
+   const heading=el(openingSection.slice(1));
+   if(heading && heading.getClientRects().length)heading.scrollIntoView({block:'start'});
+  });
+ },{once:true});
+}
 window.addEventListener('hashchange',()=>{const a=el(pages[current].id);if(location.hash.includes('--'))return;if(!document.activeElement.closest('#control')){const h=a.querySelector('h1');h.tabIndex=-1;h.focus({preventScroll:true});}});
 (()=>{
  const all=(s)=>Array.from(document.querySelectorAll('.city-site '+s));
