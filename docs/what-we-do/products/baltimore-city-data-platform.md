@@ -1,6 +1,6 @@
 # Baltimore City Data Platform
 
-The Baltimore City Data Platform gives City teams a common place to prepare and share data. The [Data Governance & Analytics team](../../about-us/our-teams/data-and-analytics/index.md) is developing it with the agencies that maintain the source records.
+The Baltimore City Data Platform gives City teams a common place to prepare and share data. The [Data Governance & Analytics team](../../about-us/our-teams/data-and-analytics/index.md) runs the platform and works with the agencies that maintain the source records.
 
 ## What agencies can reuse
 
@@ -21,7 +21,7 @@ The work starts with the source agency and continues each time records change.
 
 The record of where the data came from and how it changed is called **lineage**. If an agency corrects a record, lineage helps staff find the measures and reports they may need to update.
 
-The [Baltimore Intelligence Center](baltimore-intelligence-center/index.md) is designed to read the platform’s approved data marts. The platform handles the work of importing and checking the source records once for reuse across tools.
+The [Baltimore Intelligence Center](baltimore-intelligence-center/index.md) is designed to read the platform’s approved data marts. When several tools use the same dataset, staff can trace a discrepancy to its source and check which reports need a correction.
 
 ## Who can use the data?
 
@@ -30,5 +30,5 @@ An agency may share a dataset with staff for analysis while some fields remain u
 ## Read alongside
 
 - [Data Governance & Analytics](../../about-us/our-teams/data-and-analytics/index.md) explains who prepares data and who can correct a source record.
-- [BIC capabilities](baltimore-intelligence-center/products-and-capabilities.md) describe how OPI is exploring maps, analysis, and AI using shared data.
+- [Comparing Neighborhood Data](baltimore-intelligence-center/products-and-capabilities.md) explains how reporting dates and gaps in coverage affect a map.
 - [Open Data](../programs/open-data/index.md) explains the additional review for public release.

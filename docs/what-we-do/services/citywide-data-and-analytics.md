@@ -10,7 +10,7 @@ The agency explains how it records the work and corrects source records. OPI can
 
 ## Considering an AI tool?
 
-Bring the decision your agency needs to make, how staff handle it today, and the consequences of a wrong answer. OPI can help identify what data the idea would need and how to test it. Start with the [responsible AI questions](../programs/data-governance/index.md#responsible-ai) or see examples from the [Baltimore Intelligence Center](../products/baltimore-intelligence-center/products-and-capabilities.md).
+Bring the decision your agency needs to make, how staff handle it today, and the consequences of a wrong answer. OPI can help identify what data the idea would need and how to test it. Start with the [responsible AI questions](../programs/data-governance/index.md#responsible-ai) and [what to document for a pilot](../../about-us/our-teams/data-and-analytics/data-governance-framework.md#using-artificial-intelligence).
 
 ## How to check two reports
 

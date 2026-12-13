@@ -13,7 +13,7 @@ Start with the decision or service that needs to change. Identify the people aff
 | [CitiStat and Performance Management](../what-we-do/services/citywide-performance-management.md) | Performance planning, CitiStat, stocktakes, coordination across agencies, and follow-up on commitments. |
 | [Citywide Data and Analytics](../what-we-do/services/citywide-data-and-analytics.md) | Data governance, shared infrastructure, quality, analysis, mapping, and open data. |
 | [Innovation Lab](../what-we-do/services/innovation-lab.md) | Research with residents and staff, service design, digital products, testing, and Tiger Teams. |
-| [OPI Administration and Operations](../what-we-do/services/admin-ops.md) | Office operations, communications, briefing support, resources, and records. |
+| [OPI Administration and Operations](../what-we-do/services/admin-ops.md) | Office operations, resources, records, communications, partnerships, and Council support. |
 
 ## How work moves from a problem to a fix
 

@@ -52,18 +52,20 @@ Reports, playbooks, and briefs need writing, fact-checking, editorial review, ac
 
 ## Who owns what
 
-| Role | Decision rights |
-|------------------|----------------------------------------------------------------------------------------------------------------------------------|
-| Innovation Lab   | Owns product discovery, service design, user research, product briefs, prototypes, and product quality. |
-| Product Owner    | Owns scope, outcomes, user value, release priorities, and go/no-go recommendations. |
-| Agency Sponsor   | Owns workflow adoption, staff participation, operational sustainment, and business decisions. |
-| Data Governance & Analytics | Owns shared datasets, methodology, data quality, APIs, analytics, and AI and data-readiness review. |
-| BCIT             | Owns enterprise infrastructure, security, identity, the production environment, architecture partnership, and technology governance. |
-| AdminOps         | Owns resident and Council communications, briefings, and publication readiness. |
+| Role | Responsibility |
+| --- | --- |
+| Innovation Lab | Leads discovery, design, prototyping, and testing with users. |
+| Product owner | Sets priorities for the product and recommends whether to release it. |
+| Agency sponsor | Confirms who will use and support the product. The agency decides whether to adopt the change. |
+| Data Governance & Analytics | Prepares shared datasets and reviews definitions, quality, and appropriate use. The source agency corrects its records. |
+| BCIT | Advises on City technology requirements and reviews infrastructure, identity, and security within its authority. |
+| AdminOps | Coordinates [public updates and partner communications](../directors-office/index.md#communications-and-partnerships) with the teams responsible for the facts. |
 
 ## How we know a product is working
 
-A product is working when users can complete the core task without avoidable confusion or support, and when it cuts the time to complete or manage the workflow. Beyond that, we look for real adoption (named users using it on a recurring basis), reliability against uptime and incident expectations, and a measurable service impact: smaller backlogs, shorter cycle times, fewer repeat contacts, less rework, or less resident confusion. Finally, a working product is one that lasts, with an owner, a runbook, a support model, a data-refresh plan, and a review schedule, and whose components, patterns, and APIs get reused in future OPI products.
+Start with the task people need to complete. Check whether they can finish it, where errors occur, and how often they need help. Compare the results with the original process. The measure should match the problem the agency set out to solve.
+
+Check that staff can maintain the product, keep its data current, and respond when something goes wrong.
 
 ## Better services through products
 

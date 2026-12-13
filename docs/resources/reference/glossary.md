@@ -18,7 +18,9 @@ An agency might ask which team runs CitiStat, which service to request or which 
 
 **Accela.** Software used in Baltimore’s [permit process](../../what-we-do/programs/citistat/portfolio/permit-stat.md).
 
-**AdminOps.** Short for [OPI Administration and Operations](../../what-we-do/services/admin-ops.md), the service the Chief of Staff leads for office operations, staffing, purchases and communications.
+**AdminOps.** Short for [OPI Administration and Operations](../../what-we-do/services/admin-ops.md), the service the Chief of Staff leads for office operations, staffing, purchases, communications, and partnerships.
+
+**Agency performance plan.** An agency’s [annual account of its services, goals, measures, and targets](../../about-us/our-teams/performance/index.md#agency-performance-plans). Look up published plans on the [Performance Portal](../../what-we-do/products/baltimore-city-performance-portal.md).
 
 **Artificial intelligence (AI).** Software that can generate text, recognize patterns, or make predictions. See [how OPI evaluates proposed uses](../../what-we-do/programs/data-governance/index.md#responsible-ai).
 
@@ -28,7 +30,7 @@ An agency might ask which team runs CitiStat, which service to request or which 
 
 **Baltimore City Data Platform.** The [shared infrastructure](../../what-we-do/products/baltimore-city-data-platform.md) OPI uses to prepare, check, and document data for reuse.
 
-**Baltimore Intelligence Center (BIC).** [OPI’s work](../../what-we-do/products/baltimore-intelligence-center/index.md) to help staff use shared data for mapping, analysis, and AI-assisted research.
+**Baltimore Intelligence Center (BIC).** [OPI’s work](../../what-we-do/products/baltimore-intelligence-center/index.md) to help staff compare service patterns across neighborhoods and understand what the measures count.
 
 **BBMR.** The Bureau of the Budget and Management Research, the City’s [budget office](https://www.baltimorecity.gov/bbmr).
 
@@ -66,7 +68,7 @@ An agency might ask which team runs CitiStat, which service to request or which 
 
 **Data-driven officer (DDO).** The person who manages a principal agency’s CitiStat process and reports directly to its head under [City Code § 61-5](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/61-5).
 
-**Data Governance & Analytics.** The [OPI team](../../about-us/our-teams/data-and-analytics/index.md) that maintains shared data, investigates differences between reports and runs Open Baltimore.
+**Data Governance & Analytics.** The [OPI team](../../about-us/our-teams/data-and-analytics/index.md) that prepares shared data with agencies, investigates differences between reports, and runs Open Baltimore. Agencies correct their own source records.
 
 **Debrief.** A [conversation after a meeting](../../what-we-do/programs/citistat/templates.md#debrief-agenda) to check what participants agreed to and what needs further discussion.
 
@@ -76,7 +78,7 @@ An agency might ask which team runs CitiStat, which service to request or which 
 
 **Delivery review.** A discussion of progress, obstacles and the decisions needed to [complete shared work](../../how-we-work/how-work-moves-through-opi.md#working-across-agencies).
 
-**Deputy Chief Data Officer.** Leads [Citywide Data and Analytics](../../about-us/our-teams/data-and-analytics/index.md) and oversees the Innovation Lab portfolio.
+**Deputy Chief Data Officer.** Oversees [Data Governance & Analytics](../../about-us/our-teams/data-and-analytics/index.md) and the [Innovation Lab](../../about-us/our-teams/innovation-lab/index.md).
 
 **Deputy Chief Performance Officer.** Leads [Performance](../../about-us/our-teams/performance/index.md) and guides day-to-day CitiStat work.
 
@@ -169,8 +171,6 @@ An agency might ask which team runs CitiStat, which service to request or which 
 **Standing topic.** An item that returns to the [meeting agenda](../../what-we-do/programs/citistat/method-playbook.md#the-session-agendas), such as prior commitments.
 
 **Stat.** A [performance review meeting](../../what-we-do/programs/citistat/method-playbook.md) where participants examine evidence, make decisions and agree on follow-up.
-
-**StatGPT.** A [BIC project](../../what-we-do/products/baltimore-intelligence-center/products-and-capabilities.md#statgpt) exploring how staff could find and verify information in CitiStat records using a language model.
 
 **Stocktake.** A [review of progress on a strategy](../../what-we-do/services/citywide-performance-management.md) that helps identify obstacles and decisions for City leaders.
 

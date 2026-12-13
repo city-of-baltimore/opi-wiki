@@ -20,16 +20,20 @@ Begin with the purpose and the minimum information needed. If access has not bee
 
 ## Responsible AI
 
+**Permission to view a record does not by itself authorize its use in an AI tool.** Before sharing any data, check the City’s current guidance and confirm that the agency has approval for the specific tool, purpose, and information involved.
+
 Start with the decision an agency needs to make. Describe how staff make it today and what a proposed use of artificial intelligence (AI) would change. These questions can help an agency and OPI assess the idea.
 
 | Question | What to check |
 | --- | --- |
 | Would it help? | Compare the tool with the current process on the same cases. Look at time saved, errors, and the work it takes to check an answer. |
-| What data could it use? | Confirm the purpose, approved tools, permissions, and minimum information needed before sharing records. |
+| What data could it use? | Identify the minimum information needed and any limits on how long the tool may retain it. |
 | Who could be affected by mistakes? | Test incomplete records and unusual cases. Check whether errors fall more often on particular groups or neighborhoods. |
 | Who decides? | Name the person responsible. Make sure they can inspect the evidence, disagree with a recommendation, and correct an error. |
 | When should use stop? | Decide who will monitor results, review challenges, and pause use if quality declines or the underlying data change. |
 
-A language model can produce a plausible summary that leaves out a later decision. In the [StatGPT example](../../products/baltimore-intelligence-center/products-and-capabilities.md#statgpt), a reviewer would compare the answer with the meeting record and subsequent updates. A model that [helps plan inspections](../../products/baltimore-intelligence-center/products-and-capabilities.md#machine-learning-for-decision-support) raises a different question. Would its recommendations keep directing inspectors to places that already have the most records?
+## Checking a summary against its source
 
-These questions help staff evaluate a proposal. Check the City’s current guidance and agency approvals before using a tool with City data. See the [Data Governance Framework](../../../about-us/our-teams/data-and-analytics/data-governance-framework.md) for data quality, privacy, and access.
+A summary can leave out an important exception. When reviewing a summary of a published measure, compare the number, date range, and exclusions with the source. If the source omits a period, check whether the summary has treated missing information as zero. Correct the error before sharing the summary.
+
+See the [Data Governance Framework](../../../about-us/our-teams/data-and-analytics/data-governance-framework.md#using-artificial-intelligence) for what to document when evaluating a pilot.

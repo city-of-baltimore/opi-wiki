@@ -8,15 +8,17 @@ Deputy Chief Data Officer {{ role_holder("Deputy Chief Data Officer") }} oversee
 
 ## The Data Platform and the Baltimore Intelligence Center
 
-The team is developing the [Baltimore City Data Platform](../../../what-we-do/products/baltimore-city-data-platform.md). Engineers bring in approved agency records, check for errors, and document how each dataset changes. That gives a CitiStat analyst, a dashboard developer, and an agency data team a common starting point for calculating a measure.
+The team maintains and improves the [Baltimore City Data Platform](../../../what-we-do/products/baltimore-city-data-platform.md). Engineers bring in approved agency records, check for errors, and document how each dataset changes. That gives a CitiStat analyst, a dashboard developer, and an agency data team a common starting point for calculating a measure.
 
-The [Baltimore Intelligence Center (BIC)](../../../what-we-do/products/baltimore-intelligence-center/index.md) builds on the datasets the platform prepares. It is designed to help staff examine service patterns across neighborhoods and trace a result back to its source. The agency keeps the original records and corrects errors in them.
+The [Baltimore Intelligence Center (BIC)](../../../what-we-do/products/baltimore-intelligence-center/index.md) is designed to build on those datasets so staff can compare service patterns across neighborhoods and trace a result back to its source. The agency keeps the original records and corrects errors in them.
 
 ## Artificial intelligence and machine learning
 
-The team works with agencies and the Lab to assess where AI could help staff make a decision. Two [BIC projects](../../../what-we-do/products/baltimore-intelligence-center/products-and-capabilities.md) illustrate different uses. StatGPT explores how staff could find a commitment in a past CitiStat meeting. The code enforcement work examines whether inspection history could help supervisors decide where to send inspectors.
+An agency considering an AI tool needs to know where it could help and what an error would cost. Data Governance & Analytics helps staff evaluate the data, compare the proposed tool with the way the work is done today, and check who could be affected by a mistake.
 
-For either use, the team needs to know how the current process works, which errors would matter most, and who can challenge a result. See [how to assess an AI proposal](../../../what-we-do/programs/data-governance/index.md#responsible-ai).
+For a draft summary, a reviewer can check each claim against the published source. For a prediction, the team can compare it with known outcomes and look for patterns in the errors. The person responsible for the decision needs a way to question the result and act on better information.
+
+See [how to assess an AI proposal](../../../what-we-do/programs/data-governance/index.md#responsible-ai).
 
 ## The team’s day-to-day work
 

@@ -27,11 +27,11 @@ The Innovation Lab is both a team and an [OPI service](../../../what-we-do/servi
 
 ## Who commits staff and who runs the service?
 
-The sponsor and agency lead agree on the scope, people, and resources available. The agency runs the service and decides whether to adopt a change. Before an existing project moves to the Lab, confirm the sponsor, the receiving lead, staff capacity, and the agency owner. Existing commitments stay with the current owner until the receiving lead accepts them.
+The Lab recommends a scope with the agency and sponsor. The Executive Director decides what OPI can commit. The agency runs the service and decides whether to adopt a change. Before an existing project moves to the Lab, confirm the sponsor, the receiving lead, staff capacity, and the agency owner. Existing commitments stay with the current owner until the receiving lead accepts them.
 
 ## How the Lab partners across OPI
 
-[Performance](../performance/index.md) helps agencies coordinate commitments and review results. [Data Governance & Analytics](../data-and-analytics/index.md) works with the source agency on definitions, access, and quality. [AdminOps](../directors-office/index.md) supports procurement, communications, and records.
+[Performance](../performance/index.md) helps agencies coordinate commitments and review results. [Data Governance & Analytics](../data-and-analytics/index.md) works with the source agency on definitions, access, and quality. For partner outreach, website updates, or public announcements, the Lab works with [AdminOps](../directors-office/index.md#communications-and-partnerships).
 
 ## What success looks like
 

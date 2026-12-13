@@ -5,7 +5,9 @@ search:
 
 # Performance
 
-The Performance team tracks implementation of the [2026 Mayor’s Action Plan (PDF)](https://s3.amazonaws.com/baltimorecity.gov.if-us-east-1/s3fs-public/2026-05/2026%20Mayor%27s%20Action%20Plan_0.pdf), helps agencies develop performance plans, and runs [CitiStat](../../../what-we-do/programs/citistat/index.md) day to day. Deputy Chief Performance Officer {{ role_holder("Deputy Chief Performance Officer") }} leads the team. OPI’s Executive Director serves as CitiStat Director.
+The Performance team tracks implementation of the [2026 Mayor’s Action Plan (PDF)](https://s3.amazonaws.com/baltimorecity.gov.if-us-east-1/s3fs-public/2026-05/2026%20Mayor%27s%20Action%20Plan_0.pdf), helps agencies develop [performance plans](#agency-performance-plans), and runs [CitiStat](#citistat) day to day.
+
+Deputy Chief Performance Officer {{ role_holder("Deputy Chief Performance Officer") }} leads the team. OPI’s Executive Director serves as CitiStat Director.
 
 [Performance staff and roles](../team-and-roles.md#performance) · [Organization chart](../org-structure.md)
 
@@ -13,19 +15,23 @@ The Performance team tracks implementation of the [2026 Mayor’s Action Plan (P
 
 The plan sets out the Mayor’s priorities for Baltimore. Performance works with the people leading each strategy to identify the intended result, how to measure it, and which agencies need to act. In a **stocktake**, they review progress against milestones, explain delays, and bring decisions about resources or priorities to City leaders.
 
-## Agency plans and CitiStat
+## Agency performance plans
 
-Agency performance plans translate the Mayor’s priorities into annual commitments and measures for each agency. Agency managers can use internal reviews to address day-to-day problems. At CitiStat, agency and City leaders examine the evidence together, decide what needs to change, and agree on who will act and when.
+An agency’s performance plan describes the services it provides, what it intends to accomplish over the fiscal year, and how it will measure progress. Performance helps agency staff define each measure, identify a source, set a target, and decide when to review results.
 
-The [four tenets of Stat](../../../what-we-do/programs/citistat/method-playbook.md#the-four-tenets-of-stat) guide the reviews. Analysts prepare the evidence with agency staff, document decisions, and follow up on commitments between meetings. When progress depends on another department, Performance brings the agencies together to agree on the next steps. The [CitiStat portfolio](../../../what-we-do/programs/citistat/portfolio/index.md) describes the subjects agencies review.
+Agency managers use their own reviews to check progress and adjust day-to-day operations. The [Baltimore City Performance Portal](../../../what-we-do/products/baltimore-city-performance-portal.md) lets staff and residents look up a published plan and compare targets with reported results.
 
-## How the team checks the work
+## CitiStat
 
-The analyst checks sources and definitions with the agency and follows up on figures that look inconsistent. The CitiStat Program Manager provides an independent review and supervises the CitiStat Inspector, who checks conditions in the field. The [quality standards](../../../what-we-do/programs/citistat/quality-standards.md) and [meeting materials](../../../what-we-do/programs/citistat/templates.md) describe the checks and what staff prepare.
+At [CitiStat](../../../what-we-do/programs/citistat/index.md), City leaders and agencies examine a service problem together. They review evidence, decide what to change, and agree on who will act and when. The question can come from a measure in an agency plan, conditions staff observed in the field, or a problem that crosses agency lines.
 
-## What the team owns
+Performance analysts prepare [meeting materials](../../../what-we-do/programs/citistat/templates.md) with agencies, check sources and definitions, and follow up on commitments. The CitiStat Program Manager reviews the analysis and supervises the CitiStat Inspector, who checks conditions in the field when the records leave a question open.
 
-Performance leads the review process, analysis, coordination, and follow-up. Agencies run their services, maintain their operating records, and decide how to implement changes within their authority.
+See the [four tenets of Stat](../../../what-we-do/programs/citistat/method-playbook.md#the-four-tenets-of-stat), [quality standards](../../../what-we-do/programs/citistat/quality-standards.md), and [CitiStat portfolio](../../../what-we-do/programs/citistat/portfolio/index.md).
+
+## Coordination across agencies
+
+When the next step depends on another department, Performance helps the agencies agree on who will act, when the handoff will happen, and how they will check the result. Agencies remain responsible for running their services.
 
 ## How the team partners across OPI
 

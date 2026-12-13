@@ -5,10 +5,10 @@ OPI offers four services. If you work for a City agency, you can
 
 | Service | Who provides it | When it can help |
 | --- | --- | --- |
-| [CitiStat and Performance Management](citywide-performance-management.md) | Performance | A service keeps missing a target, or two agencies need to coordinate work they’ve agreed to do. |
+| [CitiStat and Performance Management](citywide-performance-management.md) | Performance | An agency needs help developing a plan, preparing for CitiStat, or coordinating work with another department. |
 | [Citywide Data and Analytics](citywide-data-and-analytics.md) | Data Governance & Analytics | Two reports disagree, or staff need a reliable way to measure progress. |
 | [Innovation Lab](innovation-lab.md) | Innovation Lab | A process is hard to use or deliver. The agency wants to test a change with residents or staff. |
-| [OPI Administration and Operations](admin-ops.md) | Director’s Office | OPI needs to keep a contract, purchase or staffing request moving. |
+| [OPI Administration and Operations](admin-ops.md) | Director’s Office | OPI needs help with a purchase, staffing request, public update, or partnership. |
 
 ## How services relate to teams, programs, and products
 

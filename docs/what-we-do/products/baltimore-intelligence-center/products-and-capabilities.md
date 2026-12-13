@@ -1,33 +1,17 @@
-# BIC Projects and Capabilities
+# Comparing Neighborhood Data
 
-The [Baltimore Intelligence Center](index.md) brings together six areas of work. Some describe the data and design work that other projects depend on. Others explore specific ways City staff could use that work.
+A useful comparison starts with a question about the service and a clear definition of what the numbers count. These are the questions behind the [Baltimore Intelligence Center](index.md) approach to neighborhood data.
 
-## Neighborhood Intelligence { #city-services-intelligence }
+## What does each figure count? { #city-services-intelligence }
 
-Neighborhood Intelligence aims to bring service requests, work activity, vacant properties and lots, and public safety indicators together on a map. Staff could look at conditions in one neighborhood and compare the dates and coverage of each source before drawing conclusions.
+Service requests tell us what people reported. Work orders describe how an agency organized its response. Several reports can lead to one work order, and a single problem can require more than one visit. Check how the agency counts each before comparing totals. The [Baltimore 311 Explorer](../baltimore-311-explorer.md) shows requests by place and time.
 
-## StatGPT
+## Which places and dates are included?
 
-StatGPT explores how a language model could help staff prepare for [CitiStat](../../programs/citistat/index.md). A staff member could ask, *What did we agree to at the last meeting, and what is still open?*
+Use the same neighborhood boundaries and reporting period. A report may group requests by the day someone called, while a measure of completed work may use the day a crew finished. Records without usable locations can drop out of a map even when they appear in the citywide total.
 
-The answer should point to the original commitment and any later update the staff member is allowed to see. If the record shows a deadline but no update, staff would need to check with the person responsible. A date alone cannot tell them whether the work is complete.
+## What would change the conclusion?
 
-## Code enforcement { #machine-learning-for-decision-support }
+A higher count can reflect different reporting patterns. Ask the source agency about gaps in coverage and compare the figures with what residents and frontline staff have observed. Explain which questions the data leave open.
 
-This work examines whether a model could use property records, past inspections, notices, and citations to help a supervisor plan inspections. Past inspections show where the City has already looked. They can miss conditions in places that received less attention.
-
-A supervisor would review a recommendation alongside current conditions and decide where to send staff. [Responsible AI](../../programs/data-governance/index.md#responsible-ai) covers how to check for errors and uneven effects before relying on a model.
-
-## Digital Twin
-
-The Digital Twin work explores how imagery and laser measurements of physical features could help staff compare conditions over time. Streets, sidewalks, and trees are examples of features staff could examine alongside maintenance records.
-
-## Data Foundation
-
-The [Baltimore City Data Platform](../baltimore-city-data-platform.md) supplies shared datasets and definitions. If two tools display the same measure, staff should be able to trace both figures to the source and see when each one was updated.
-
-## Design System
-
-The design system brings together reusable components, interaction patterns, and accessibility guidance. A team building a new tool can start with familiar controls and test them with the people who will use it.
-
-See the [BIC architecture](architecture-and-roadmap.md) for how these pieces fit together.
+See [how the Data Platform prepares information](../baltimore-city-data-platform.md) and [how to check two reports](../../services/citywide-data-and-analytics.md#how-to-check-two-reports).

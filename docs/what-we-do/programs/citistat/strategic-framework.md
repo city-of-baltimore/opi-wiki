@@ -11,8 +11,9 @@ At [CitiStat](index.md), City leaders, agency staff and the Mayor’s Office of 
 | Part of the work | What it tells us |
 | --- | --- |
 | Mayor’s Action Plan | Which citywide outcomes matter and what the City has committed to improving. |
-| Agency performance plans | What each agency will do and how it will measure progress. |
-| Internal agency reviews and CitiStat | Where results are falling short, which decisions are needed, and what happened after the last review. |
+| [Agency performance plans](../../../about-us/our-teams/performance/index.md#agency-performance-plans) | Which services an agency provides, the results it aims for, and how it measures progress. |
+| Internal agency reviews | Where managers see a gap and what they can change in daily operations. |
+| CitiStat | What City and agency leaders need to decide together and what happened after the last review. |
 
 A stocktake looks across the commitments behind a Mayor’s Action Plan strategy. CitiStat can bring an agency’s operational questions to City leaders for a decision and follow-up.
 

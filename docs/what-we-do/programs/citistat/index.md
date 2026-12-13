@@ -9,6 +9,8 @@ CitiStat is Baltimore’s citywide performance management program. City leaders 
 
 OPI’s Executive Director serves as CitiStat Director and owns the program. The [Performance team](../../../about-us/our-teams/performance/index.md) operates it day to day, with support from across OPI. Agencies run their services and carry out commitments.
 
+Looking for an agency’s goals, measures, or targets? See its [published performance plan](../../products/baltimore-city-performance-portal.md#find-an-agency-plan). For help developing a plan, see [agency performance planning](../../services/citywide-performance-management.md#agency-performance-planning).
+
 ## What happens between meetings
 
 An analyst and agency staff review the last meeting’s decisions, clarify who is responsible for each follow-up, and agree on dates. They check the records together, identify questions for field staff, and prepare the next discussion. A site visit can help explain what the numbers leave out.

@@ -7,7 +7,7 @@ OPI helps Baltimore agencies set priorities, measure performance, improve servic
 - [CitiStat and Performance Management](services/citywide-performance-management.md) helps agencies plan, review results, and coordinate commitments.
 - [Citywide Data and Analytics](services/citywide-data-and-analytics.md) helps agencies manage, understand, share, and publish data.
 - The [Innovation Lab](services/innovation-lab.md) works with residents and staff to redesign services, build digital products, and lead Tiger Teams.
-- [OPI Administration and Operations](services/admin-ops.md) supports the office’s people, resources, records, and communications.
+- [OPI Administration and Operations](services/admin-ops.md) supports the office’s people, resources, records, communications, and partnerships.
 
 [Compare the services](services/index.md) or [ask OPI for help](how-to-engage-opi.md).
 

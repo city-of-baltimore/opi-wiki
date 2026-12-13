@@ -1,13 +1,13 @@
 - meta: Team
   title: "Director’s Office"
-  body: "Office priorities, portfolio oversight, administration, and communications."
+  body: "Office priorities, portfolio oversight, administration, communications, and partnerships."
   href: directors-office/
   link_label: See office responsibilities
 - meta: Team
   title: "Performance"
   body: "The Mayor’s Action Plan, agency performance plans, CitiStat, and follow-up across agencies."
   href: performance/
-  link_label: See how reviews work
+  link_label: Explore planning and CitiStat
 - meta: Team
   title: "Data Governance & Analytics"
   body: "The City Data Platform, Baltimore Intelligence Center, open data, mapping, and responsible AI."

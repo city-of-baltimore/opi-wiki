@@ -6,10 +6,10 @@
 
 | Service | OPI’s part | Who decides | Evidence to bring back |
 | --- | --- | --- | --- |
-| [CitiStat and Performance Management](../../what-we-do/services/citywide-performance-management.md) | Performance helps agencies review progress and coordinate agreed work. | Agencies run their services. City leaders address decisions that need their authority. | Compare the promised action with what happened in the field. |
+| [CitiStat and Performance Management](../../what-we-do/services/citywide-performance-management.md) | Performance helps agencies develop plans, runs CitiStat, and coordinates agreed work. | Agencies run their services. City leaders address decisions that need their authority. | For a plan, check the target and review date. For CitiStat follow-up, compare the agreed action with what changed. |
 | [Citywide Data and Analytics](../../what-we-do/services/citywide-data-and-analytics.md) | Data Governance & Analytics checks measures and reports with the source agency. | The responsible agency confirms the source record and handles corrections. | Trace the calculation to its inputs and explain any remaining gaps. |
 | [Innovation Lab](../../what-we-do/services/innovation-lab.md) | The Lab investigates a problem and tests a change with users. | The agency decides whether to adopt the change. Support needs an agreed owner. | Observe whether people can complete the task and how staff handle exceptions. |
-| [OPI Administration and Operations](../../what-we-do/services/admin-ops.md) | The Chief of Staff leads the office’s administrative work. | The authorized City officials make staffing, purchasing and other approvals. | Check whether the needed resource is available when the work starts. |
+| [OPI Administration and Operations](../../what-we-do/services/admin-ops.md) | The Chief of Staff leads office operations, communications, and partnerships. | The authorized City officials make staffing, purchasing and other approvals. | Confirm resource approvals and check public statements with the program team. |
 
 ## Goals and outcomes
 

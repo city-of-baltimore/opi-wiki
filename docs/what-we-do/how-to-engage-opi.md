@@ -4,9 +4,7 @@
 
 ## Contact for agency staff { #contact }
 
-Email [opi@baltimorecity.gov](mailto:opi@baltimorecity.gov) or raise the issue
-through your agency’s CitiStat review. Describe one recent example, what your
-agency tried and what you need to decide.
+Email [opi@baltimorecity.gov](mailto:opi@baltimorecity.gov) with the service you’re working on, what you want to improve, and where you need help. If you’re preparing for a CitiStat review, you can also raise the issue with your agency’s analyst.
 
 Leave names, addresses, case numbers and other private details out of your
 email to OPI. If you need to share records, check with your agency about
@@ -18,6 +16,7 @@ You can bring us the question even if you’re unsure which team can help.
 
 | What’s happening? | Where to start |
 | --- | --- |
+| You’re writing an agency performance plan and need a measure for a service goal. | [Performance](services/citywide-performance-management.md#agency-performance-planning) can help define the measure, the target, and how to track results. |
 | Two departments know the next steps but disagree on who goes first. | [Performance](services/citywide-performance-management.md) can bring them together to agree on responsibilities and dates. |
 | The totals in your report and a dashboard differ. | [Data Governance & Analytics](services/citywide-data-and-analytics.md) can compare definitions and records with the agency that supplies the data. |
 | Residents or frontline staff report a recurring problem with a service. | The [Innovation Lab](services/innovation-lab.md) can observe the process and test a change with the people involved. |
