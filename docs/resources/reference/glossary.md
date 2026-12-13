@@ -30,7 +30,7 @@ An agency might ask which team runs CitiStat, which service to request or which 
 
 **Baltimore City Data Platform.** The [shared infrastructure](../../what-we-do/products/baltimore-city-data-platform.md) OPI uses to prepare, check, and document data for reuse.
 
-**Baltimore Intelligence Center (BIC).** [OPI’s work](../../what-we-do/products/baltimore-intelligence-center/index.md) to help staff compare service patterns across neighborhoods and understand what the measures count.
+**Baltimore Intelligence Center (BIC).** The [OPI program](../../what-we-do/programs/baltimore-intelligence-center/index.md) that helps expand the Baltimore City Data Platform and speeds up work on new data products.
 
 **BBMR.** The Bureau of the Budget and Management Research, the City’s [budget office](https://www.baltimorecity.gov/bbmr).
 
@@ -82,6 +82,8 @@ An agency might ask which team runs CitiStat, which service to request or which 
 
 **Deputy Chief Performance Officer.** Leads [Performance](../../about-us/our-teams/performance/index.md) and guides day-to-day CitiStat work.
 
+**Digital Twin.** A [product OPI is developing](../../what-we-do/programs/baltimore-intelligence-center/architecture-and-roadmap.md#digital-twin) to show selected places in three dimensions using dated images and laser scans.
+
 **Director’s Office.** The [OPI team](../../about-us/our-teams/directors-office/index.md) that includes the Executive Director, the Senior Portfolio Manager and AdminOps staff led by the Chief of Staff.
 
 ### E
@@ -123,6 +125,8 @@ An agency might ask which team runs CitiStat, which service to request or which 
 **Mayor’s Action Plan.** City priorities and commitments that [Performance monitors with agencies](../../about-us/our-teams/performance/index.md).
 
 ### N
+
+**Neighborhood Intelligence.** A [product OPI is developing](../../what-we-do/programs/baltimore-intelligence-center/architecture-and-roadmap.md#neighborhood-intelligence) to help City staff compare records about the same place on a map.
 
 **North star.** “Respond when necessary. Build so we do not have to respond again.” OPI’s shorthand for choosing systemic, durable fixes over one-off responses.
 

@@ -1,5 +1,0 @@
-defaults:
-  owner: Deputy Chief Data Officer
-  last_reviewed: 2026-12-13
-  next_review: 2027-01-31
-  change_log: Distinguished the BIC design from the Data Platform and explained why two measures of the same block can differ.

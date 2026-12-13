@@ -27,9 +27,9 @@ ALLOWED_DUPLICATE_DESTINATIONS = {
     "about-us/our-teams/data-and-analytics/index.md",
     "about-us/our-teams/innovation-lab/index.md",
     "about-us/our-teams/directors-office/index.md",
-    "what-we-do/products/baltimore-intelligence-center/index.md",
-    "what-we-do/products/baltimore-intelligence-center/architecture-and-roadmap.md",
-    "what-we-do/products/baltimore-intelligence-center/products-and-capabilities.md",
+    "what-we-do/programs/baltimore-intelligence-center/index.md",
+    "what-we-do/programs/baltimore-intelligence-center/architecture-and-roadmap.md",
+    "what-we-do/programs/baltimore-intelligence-center/products-and-capabilities.md",
     "what-we-do/programs/citistat/method-playbook.md",
     # BIC's Responsible data & AI page folded into the Data Governance program.
     "what-we-do/programs/data-governance/index.md",

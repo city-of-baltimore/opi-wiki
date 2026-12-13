@@ -19,9 +19,9 @@ The work starts with the source agency and continues each time records change.
 | Prepare and govern | Data is standardized, tested, documented, and organized around shared definitions. |
 | Share | Approved data products support dashboards, open data, applications, and analysis. |
 
-The record of where the data came from and how it changed is called **lineage**. If an agency corrects a record, lineage helps staff find the measures and reports they may need to update.
+### When an agency corrects a record
 
-The [Baltimore Intelligence Center](baltimore-intelligence-center/index.md) is designed to read the platform’s approved data marts. When several tools use the same dataset, staff can trace a discrepancy to its source and check which reports need a correction.
+Suppose an agency corrects a completion date from June to July. Each month’s total could change even though the number of jobs stayed the same. OPI can trace the record to the datasets, reports and maps that use it to see which figures need checking. That record of where the data came from and how it changed is called **lineage**.
 
 ## Who can use the data?
 
@@ -29,6 +29,6 @@ An agency may share a dataset with staff for analysis while some fields remain u
 
 ## Read alongside
 
-- [Data Governance & Analytics](../../about-us/our-teams/data-and-analytics/index.md) explains who prepares data and who can correct a source record.
-- [Comparing Neighborhood Data](baltimore-intelligence-center/products-and-capabilities.md) explains how reporting dates and gaps in coverage affect a map.
+- The [Baltimore Intelligence Center](../programs/baltimore-intelligence-center/index.md) is the OPI program helping expand the platform and launch products that use its data.
+- [Comparing Neighborhood Data](../programs/baltimore-intelligence-center/products-and-capabilities.md) explains how reporting dates and gaps in coverage affect a map.
 - [Open Data](../programs/open-data/index.md) explains the additional review for public release.

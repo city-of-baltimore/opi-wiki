@@ -202,7 +202,8 @@ mapping in mind when locating content, and keep the `.pages` title, the
 | `about-us/our-teams/org-structure.md` and `team-and-roles.md` | Organization Chart and Team and Roles | Both views use `docs/_data/people.yml`. Each team’s introduction lives on its landing page. |
 | `what-we-do/` | What We Do | OPI's services, programs, and products. |
 | `what-we-do/programs/citistat/` | CitiStat | A **program** supported by all teams — its own section, not a team. |
-| `what-we-do/products/` | Products | Tools and platforms OPI builds, including the Baltimore Intelligence Center. |
+| `what-we-do/programs/baltimore-intelligence-center/` | Baltimore Intelligence Center | Program to accelerate Data Platform development and data product launches. |
+| `what-we-do/products/` | Products | Tools and platforms OPI builds, including the Baltimore City Data Platform. |
 | `what-we-do/services/` | Services | The four services OPI delivers. The two prior addresses under `cross-agency-delivery/` serve existing bookmarks. |
 | `how-we-work/` | How We Work | Operating model, leadership structure, and the Staff Guide for OPI staff. |
 
@@ -246,8 +247,8 @@ silently reclassify one as another.
 |---|---|---|---|
 | **Teams** | Groups with staff and budget (also called portfolios) | Director's Office, Performance, Data Governance & Analytics, Innovation Lab | `about-us/our-teams/` |
 | **Services** | What OPI delivers for the City | CitiStat and Performance Management, Citywide Data and Analytics, Innovation Lab, OPI Administration and Operations | `what-we-do/services/` |
-| **Programs** | Ongoing routines that may span teams | CitiStat, Data Governance, Open Data, Citywide Data Network | `what-we-do/programs/` |
-| **Products** | Tools and platforms OPI builds | Baltimore Intelligence Center, Baltimore City Data Platform, Baltimore City Performance Portal, Baltimore 311 Explorer | `what-we-do/products/` |
+| **Programs** | Ongoing work that may span teams | CitiStat, Baltimore Intelligence Center, Data Governance, Open Data, Citywide Data Network | `what-we-do/programs/` |
+| **Products** | Tools and platforms OPI builds | Baltimore City Data Platform, Baltimore City Performance Portal, Baltimore 311 Explorer, plus Neighborhood Intelligence and the Digital Twin in development | `what-we-do/products/` |
 
 Rules to enforce on every page:
 
@@ -255,6 +256,7 @@ Rules to enforce on every page:
   duplication error — say so explicitly where it could confuse.
 - **CitiStat is a program, not a team.** It is supported by all teams and owned
   by the CitiStat Director.
+- **Baltimore Intelligence Center is a program.** Link products in development to their descriptions without implying staff or public access.
 - **Performance coordinates known steps.** The Lab leads intensive improvement
   and Tiger Teams. An agency keeps its operating authority.
 - Keep former service bookmarks out of current navigation and search. Link the

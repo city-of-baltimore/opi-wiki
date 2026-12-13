@@ -81,6 +81,26 @@ def test_former_team_and_organization_urls_go_straight_to_the_current_page() -> 
         )
 
 
+def test_bic_bookmarks_link_directly_to_the_program_and_its_guides() -> None:
+    """Product and Innovation Lab bookmarks should land on the matching BIC guidance."""
+
+    redirects = load_redirect_map(MKDOCS_CONFIG)
+    program = "what-we-do/programs/baltimore-intelligence-center"
+    former = "what-we-do/products/baltimore-intelligence-center"
+    lab = "our-teams/innovation-lab/baltimore-intelligence-center"
+    for page in ("index", "architecture-and-roadmap", "products-and-capabilities"):
+        target = f"{program}/{page}.md"
+        assert redirects[f"{former}/{page}.md"] == target
+        assert target not in redirects
+        assert (DOCS_DIR / target).is_file()
+    assert redirects[f"{lab}/index.md"] == f"{program}/index.md"
+    assert redirects[f"{lab}/operating-model.md"] == f"{program}/architecture-and-roadmap.md"
+    assert redirects[f"{lab}/workstreams.md"] == f"{program}/products-and-capabilities.md"
+    assert redirects[f"{program}/responsible-data-and-ai.md"] == (
+        "what-we-do/programs/data-governance/index.md"
+    )
+
+
 def test_redirect_allowlist_stays_small_and_explicit() -> None:
     """Intentional many-to-one redirects should remain rare and documented."""
 
@@ -97,9 +117,9 @@ def test_redirect_allowlist_stays_small_and_explicit() -> None:
         "about-us/our-teams/data-and-analytics/index.md",
         "about-us/our-teams/innovation-lab/index.md",
         "about-us/our-teams/directors-office/index.md",
-        "what-we-do/products/baltimore-intelligence-center/index.md",
-        "what-we-do/products/baltimore-intelligence-center/architecture-and-roadmap.md",
-        "what-we-do/products/baltimore-intelligence-center/products-and-capabilities.md",
+        "what-we-do/programs/baltimore-intelligence-center/index.md",
+        "what-we-do/programs/baltimore-intelligence-center/architecture-and-roadmap.md",
+        "what-we-do/programs/baltimore-intelligence-center/products-and-capabilities.md",
         "what-we-do/programs/citistat/method-playbook.md",
         "what-we-do/programs/data-governance/index.md",
     }

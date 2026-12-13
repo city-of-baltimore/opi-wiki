@@ -373,6 +373,11 @@ If a page can stay plain Markdown, keep it plain Markdown. Only introduce struct
 
 ## Repository layout
 
+Under What We Do, the [Baltimore Intelligence Center](docs/what-we-do/programs/baltimore-intelligence-center/index.md)
+is a program. Its guides describe products in development. The
+[Baltimore City Data Platform](docs/what-we-do/products/baltimore-city-data-platform.md)
+has its own page under Products.
+
 ```
 opi-foundations/
 ├── AGENTS.md               # standing repo rules

@@ -1,6 +1,6 @@
 # Data Governance & Analytics
 
-The Data Governance & Analytics team builds the data foundation that makes OPI’s work trustworthy and useful. It turns records that agencies already collect into shared datasets, maps, and analysis for City staff and the public.
+OPI’s Data Governance & Analytics team works with agencies to prepare shared datasets, build maps and publish information people can use. When two reports give different answers about the same service, the team helps trace the difference. The agency that maintains the original record corrects it when something is wrong.
 
 Deputy Chief Data Officer {{ role_holder("Deputy Chief Data Officer") }} oversees the team and the [Innovation Lab](../innovation-lab/index.md). The Project Manager and both teams’ managers report to the Deputy Chief Data Officer.
 
@@ -8,9 +8,9 @@ Deputy Chief Data Officer {{ role_holder("Deputy Chief Data Officer") }} oversee
 
 ## The Data Platform and the Baltimore Intelligence Center
 
-The team maintains and improves the [Baltimore City Data Platform](../../../what-we-do/products/baltimore-city-data-platform.md). Engineers bring in approved agency records, check for errors, and document how each dataset changes. That gives a CitiStat analyst, a dashboard developer, and an agency data team a common starting point for calculating a measure.
+The team runs the [Baltimore City Data Platform](../../../what-we-do/products/baltimore-city-data-platform.md). Through the [Baltimore Intelligence Center](../../../what-we-do/programs/baltimore-intelligence-center/index.md) program, the team works with agencies to prepare more datasets for reuse in new products.
 
-The [Baltimore Intelligence Center (BIC)](../../../what-we-do/products/baltimore-intelligence-center/index.md) is designed to build on those datasets so staff can compare service patterns across neighborhoods and trace a result back to its source. The agency keeps the original records and corrects errors in them.
+Engineers check incoming records for errors and document how the data change. They help staff trace a measure to its source, definition, owner and last update. A CitiStat analyst and a developer building a dashboard can then check that they are counting the same thing.
 
 ## Artificial intelligence and machine learning
 

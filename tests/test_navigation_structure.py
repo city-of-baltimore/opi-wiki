@@ -105,3 +105,20 @@ def test_major_sections_define_explicit_nav_titles() -> None:
     for nav_file, expected_title in NAV_TITLE_EXPECTATIONS.items():
         nav_text = nav_file.read_text(encoding="utf-8")
         assert f"title: {expected_title}" in nav_text
+
+
+def test_bic_program_and_data_products_have_distinct_navigation() -> None:
+    """Readers find the program under Programs and its tools under Products."""
+
+    work = REPO_ROOT / "docs/what-we-do"
+    program = "baltimore-intelligence-center"
+    programs = (work / "programs/.pages").read_text(encoding="utf-8")
+    products = (work / "products/.pages").read_text(encoding="utf-8")
+    assert program in programs
+    assert program not in products
+    assert "baltimore-city-data-platform.md" in products
+    assert (work / "programs" / program / ".metadata.yml").is_file()
+    catalog = (work / "products/index.md").read_text(encoding="utf-8")
+    assert f"../programs/{program}/index.md" in catalog
+    for anchor in ("neighborhood-intelligence", "digital-twin"):
+        assert f"../programs/{program}/architecture-and-roadmap.md#{anchor}" in catalog

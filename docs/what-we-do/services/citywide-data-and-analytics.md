@@ -18,15 +18,15 @@ Bring the decision your agency needs to make, how staff handle it today, and the
 2. Check how each report treats duplicate entries, referrals, missing values, and corrections.
 3. Compare a few records with the source agency. Document what changed and how that affects the conclusion.
 
-[Ask OPI for help](../how-to-engage-opi.md) with the question, links to any public reports, and the dates that concern you. Leave private records out of the message.
+When you [ask OPI for help](../how-to-engage-opi.md), tell us what decision you need to make and where the figures disagree. Include the dates, the area and links to any public reports. Leave private records out of the message.
 
 ## The goal
 
-Give people a common understanding of what City data mean and when they can use them.
+Help people understand what City data mean and when they can use them.
 
 ## What this means for people
 
-Residents can see how the City measures a service. Agency staff can reuse a calculation and explain its limits to someone else.
+Residents can check how the City measures a service. Agency staff can explain how they calculated a result, what remains uncertain and who can correct an error.
 
 ## Priority outcomes
 

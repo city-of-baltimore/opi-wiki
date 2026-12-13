@@ -13,10 +13,12 @@ OPI helps Baltimore agencies set priorities, measure performance, improve servic
 
 ## Programs
 
-Our [programs](programs/index.md) include [CitiStat](programs/citistat/index.md), [Data Governance](programs/data-governance/index.md), [Open Data](programs/open-data/index.md), and the [Citywide Data Network](programs/citywide-data-network/index.md).
+Our [programs](programs/index.md) include [CitiStat](programs/citistat/index.md), [Data Governance](programs/data-governance/index.md), [Open Data](programs/open-data/index.md) and the [Citywide Data Network](programs/citywide-data-network/index.md).
+
+The [Baltimore Intelligence Center](programs/baltimore-intelligence-center/index.md) program helps OPI expand the [Baltimore City Data Platform](products/baltimore-city-data-platform.md) and launch new products that use City data.
 
 ## Products
 
-Use the [Baltimore City Performance Portal](products/baltimore-city-performance-portal.md) to see agency plans and measures or the [Baltimore 311 Explorer](products/baltimore-311-explorer.md) to explore requests. Learn how the [Baltimore City Data Platform](products/baltimore-city-data-platform.md) supports shared data and what the [Baltimore Intelligence Center](products/baltimore-intelligence-center/index.md) is designed to do.
+Use the [Baltimore City Performance Portal](products/baltimore-city-performance-portal.md) to see agency plans and measures or the [Baltimore 311 Explorer](products/baltimore-311-explorer.md) to explore requests. See [products in development](products/index.md#products-in-development).
 
 See [how work moves through OPI](../how-we-work/how-work-moves-through-opi.md) for responsibilities across teams.

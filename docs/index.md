@@ -23,8 +23,8 @@ An agency can bring a question directly to OPI or raise it through [CitiStat](wh
 
 - [Teams](about-us/our-teams/index.md) are the people who do the work.
 - [Services](what-we-do/services/index.md) describe what each team offers agencies and the office.
-- [Programs](what-we-do/programs/index.md) include CitiStat, Data Governance, Open Data, and the Citywide Data Network.
-- [Products](what-we-do/products/index.md) include the Performance Portal, the Data Platform, the Intelligence Center, and the [Baltimore 311 Explorer](what-we-do/products/baltimore-311-explorer.md).
+- [Programs](what-we-do/programs/index.md) include CitiStat, the [Baltimore Intelligence Center](what-we-do/programs/baltimore-intelligence-center/index.md), Data Governance, Open Data and the Citywide Data Network.
+- [Products](what-we-do/products/index.md) include the Performance Portal, the Data Platform and the [Baltimore 311 Explorer](what-we-do/products/baltimore-311-explorer.md).
 
 ## Working at OPI
 
