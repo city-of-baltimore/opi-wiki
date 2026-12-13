@@ -1,20 +1,20 @@
 # Digital Product Methodology
 
-{{ page_header(summary="How the Innovation Lab decides when software would help, tests it with users and plans for support after launch.", category="METHOD GUIDE") }}
+{{ page_header(summary="How Data & Analytics and the Innovation Lab decide what to build, test it with users and plan for support.", category="METHOD GUIDE") }}
 
 ## Start with the service { #start-with-the-service-not-the-screen }
 
 Where do people get stuck? A request can sit for days if two offices each expect the other to act. Before building a new screen, find out whether agreeing on who acts next would solve the problem.
 
-The Innovation Lab leads this work with agencies, Data & Analytics, BCIT and AdminOps. Any City team can use the method for a resident portal, a field collection tool, a staff application or a dashboard that helps staff act on a case.
+Data & Analytics and the Innovation Lab use the same method to manage products. Either team can lead. Choose the lead with the agency based on who will use the product, what they need to do and who can support it over time.
 
 ## The work, phase by phase
 
 ### Frame the problem
 
-At intake, ask what the agency has tried. Could a change in procedure, training or procurement address the problem? A Stat, a data product or a decision memo may be a better next step.
+At intake, ask what the agency has tried. Could a change in procedure, training or procurement address the problem? If the issue needs a decision from City leaders, consider a Stat or a decision memo.
 
-If software would help, write a short brief.
+If a data product or application would help, write a short brief.
 
 - Who requested the change, which agencies are involved and who will use the product?
 - What task or decision should get easier? How will the team know it has improved?
@@ -27,7 +27,7 @@ Walk through the service with the people who use and deliver it. Map what a resi
 
 ### Design the product
 
-Design how the product works before deciding how it looks. Sketch the main steps and the decisions users and staff need to make. Include permissions, status changes, notifications, and ways to recover from an error. Test the first design with users while it is still easy to change.
+Design how the product works before deciding how it looks. Sketch the main steps and the decisions users and staff need to make. Include permissions, status changes, notifications, and ways to recover from an error. For a shared dataset, give staff a sample and ask them to calculate a measure. Can they tell which records to count? Test the first design while it is still easy to change.
 
 ### Build it
 
@@ -43,7 +43,7 @@ Check usability, accessibility, security, performance, data quality, permissions
 
 ### Who decides whether to release?
 
-The product owner brings a recommendation and the evidence behind it. Confirm who has authority to approve the release, which agency staff will support it, and whether the relevant technology, data, and security reviews are complete. Record the decision, unresolved issues, and conditions for proceeding or pausing.
+The product owner brings a recommendation and the evidence behind it. If the product needs more funding, identify who can commit those resources. Confirm who has authority to approve the release, which agency staff will support it, and whether the relevant technology, data, and security reviews are complete. Record the decision, unresolved issues, and conditions for proceeding or pausing.
 
 ### Launch and sustain
 
@@ -55,16 +55,17 @@ Teams can map services on a shared whiteboard, prototype interfaces in Figma, an
 
 ## Publications are a separate track
 
-Reports, playbooks, and briefs need writing, fact-checking, editorial review, accessible layout, and publication approval. Use the product process when people will interact with software to complete a task.
+Reports, playbooks, and briefs need writing, fact-checking, editorial review, accessible layout, and publication approval. Use the product process for a tool or dataset people will rely on to do their work.
 
 ## Who owns what
 
 | Role | Responsibility |
 | --- | --- |
-| Innovation Lab | Leads discovery, design, prototyping, and testing with users. |
-| Product owner | Sets priorities for the product and recommends whether to release it. |
-| Agency sponsor | Confirms who will use and support the product. The agency decides whether to adopt the change. |
-| Data & Analytics | Prepares shared datasets and reviews definitions, quality, and appropriate use. The source agency corrects its records. |
+| Product owner | Sets priorities, maintains the roadmap and recommends whether to release the product. |
+| Innovation Lab | Leads service design. Builds and tests tools with the people who use them. |
+| Data & Analytics | Develops data products and maintains shared datasets, definitions and quality checks. The source agency corrects its records. |
+| Agency sponsor | Decides whether the agency will adopt the change and names the person who will run the service, train staff and handle exceptions. |
+| Technical operator | Runs the product, monitors it and responds when it fails. Agree on who takes support requests and how to reach the operator. |
 | BCIT | Advises on City technology requirements and reviews infrastructure, identity, and security within its authority. |
 | AdminOps | Coordinates [public updates and partner communications](../directors-office/index.md#communications-and-partnerships) with the teams responsible for the facts. |
 
@@ -78,6 +79,8 @@ Check whether staff can maintain the product, keep its data current and respond 
 
 ## Working across agencies
 
-The Innovation Lab leads product discovery, design, and implementation with the agency. Performance helps coordinate agreed steps across departments. Before launch, record who supports users, maintains the product, fixes errors and approves changes. If those responsibilities are split, agree on how to report a problem.
+Suppose a field application shows fewer open cases than an agency report. Check the dates and filters first. If the source record is wrong, the agency corrects it. If the shared dataset drops cases, its maintainer fixes the problem. If the data are current but the application shows yesterday’s list, the application operator investigates.
+
+Before launch, give staff one place to report a discrepancy. Record who will trace it, who can fix each part and who will tell staff what changed or why the counts differ. Performance can help coordinate follow-up when several agencies have agreed on the steps.
 
 See [How Work Moves Through OPI](../../../how-we-work/how-work-moves-through-opi.md#accepting-a-handoff) and the [Tiger Teams Playbook](../../../resources/reference/tiger-teams-playbook.md).

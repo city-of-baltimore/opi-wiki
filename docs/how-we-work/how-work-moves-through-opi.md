@@ -73,7 +73,7 @@ with the sponsor while the existing owner continues follow-up.
 
 ## Function boundaries
 
-The Lab leads design for tools people use to deliver a service. Data & Analytics leads shared datasets and analytical products. For products that combine both, agree on who owns the user experience, the underlying data, and ongoing support. Include Baltimore City Information Technology (BCIT) when enterprise technology or security decisions are needed.
+The Lab leads design for tools people use to deliver a service. Data & Analytics leads shared datasets and analytical products. For a product that combines both, [choose one product owner](../about-us/our-teams/innovation-lab/digital-product-methodology.md#who-owns-what) and agree on who maintains the data, runs the application and supports users. Include Baltimore City Information Technology (BCIT) when enterprise technology or security decisions are needed.
 
 The Senior Portfolio Manager tracks OPI commitments across the office. The service lead and agency owner remain responsible for delivery. The Chief of Staff leads AdminOps.
 

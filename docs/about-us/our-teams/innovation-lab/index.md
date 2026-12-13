@@ -1,8 +1,6 @@
 # Innovation Lab
 
-The Innovation Lab is Baltimore's in-house civic innovation team. It works across agencies on the Mayor's priority challenges, using human-centered design, data, and disciplined delivery to turn service problems into solutions residents and staff actually use.
-
-The Lab adds research, design, and technical capacity to agency teams. People who use and deliver the service help shape the work from the beginning. The agency decides what to adopt and how to run it.
+The Innovation Lab is Baltimore’s in-house civic innovation team. It works with agencies on the Mayor’s priorities. When residents have to submit the same information twice, for example, the Lab can trace where it gets lost and help staff test a simpler process. The agency decides what to adopt and how to run it.
 
 Innovation Program Manager {{ role_holder("Innovation Program Manager") }} leads the Lab and reports to the Deputy Chief Data Officer. {{ role_holder("Project Manager") }} serves as product manager for the Lab and [Data & Analytics](../data-and-analytics/index.md). The Lab also works with the Civic Designer on the data team.
 
@@ -23,7 +21,7 @@ The [Path to Public Innovation Toolkit](https://publicinnovation.jhu.edu/program
 
 ## What the Lab owns
 
-The Innovation Lab is both a team and an [OPI service](../../../what-we-do/services/innovation-lab.md). The team leads service design, user research, product discovery, prototypes, pilots, and [digital product development](digital-product-methodology.md). It leads [Tiger Teams](../../../resources/reference/tiger-teams-playbook.md) when a priority problem calls for sustained investigation, testing, and help with implementation.
+The Innovation Lab is both a team and an [OPI service](../../../what-we-do/services/innovation-lab.md). The team leads service design, user research and pilots. It shares [product management](digital-product-methodology.md) with Data & Analytics. It leads [Tiger Teams](../../../resources/reference/tiger-teams-playbook.md) when a priority problem calls for sustained investigation, testing, and help with implementation.
 
 ## Who commits staff and who runs the service?
 

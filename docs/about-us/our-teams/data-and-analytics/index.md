@@ -2,7 +2,7 @@
 
 OPI’s Data & Analytics team works with agencies to prepare shared datasets, build maps and publish information people can use. When two reports give different answers about the same service, the team helps trace the difference. The agency that maintains the original record corrects it when something is wrong.
 
-Deputy Chief Data Officer {{ role_holder("Deputy Chief Data Officer") }} oversees the team and the [Innovation Lab](../innovation-lab/index.md). Both team managers and {{ role_holder("Project Manager") }}, the product manager for both teams, report directly to the Deputy Chief Data Officer.
+Deputy Chief Data Officer {{ role_holder("Deputy Chief Data Officer") }} oversees the team and the [Innovation Lab](../innovation-lab/index.md). Both team managers report directly to the Deputy Chief Data Officer. {{ role_holder("Project Manager") }} also reports to the Deputy Chief Data Officer and manages products for both teams.
 
 [Data staff and roles](../team-and-roles.md#data-and-analytics) · [Organization chart](../org-structure.md#data-and-innovation)
 
@@ -11,6 +11,8 @@ Deputy Chief Data Officer {{ role_holder("Deputy Chief Data Officer") }} oversee
 The team runs the [Baltimore City Data Platform](../../../what-we-do/products/baltimore-city-data-platform.md). Through the [Baltimore Intelligence Center](../../../what-we-do/programs/baltimore-intelligence-center/index.md) program, the team works with agencies to prepare more datasets for reuse in new products.
 
 Engineers check incoming records for errors and document how the data change. They help staff trace a measure to its source, definition, owner and last update. A CitiStat analyst and a developer building a dashboard can then check that they are counting the same thing.
+
+Data & Analytics can lead a product that other teams rely on, such as a shared dataset. See [how Data & Analytics and the Lab choose a lead and divide support](../innovation-lab/digital-product-methodology.md).
 
 ## Artificial intelligence and machine learning
 

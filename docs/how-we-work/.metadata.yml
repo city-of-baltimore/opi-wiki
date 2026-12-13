@@ -2,4 +2,4 @@ defaults:
   owner: Chief of Staff
   last_reviewed: 2026-12-13
   next_review: 2027-01-31
-  change_log: Simplified the guide links and restored software release notes, data needs and operating instructions to handoffs.
+  change_log: Clarified how to assign responsibility for a product that combines data and an application.

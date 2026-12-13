@@ -2,4 +2,4 @@ defaults:
   owner: Executive Director and Chief Data Officer
   last_reviewed: 2026-12-13
   next_review: 2027-01-31
-  change_log: Separated the BIC program from the platform and products, with an example of tracing a corrected date.
+  change_log: Distinguished missed collection reports from neighborhood comparisons in the 311 Explorer.

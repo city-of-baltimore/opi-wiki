@@ -6,7 +6,7 @@ The [Performance team](../../about-us/our-teams/performance/index.md) helps agen
 
 ### Agency performance planning
 
-Performance helps an agency describe its services, choose measures, set targets, and decide how often managers will check results. For help with a plan, bring the service goal, any existing measure, and the questions you still need to resolve. You can [look up published agency plans](../products/baltimore-city-performance-portal.md#find-an-agency-plan) by fiscal year.
+Performance helps an agency describe its services, choose measures, set targets, and decide how often managers will check results. You can ask for planning help without scheduling a CitiStat session. Bring the service goal, any existing measure, and the questions you still need to resolve. You can [look up published agency plans](../products/baltimore-city-performance-portal.md#find-an-agency-plan) by fiscal year.
 
 ### CitiStat
 
