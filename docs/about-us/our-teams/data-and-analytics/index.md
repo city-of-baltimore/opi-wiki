@@ -2,9 +2,9 @@
 
 OPI’s Data & Analytics team works with agencies to prepare shared datasets, build maps and publish information people can use. When two reports give different answers about the same service, the team helps trace the difference. The agency that maintains the original record corrects it when something is wrong.
 
-Deputy Chief Data Officer {{ role_holder("Deputy Chief Data Officer") }} oversees the team and the [Innovation Lab](../innovation-lab/index.md). The Project Manager and both teams’ managers report to the Deputy Chief Data Officer.
+Deputy Chief Data Officer {{ role_holder("Deputy Chief Data Officer") }} oversees the team and the [Innovation Lab](../innovation-lab/index.md). Both team managers and {{ role_holder("Project Manager") }}, the product manager for both teams, report directly to the Deputy Chief Data Officer.
 
-[Data staff and roles](../team-and-roles.md#data-and-analytics) · [Organization chart](../org-structure.md)
+[Data staff and roles](../team-and-roles.md#data-and-analytics) · [Organization chart](../org-structure.md#data-and-innovation)
 
 ## The Data Platform and the Baltimore Intelligence Center
 

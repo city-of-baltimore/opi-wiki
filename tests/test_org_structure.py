@@ -51,11 +51,12 @@ def test_leadership_chart_renders_the_full_org() -> None:
     assert chart.index("Deputy Chief Data Officer") < chart.index("Gabriel Watson")
     # The chart names each supervisor in reading order, including on mobile.
     groups = chart.split('class="opi-org-chart__supervisor">Reporting to ')[1:]
-    assigned = {
-        group.split("<", 1)[0]: group
-        for group in groups
-        if not group.startswith("Dartanion Swift-Williams")
-    }
+    assigned = {group.split("<", 1)[0]: group for group in groups}
+    assert len(assigned) == len(groups)
+    executive = assigned["Dartanion Swift-Williams"]
+    for name in ("Roberto Herbruger", "Rakeim Young", "Danny Heller", "Dr. Nichole Stewart"):
+        assert name in executive
+    assert "Gabriel Watson" not in executive
     assert "Audrey Randazzo" in assigned["Rakeim Young"]
     assert "Roberto Herbruger" not in assigned["Rakeim Young"]
     assert "Dr. Griffin Riddler" in assigned["Danny Heller"]
@@ -63,10 +64,14 @@ def test_leadership_chart_renders_the_full_org() -> None:
     assert "Rashaad Tillery" in assigned["Darren Lu"]
     assert "Selenea Gibson" in assigned["Dr. Dylan Hayden"]
     assert "Chiemeka Okeoma" in assigned["Gabriel Watson"]
-    deputy_reports = [g for g in groups if g.startswith("Dr. Nichole Stewart")]
-    assert "Mallory Screws" in deputy_reports[0]
-    assert "Dr. Dylan Hayden" in deputy_reports[0]
-    assert "Gabriel Watson" in deputy_reports[1]
+    deputy_reports = assigned["Dr. Nichole Stewart"]
+    for name in ("Dr. Dylan Hayden", "Mallory Screws", "Gabriel Watson"):
+        assert name in deputy_reports
+    assert deputy_reports.count('class="opi-org-chart__node"') == 3
+    assert "Product management for both teams" in deputy_reports
+    assert chart.count("Mallory Screws") == 1
+    assert "Dr. Dylan Hayden" not in assigned["Gabriel Watson"]
+    assert "Gabriel Watson" not in assigned["Dr. Dylan Hayden"]
     assert chart.count("(Vacant)") == 3
     # Contractors are excluded from the organization source and chart.
     assert "Byron Roelofsz" not in chart
@@ -94,6 +99,13 @@ def test_team_roles_table_lists_people_with_role_summaries() -> None:
         "Executive Director and Chief Data Officer |"
     ) in roles
     assert "| Rashaad Tillery | CitiStat Inspector | CitiStat Program Manager |" in roles
+    assert roles.count("| Mallory Screws |") == 1
+    assert (
+        "| Mallory Screws | Project Manager | Deputy Chief Data Officer | "
+        + render_inert_markdown_text(
+            "Manages products for Data & Analytics and the Innovation Lab."
+        )
+    ) in roles
     assert "| Gabriel Watson | Innovation Program Manager | Deputy Chief Data Officer |" in roles
     assert roles.index("## Performance") < roles.index("Rashaad Tillery") < roles.index("## Data")
     assert (f"| {render_inert_markdown_text('(Vacant)')} | CitiStat Analyst |") in roles

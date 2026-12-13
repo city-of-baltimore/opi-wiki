@@ -48,6 +48,7 @@ ORG_CHART_NAMES = (
     "Dr. Nichole Stewart",
     "Darren Lu",
     "Dr. Dylan Hayden",
+    "Mallory Screws",
     "Danny Heller",
     "Gabriel Watson",
     "Xander Jake de los Santos",

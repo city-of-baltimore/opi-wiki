@@ -100,6 +100,7 @@ def test_org_chart_exposes_the_expected_visible_hierarchy() -> None:
     page = _EvaluationPage(
         {
             "chartVisible": True,
+            "peersAligned": True,
             "chartNames": list(ORG_CHART_NAMES),
             "counts": {
                 "mayor": 1,
@@ -121,6 +122,7 @@ def test_org_chart_reports_missing_names_and_hierarchy_drift() -> None:
     page = _EvaluationPage(
         {
             "chartVisible": False,
+            "peersAligned": False,
             "chartNames": [],
             "counts": {
                 "mayor": 0,
@@ -135,7 +137,8 @@ def test_org_chart_reports_missing_names_and_hierarchy_drift() -> None:
 
     issues = _check_org_chart_state(page, "dark", "instant navigation")
 
-    assert len(issues) == 3
+    assert len(issues) == 4
     assert "no visible dimensions" in issues[0]
-    assert "leadership names were not visible" in issues[1]
-    assert "hierarchy counts" in issues[2]
+    assert "direct reports were misaligned" in issues[1]
+    assert "leadership names were not visible" in issues[2]
+    assert "hierarchy counts" in issues[3]

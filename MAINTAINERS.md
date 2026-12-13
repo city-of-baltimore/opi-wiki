@@ -333,6 +333,11 @@ Director. In any portfolio with a `manager`, `direct_staff` report to the lead
 and `staff` report to that manager. Without a manager, `staff` report to the
 lead. The Innovation Program Manager reports to the Deputy Chief Data Officer.
 
+The chart groups people by supervisor across team boundaries. The Deputy Chief
+Data Officer has three direct reports. The Project Manager manages
+products for both Data & Analytics and the Innovation Lab. Keep that position in
+the directory once, with Data & Analytics, and show both teams in its summary.
+
 The organization loader is an exact allowlist, not a blacklist. Unknown fields,
 missing or mistyped values, duplicate YAML keys, and drift from the four canonical
 teams fail `scripts/check_organization_data.py` in hosted CI. The nested shape

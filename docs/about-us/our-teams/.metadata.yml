@@ -2,7 +2,7 @@ defaults:
   owner: Executive Director and Chief Data Officer
   last_reviewed: 2026-12-13
   next_review: 2027-01-31
-  change_log: Restored the Data & Analytics team name and clarified its role in the Baltimore Intelligence Center program.
+  change_log: Grouped direct reports by supervisor and clarified the Project Manager’s work across Data & Analytics and the Innovation Lab.
 
 pages:
   org-structure.md:
