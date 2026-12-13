@@ -27,13 +27,13 @@ SMOKE_TARGETS = (
     ),
     BrowserSmokeTarget(
         "What We Do",
-        "/what-we-do/services/cross-agency-delivery/",
-        "Cross-Agency Delivery",
+        "/what-we-do/services/innovation-lab/",
+        "Innovation Lab",
     ),
     BrowserSmokeTarget("Resources", "/resources/reference/glossary/", "Glossary"),
 )
-TABLE_FOCUS_SOURCE_PATH = "/what-we-do/services/cross-agency-delivery/"
-TABLE_FOCUS_TARGET_PATH = "/what-we-do/services/cross-agency-delivery/service-definition/"
+TABLE_FOCUS_SOURCE_PATH = "/what-we-do/services/"
+TABLE_FOCUS_TARGET_PATH = "/resources/reference/service-crosswalk/"
 TABLE_READY_SELECTOR = '.md-typeset__scrollwrap[tabindex="0"]'
 ORG_SOURCE_PATH = "/how-we-work/organization/"
 ORG_TARGET_PATH = "/how-we-work/organization/org-structure/"

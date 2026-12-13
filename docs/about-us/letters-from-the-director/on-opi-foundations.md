@@ -1,5 +1,9 @@
 # On OPI Foundations
 
+**Reading note.** For the current guide, see [what OPI does](../../what-we-do/index.md) or [suggest a correction](../../resources/contributing.md).
+
+---
+
 {{ page_header(summary="Why we're publishing this body of work, and what it's for.") }}
 
 **Better Government Is a Discipline**

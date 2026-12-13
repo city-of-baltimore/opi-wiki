@@ -39,7 +39,7 @@ def test_smoke_targets_cover_each_major_section() -> None:
     assert [target.path for target in SMOKE_TARGETS] == [
         "/about-us/operating-principles-and-culture/",
         "/how-we-work/how-work-moves-through-opi/",
-        "/what-we-do/services/cross-agency-delivery/",
+        "/what-we-do/services/innovation-lab/",
         "/resources/reference/glossary/",
     ]
 

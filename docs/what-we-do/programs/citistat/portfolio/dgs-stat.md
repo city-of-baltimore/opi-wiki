@@ -1,44 +1,21 @@
 # DGS Stat
 
-{{ page_header(summary="CitiStat brief for DGS.") }}
+{{ page_header(summary="When a repair order closes, can the agency use its building or vehicle again?") }}
 
-| **Field**                      | **Value**                                                                                                                                            |
-|--------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Government Cluster             | Operations and Infrastructure                                                                                                                        |
-| Stat Type                      | Agency Stat                                                                                                                                          |
-| Executive Sponsor / Authorizer | Deputy Mayor for Operations                                                                                                                          |
-| Primary Agency / Agencies      | Department of General Services                                                                                                                       |
-| OPI lead                        | OPI-operated / Performance Team                                                                                                                      |
-| Core Data Product              | Facilities and fleet readiness dashboard                                                                                                             |
+The Department of General Services (DGS) supports City facilities and vehicles. A work order can stay open after a vendor finishes a repair. A closed order can also leave a crew waiting for the vehicle to return.
 
-## Purpose
+The [2025 report, page 17](https://www.baltimorecity.gov/media/document/citistat-annual-report-20250pdf#page=19) describes DGS checking maintenance requests open for more than 90 days to see whether the work was already complete.
 
-DGS Stat focuses on the buildings, fleet, facilities, energy, and internal services that City agencies rely on to deliver public services. Residents rarely see DGS directly, but they feel it when facilities, vehicles, and equipment are not ready.
+## What to check
 
-## Staff Purpose
+Compare the date of the request, the vendor’s record and the date the agency could use the asset again. Separate delays for parts, labor or contracts from time spent updating records. Include preventive maintenance and urgent facility needs.
 
-Staff use DGS Stat to manage facilities work orders, fleet readiness, preventive maintenance, vendor performance, emergency facility needs, and customer agency support.
+## What to decide and bring back
 
-## Core Management Questions
+If staff are waiting for repairs, identify which delay is costing the most days of service. If records are lagging, agree how vendors will confirm completion. Check whether more vehicles are available for scheduled routes or the affected building is usable again.
 
-- Are facilities and fleet assets ready to support agency operations?
-- Where are aged work orders, vendor delays, or preventive maintenance gaps affecting service delivery?
-- Which customer agencies are experiencing recurring support issues?
-- What investments or process changes would reduce downtime and rework?
+## Read alongside
 
-## Starter Focus Areas
+For a replacement that requires a major investment, see [Capital Stat](capital-stat.md).
 
-- Aged facilities work orders and vendor documentation
-- Fleet readiness and replacement planning
-- Facility emergency response and customer agency service expectations
-
-## Standard Artifacts and Data Products
-
-- Pre-meeting memo, Stat deck, follow-up memo, and follow-up tracker.
-- Core data product: Facilities and fleet readiness dashboard.
-
-## Tiger Team / Delivery Triggers
-
-- Facility or fleet issue affecting multiple agencies or public service continuity
-- Vendor performance problem requiring procurement or contract action
-- Facilities data quality issue requiring system or process correction
+See the [CitiStat Portfolio](index.md) for related briefs and the [follow-up memo outline](../templates.md#template-3-follow-up-memo) for recording commitments.

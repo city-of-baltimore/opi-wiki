@@ -1,63 +1,34 @@
 # About the Innovation Lab
 
-{{ page_header(summary="Baltimore's in-house civic innovation team, and how the city turns priority challenges into tested, adopted service improvements.", category="ABOUT · TEAM") }}
+{{ page_header(summary="Agency staff know what can go wrong on a busy shift. Lab researchers, designers and developers work with them to try a change before people have to rely on it.", category="ABOUT · TEAM") }}
 
-The Innovation Lab is Baltimore's in-house civic innovation team. It works across agencies on the Mayor's priority challenges, using human-centered design, data, and disciplined delivery to turn service problems into solutions residents and staff actually use.
+In its [September 2026 update](https://www.linkedin.com/pulse/office-performance-innovation-september-coyte), OPI described how the Lab prepared views of upcoming building inspections for the Baltimore City Fire Department. Imagine testing a change to a list like that.
 
-The Lab works like an in-house innovation consultancy, not a department that runs services. It facilitates and coaches agency partners through a design-and-delivery process; it does not manage, and is not managed by, the departments it supports. It adds to existing capacity, designs with residents and frontline staff, and hands a working improvement to the agency that will own it.
+## What happens when an inspection moves?
 
-## What the Lab does
+A researcher might ask a supervisor to show how they plan a shift. What happens if someone reschedules a visit after the supervisor prints the list? How does the inspector find out?
 
-The Lab does design research and problem framing: frontline listening, journey maps, service blueprints, root-cause analysis, and reframing the problem. It handles product discovery and management, and it designs and builds digital products, including resident-facing tools, operational workflow tools, and data-collection systems, built to be accessible and secure.
+A designer can sketch a way to mark changed visits. A developer can check how soon a new date reaches the list. An inspector can try finding the next stop using the revised view. A supervisor can say whether the change would also work for the next shift.
 
-It runs applied AI pilots, responsible use cases that improve a real decision or service, under the City's [responsible-AI review](../data-and-analytics/data-governance-framework.md). It runs design and innovation sprints, time-boxed engagements that bring agencies, residents, designers, engineers, and analysts together to diagnose, prototype, and pilot. And it builds reusable patterns through a shared design system while using and adapting the [Public Innovation Toolkit](https://publicinnovation.jhu.edu/) to Baltimore's work.
+If the delay starts in the source records, the agency and [Data Governance & Analytics](../data-and-analytics/about-data-analytics.md) can trace it together. A clearer label alone would still leave the inspector with yesterday’s information.
 
-## How the Lab works: the Public Innovation Toolkit
+## How to plan a test
 
-The Lab runs a four-phase method and adapts it to each challenge:
+The Lab adapts the [Path to Public Innovation Toolkit](https://publicinnovation.jhu.edu/programs/the-path/toolkit/) from the Bloomberg Center for Public Innovation at Johns Hopkins University. Here’s how its four phases can guide the inspection example.
 
-1. Aim: set an ambitious, measurable mission for a priority challenge, so a portfolio of work points at one resident outcome instead of scattering across projects.
-2. Design: understand and reframe the problem through design research with the residents and staff closest to it, then generate solutions through structured ideation and co-design.
-3. Activate: build a portfolio of initiatives, prototype them cheaply, pilot the promising ones in real conditions, and scale what works.
-4. Sustain: hand the improvement to the agency that owns it, with the documentation, training, and routines to keep it running after the Lab steps back.
+1. Choose a result. Can staff find the latest assignment before they set out?
+2. Watch how staff handle a change now. Include someone who depends on a printed list.
+3. Test a sketch with staff. With agency approval, try a small pilot and check which changes still get missed.
+4. Agree on how the agency will train staff, report errors and check later shifts.
 
-Every engagement starts with the same five questions, and the Lab designs for handoff from day one: What problem are we solving? Who experiences it? What decision or workflow will change? What does success look like? Who will own the product after launch?
+When the change involves software, the [Digital Product Methodology](digital-product-methodology.md) covers testing, release decisions and ongoing support.
 
-The Lab is honest enough to say when the right answer is not a product. Sometimes it is a policy change, a staffing decision, or a better routine, and naming that is part of the work.
+## Who commits staff and who runs the service?
 
-## The team
+The Innovation Program Manager leads the Lab. The Deputy Chief Data Officer oversees its portfolio. The Lab recommends what work to take on and the Executive Director decides what OPI can commit. The agency decides how to operate its service.
 
-The team is small and multidisciplinary. Its current roster and role summaries
-are maintained on [Team and Roles](../team-and-roles.md). Its work combines
-civic design, data analysis, equity and engagement in design, delivery and
-change management, engineering, operations, and storytelling.
+The Lab leads intensive improvement work and [Tiger Teams](../../../resources/reference/tiger-teams-playbook.md#when-to-use-a-tiger-team). Existing teams transfer individually. Confirm the sponsor, the agency official responsible for operations, the receiving Lab lead and available staff time. The current owner keeps each commitment and date until the receiving lead accepts that work.
 
-## What the Lab owns
+The agency and sponsor decide what to adopt within their authority. Agree who will answer questions and fix problems after a test. Continued OPI support for a product needs an explicit decision.
 
-- Human-centered and service design; product discovery and management.
-- Resident and staff engagement and research.
-- Prototypes, pilots, and in-house digital products, including operational and data-collection tools.
-- Responsible-AI pilots focused on service improvement.
-- The design system and the Lab's service-design and product methods.
-
-## What the Lab does not own
-
-The Lab does not own agency operations or the long-term running of the tools it builds; it hands those off with a sustainment plan. It does not hold cross-agency coordination authority. That belongs to [Cross-Agency Delivery](../../../what-we-do/services/cross-agency-delivery/index.md), the service OPI draws on across all its teams, and when that service charters a Tiger Team, the Lab supplies method and people to it. The [Performance](../performance/index.md) team owns the performance method and operates CitiStat day to day. Data governance, KPI definitions, and open data belong to [Data and Analytics](../data-and-analytics/index.md). Enterprise infrastructure, security, and production environments belong to BCIT.
-
-## How the Lab partners across OPI
-
-The Lab is OPI's hands-on build team, and it works through the other services rather than around them. CitiStat shows where a service is falling short. Data and Analytics provides the evidence, datasets, and platform its products run on. Cross-Agency Delivery coordinates when multiple agencies must move together. AdminOps carries intake, resident and Council communications, and the publication channel that sustains the gain.
-
-## What success looks like
-
-- Priority service flows show higher task success and lower abandonment; rework, repeat contacts, and backlogs drop.
-- The tools the Lab ships have clear owners, documentation, and sustained support after it steps back.
-- AI pilots improve real operations responsibly, with evaluation and human oversight.
-- A small portfolio of credible, visible wins ships each year.
-
-## Read alongside
-
-- [Digital Product Methodology](digital-product-methodology.md): how the Lab designs and ships digital products.
-- [Tiger Teams Playbook](../../../resources/reference/tiger-teams-playbook.md): the time-boxed delivery model.
-- [Cross-Agency Delivery](../../../what-we-do/services/cross-agency-delivery/index.md): the service that coordinates multi-agency work.
-- [On Innovation and Civic Design](../../letters-from-the-director/on-innovation-and-civic-design.md): the Director's letter on why this work matters.
+See the [Innovation Lab service](../../../what-we-do/services/innovation-lab.md) for what to share when you bring OPI a problem.

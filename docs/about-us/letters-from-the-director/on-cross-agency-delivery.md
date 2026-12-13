@@ -1,5 +1,9 @@
 # On Cross-Agency Delivery
 
+**Reading note.** This letter uses the former service name. For help today, see [working across agencies](../../how-we-work/how-work-moves-through-opi.md#working-across-agencies) and [agreeing on a handoff](../../how-we-work/how-work-moves-through-opi.md#accepting-a-handoff).
+
+---
+
 {{ page_header(summary="Why some of the city's most important problems can only be solved across agency boundaries.") }}
 
 **The Work Lives in the Seams**

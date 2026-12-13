@@ -1,47 +1,21 @@
 # DOT Stat
 
-{{ page_header(summary="CitiStat brief for DOT.") }}
+{{ page_header(summary="What would make a particular crossing easier to use safely?") }}
 
-| **Field**                      | **Value**                                                                                                       |
-|--------------------------------|-----------------------------------------------------------------------------------------------------------------|
-| Government Cluster             | Operations and Infrastructure                                                                                   |
-| Stat Type                      | Place-based Stat (operating agency)                                                                             |
-| Executive Sponsor / Authorizer | Deputy Mayor for Operations                                                                                     |
-| Session chair                  | City Administrator                                                                                              |
-| Primary Agency / Agencies      | Department of Transportation                                                                                    |
-| OPI lead                        | OPI-operated / Performance Team                                                                                 |
-| Core Data Product              | Transportation operations dashboard, with a corridor and intersection safety map                               |
+The Department of Transportation (DOT) can examine one intersection or corridor alongside its citywide work on traffic safety, parking, lighting, resurfacing and mobility. Start with a specific concern, such as people running out of time to cross.
 
-DOT is one of the operating agencies moving to the [place-based model](../strategic-framework.md#the-place-based-model), alongside Housing. **Place is the primary unit of action:** each session takes one outcome, no more than two geographies, and two or three operational pressure points, rather than touring every transportation metric citywide.
+The [2025 report, pages 22–23](https://www.baltimorecity.gov/media/document/citistat-annual-report-20250pdf#page=24) illustrates a different transportation question. Staff compared two streetlight inventories and found lights on one list that were missing from the other. A map needs checking before it guides repairs.
 
-## Purpose
+## What to check
 
-DOT Stat works Baltimore's transportation outcomes where they are worst on the map: traffic safety on the high-injury network, plus the streets, parking, traffic calming, streetlights, resurfacing, and mobility infrastructure that shape a corridor's conditions. Citywide averages can improve while the most dangerous corridors stay stuck; place-based sessions concentrate attention where the need is greatest.
+Compare crashes, 311 reports, inspections and field observations for the same location and time period. Ask people who use the crossing what happens at different times of day. Check whether the records describe the same signal or street segment.
 
-## Staff Purpose
+## What to decide and bring back
 
-Staff use DOT Stat to pick a priority corridor or intersection, diagnose why conditions are not moving using data and field intelligence, deploy resources against a small number of pressure points, and follow through until the place improves for residents, commuters, businesses, and neighborhoods.
+Ask DOT which change fits the evidence and who can authorize it. If the agency changes signal timing, observe the crossing again at comparable times. Use an appropriate period of crash data before drawing a conclusion about longer-term safety.
 
-## Core Management Questions
+## Read alongside
 
-- For the priority outcome, which corridors or intersections carry the most concentrated harm or service gap?
-- What do crash, 311, asset, and inspection data show about the chosen geography, and what caveats should the room understand?
-- Which two or three pressure points, such as signal timing, striping, enforcement, or maintenance, would most change conditions there?
-- What decision or cross-agency resource does the place need that only executive attention can unlock?
+See [how to choose a place for review](../strategic-framework.md#the-place-based-model).
 
-## Starter Focus Areas
-
-- Traffic safety on the high-injury network: a priority corridor or intersection cluster
-- Traffic calming and parking enforcement targeted to the priority geography
-- Streetlight, pothole, and resurfacing performance where it affects the chosen place
-
-## Standard Artifacts and Data Products
-
-- Pre-meeting memo, Stat deck, follow-up memo, and follow-up tracker.
-- Core data product: Transportation operations dashboard, with a corridor and intersection safety map to locate the priority geography.
-
-## Tiger Team / Delivery Triggers
-
-- Priority corridor needs sequencing across utilities, DPW, DGS, or public safety to change conditions
-- Operational tool needed to improve enforcement, intake, or field workflow in the geography
-- A place-based transportation intervention that requires sustained cross-agency delivery
+See the [CitiStat Portfolio](index.md) for related briefs and the [follow-up memo outline](../templates.md#template-3-follow-up-memo) for recording commitments.

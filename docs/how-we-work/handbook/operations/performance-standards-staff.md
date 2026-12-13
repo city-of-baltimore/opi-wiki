@@ -2,15 +2,19 @@
 
 {{ page_header(summary="A plain-language guide for discussing good work, support, and feedback.") }}
 
-This guide describes the work habits OPI wants to encourage and gives staff and
-managers a common starting point for feedback. It does not create a rating
+Before an assignment, agree on what a good result looks like. For example,
+if you’re checking a report, agree on which figures to verify and who will
+review corrections. At the next conversation, bring the report and discuss
+what helped or got in the way.
+
+This guide supports everyday feedback. It does not create a rating
 system, disciplinary policy, employment contract, or alternate performance
 process.
 
 City policy, Civil Service requirements, applicable law, official forms, and
 collective bargaining agreements control whenever they differ from this guide.
-Human Resources and labor relations must confirm any use of this page in a
-formal employment decision.
+For formal employment matters, use the current City process and seek guidance
+from Human Resources and labor relations.
 
 ## What good work looks like
 

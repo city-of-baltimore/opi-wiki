@@ -1,16 +1,12 @@
 # Programs
 
-A program is an ongoing routine or body of work that may involve more than one team. A service is what OPI delivers and a team is staff and budget. A program is a standing way of working that OPI sustains over time.
+OPI’s programs bring people together for recurring work, from reviewing a service problem to publishing City data.
 
-| Program | What it is |
+| What do you need? | Where to start |
 | --- | --- |
-| [CitiStat](citistat/index.md) | Baltimore's recurring, citywide performance routine that surfaces problems, assigns follow-ups, and tracks them to closure |
-| [Data Governance](data-governance/index.md) | The standing program that keeps city data classified, stewarded, and responsibly used |
-| [Open Data](open-data/index.md) | Publishing city data openly through Open Baltimore |
-| [Citywide Data Network](citywide-data-network/index.md) | Extending OPI's capacity through partnerships with residents, technologists, and researchers |
+| How do we get a decision on a service problem? | [CitiStat](citistat/index.md) shows how to prepare the question, review evidence with leaders and follow up on commitments. |
+| Where can I find a dataset or flag an error? | [Open Data](open-data/index.md) links to the City’s catalog and explains how to check a file. |
+| What does a number mean, and who can use the records behind it? | [Data Governance](data-governance/index.md) explains how to check definitions, access and a proposed new use. |
+| How can people across agencies learn from one another? | [Citywide Data Network](citywide-data-network/index.md) shows how staff, residents and researchers can compare what they know about a problem. |
 
-## Read alongside
-
-- [How Work Moves Through OPI](../../how-we-work/how-work-moves-through-opi.md): how work moves from a problem to a fix
-- [How this site is organized](../../index.md#how-this-site-is-organized): teams, services, programs, and products
-- [Glossary of OPI Terms](../../resources/reference/glossary.md)
+CitiStat is part of [CitiStat and Performance Management](../services/citywide-performance-management.md). For help with a dataset, a measure or an analysis, see [Citywide Data and Analytics](../services/citywide-data-and-analytics.md).

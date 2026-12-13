@@ -1,8 +1,10 @@
-- meta: Document
-  title: "About Data and Analytics"
-  body: "What the team does, what it owns, how it governs city data, and what it's building."
+- meta: Team
+  title: "About Data Governance & Analytics"
+  body: "Trace conflicting counts with an agency and see who can correct the source or fix the way reports use it."
   href: about-data-analytics/
+  link_label: Check a number
 - meta: Framework
   title: "Data Governance Framework"
-  body: "How OPI classifies, stewards, secures, and governs city data, and holds AI accountable."
+  body: "Check the purpose, quality and limits of a dataset before sharing it or using it for a new task."
   href: data-governance-framework/
+  link_label: Review a proposed use

@@ -1,44 +1,21 @@
 # Permit Stat
 
-{{ page_header(summary="CitiStat brief for Permit.") }}
+{{ page_header(summary="When an application comes back, can the applicant tell what to fix?") }}
 
-| **Field**                      | **Value**                                                                                                            |
-|--------------------------------|----------------------------------------------------------------------------------------------------------------------|
-| Government Cluster             | Community and Economic Development                                                                                   |
-| Stat Type                      | Thematic Stat                                                                                                        |
-| Executive Sponsor / Authorizer | Deputy Mayor for Community and Economic Development                                                                  |
-| Primary Agency / Agencies      | DHCD / Permitting and Development Services, BCIT, DOT, DPW, Fire, Planning, DCPBL, and review partners               |
-| OPI lead                        | OPI-operated / Data Team-led with agency partners                                                                    |
-| Core Data Product              | Permitting performance dashboard                                                                                     |
+A permit application may move between Housing, Transportation, Public Works, Fire, Planning and other reviewers. A long wait can include several separate reviews and time an applicant spends trying to understand a correction.
 
-## Purpose
+The [2025 report, pages 33–34](https://www.baltimorecity.gov/media/document/citistat-annual-report-20250pdf#page=35) records a follow-up from the December Permit Stat. Staff began mapping review steps in January. A map like this can help pinpoint where an application waits.
 
-Permit Stat focuses on the permitting system that residents, homeowners, developers, small businesses, and contractors rely on to invest in Baltimore. It examines whether the permitting process is timely, transparent, predictable, and easy to navigate.
+## What to check
 
-## Staff Purpose
+Compare time in review with time awaiting a response. Check whether two reviews happened at once. Ask applicants to explain a correction notice in their own words, and look for repeat submissions for the same issue.
 
-Staff use Permit Stat to review application backlogs, review timelines, process handoffs, applicant communication, system issues, and reforms tied to the permitting experience.
+## What to decide and bring back
 
-## Core Management Questions
+If one review is waiting unnecessarily for another, ask the agencies to agree on the sequence. If instructions are unclear, the Innovation Lab could help test a clearer notice. Check repeat submissions, elapsed time and what applicants understood.
 
-- Are permit applications moving through review in a timely and predictable way?
-- Where are handoffs, review steps, or system issues slowing applications?
-- Are applicants receiving clear guidance and timely communication?
-- What process, data, or product changes would reduce friction?
+## Read alongside
 
-## Starter Focus Areas
+See [how the Innovation Lab tests a change](../../../services/innovation-lab.md).
 
-- Permit cycle time, backlog, and review-step visibility
-- SOPs, process maps, and applicant communication
-- Operational and resident-facing permitting dashboards
-
-## Standard Artifacts and Data Products
-
-- Pre-meeting memo, Stat deck, follow-up memo, and follow-up tracker.
-- Core data product: Permitting performance dashboard.
-
-## Tiger Team / Delivery Triggers
-
-- Permit bottleneck requiring multiple agency reviewers to change workflow
-- Applicant communication or portal issue requiring product discovery
-- Data quality issue affecting permit prioritization or public transparency
+See the [CitiStat Portfolio](index.md) for related briefs and the [follow-up memo outline](../templates.md#template-3-follow-up-memo) for recording commitments.

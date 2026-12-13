@@ -1,44 +1,21 @@
 # HR and Labor Stat
 
-{{ page_header(summary="CitiStat brief for HR and Labor.") }}
+{{ page_header(summary="A candidate accepted the job. What still needs to happen before their first day?") }}
 
-| **Field**                      | **Value**                                                                                                                                  |
-|--------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
-| Government Cluster             | Internal Services                                                                                                                          |
-| Stat Type                      | Thematic Stat                                                                                                                              |
-| Executive Sponsor / Authorizer | Deputy City Administrator                                                                                                                  |
-| Primary Agency / Agencies      | Department of Human Resources, Office of the Labor Commissioner, agency HR leads                                                           |
-| OPI lead                        | OPI-operated / Performance Team                                                                                                            |
-| Core Data Product              | Workforce and hiring pipeline dashboard                                                                                                    |
+Human Resources and Labor reviews can help the Department of Human Resources, the Office of the Labor Commissioner and agency leaders distinguish hiring delays from barriers to starting work.
 
-## Purpose
+For example, an agency may have filled several positions on paper and still lack enough staff to cover a shift.
 
-HR and Labor Stat focuses on the people systems that allow City government to hire, retain, support, and manage its workforce. Strong HR and labor operations affect every agency’s ability to deliver services.
+## What to check
 
-## Staff Purpose
+Compare time spent getting a position authorized, confirming its classification, recruiting, making an offer and preparing for the first day. Use aggregate figures and include positions still open. Keep individual applications, personnel and labor matters in their designated systems.
 
-Staff use HR and Labor Stat to review hiring timelines, vacancy pipelines, classification issues, labor relations, workforce planning, and barriers that slow agency staffing.
+## What to decide and bring back
 
-## Core Management Questions
+Ask which office can resolve a recurring delay. A missing access request may need a change in onboarding. A classification or labor question needs the appropriate decision-maker. Check whether new hires can start the work their agency planned for them.
 
-- Are agencies able to hire and onboard staff quickly enough to deliver services?
-- Where are requisitions, classifications, labor processes, or onboarding steps slowing hiring?
-- Which workforce risks affect priority services?
-- How can central HR and Labor processes better support agency operations?
+## Read alongside
 
-## Starter Focus Areas
+For office-specific onboarding guidance, see the [OPI Staff Guide](../../../../how-we-work/handbook/index.md).
 
-- Vacancy and time-to-fill pipeline
-- Classification, requisition, and onboarding bottlenecks
-- Labor and workforce planning issues affecting service delivery
-
-## Standard Artifacts and Data Products
-
-- Pre-meeting memo, Stat deck, follow-up memo, and follow-up tracker.
-- Core data product: Workforce and hiring pipeline dashboard.
-
-## Tiger Team / Delivery Triggers
-
-- Hiring or labor bottleneck affecting multiple agencies or priority service delivery
-- Workforce process requiring Workday or policy changes
-- Agency staffing issue requiring executive sponsor intervention
+See the [CitiStat Portfolio](index.md) for related briefs and the [follow-up memo outline](../templates.md#template-3-follow-up-memo) for recording commitments.

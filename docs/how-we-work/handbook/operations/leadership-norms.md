@@ -8,10 +8,26 @@ policy, employment contract, or alternate management process.
 
 City policy, Civil Service requirements, applicable law, official forms, and
 collective bargaining agreements control whenever they differ from this page.
-Human Resources and labor relations must confirm any use of these norms in a
-formal employment decision.
+For formal employment matters, use the current City process and seek guidance
+from Human Resources and labor relations.
+
+## When leadership falls short
+
+Staff may raise a concern with the leader, another manager, or the next level
+of management if they choose. Depending on the issue, they may instead go
+directly to Human Resources, labor relations, Equal Employment Opportunity,
+Ethics, workplace safety, a union representative, a whistleblower channel, or
+another applicable formal route.
+
+A leader must not require manager-first reporting when another route is
+available. These norms do not shorten a deadline, limit a right, or change any
+protection against retaliation provided by law, policy, or a bargaining
+agreement.
 
 ## Set priorities people can use
+
+If a second report is due Friday and only one can be checked in time, choose
+which one goes first. Tell the person waiting when they can expect the other.
 
 Name the result, owner, decision-maker, and main constraint. Explain what comes
 first and what can wait. When new work becomes urgent, identify which earlier
@@ -87,19 +103,6 @@ help the person reach the proper route and do not interfere with access.
 When a leadership decision causes harm, delay, or confusion, acknowledge it,
 correct the record, and explain what will change. Holding authority includes
 taking responsibility for the conditions in which staff work.
-
-## When leadership falls short
-
-Staff may raise a concern with the leader, another manager, or the next level
-of management if they choose. Depending on the issue, they may instead go
-directly to Human Resources, labor relations, Equal Employment Opportunity,
-Ethics, workplace safety, a union representative, a whistleblower channel, or
-another applicable formal route.
-
-A leader must not require manager-first reporting when another route is
-available. These norms do not shorten a deadline, limit a right, or change any
-protection against retaliation provided by law, policy, or a bargaining
-agreement.
 
 Read this page with [Performance Standards for Staff](performance-standards-staff.md)
 and the [Staff Working Norms](staff-working-norms.md).

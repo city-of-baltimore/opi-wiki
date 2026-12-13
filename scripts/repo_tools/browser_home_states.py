@@ -89,6 +89,8 @@ def _check_home_hero_reflow_state(
               visible: visiblyRendered(element, rect),
             };
           };
+          const service = hero.querySelector("a.opi-service-link");
+          const request = copyState(service);
           const eyebrow = copyState(
             hero.querySelector(".opi-hero-eyebrow")
           );
@@ -119,6 +121,9 @@ def _check_home_hero_reflow_state(
             eyebrowVisible: eyebrow.visible,
             summaryText: summary.text,
             summaryVisible: summary.visible,
+            requestHref: service?.href,
+            requestText: request.text,
+            requestVisible: request.visible,
             words,
           };
         }
@@ -174,6 +179,12 @@ def _check_home_hero_reflow_state(
             issues.append(f"{label}: authored {name} was empty or missing.")
         elif not result[f"{key}Visible"]:
             issues.append(f"{label}: authored {name} was not visibly rendered.")
+    if (
+        result.get("requestHref") != "https://www.baltimorecity.gov/311services"
+        or "311" not in result["requestText"]
+        or not result["requestVisible"]
+    ):
+        issues.append(f"{label}: missing visible link to Baltimore 311 services.")
     if not result["words"]:
         issues.append(f"{label}: heading contained no rendered words.")
     for word in result["words"]:

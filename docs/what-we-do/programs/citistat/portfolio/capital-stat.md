@@ -1,44 +1,21 @@
 # Capital Stat
 
-{{ page_header(summary="CitiStat brief for Capital.") }}
+{{ page_header(summary="A project has funding, but crews are still waiting. What would let work begin?") }}
 
-| **Field**                      | **Value**                                                                                                                                                    |
-|--------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Government Cluster             | City Administrator                                                                                                                                           |
-| Stat Type                      | Thematic Stat                                                                                                                                                |
-| Executive Sponsor / Authorizer | City Administrator, with Deputy Mayor for Operations and relevant portfolio sponsors as needed                                                               |
-| Primary Agency / Agencies      | DGS, DOT, DPW, BCRP, Finance/BBMR, Law, Procurement, Planning, and agency capital owners                                                                      |
-| OPI lead                        | OPI-operated / Performance Team with delivery support as needed                                                                                              |
-| Core Data Product              | Capital project portfolio and delivery risk dashboard                                                                                                        |
+Capital Stat looks at the time between planning a public investment and putting it to use. A recreation center renovation, for example, may need a contract, a permit and utility work before construction can start.
 
-## Purpose
+Start with the next milestone at risk. Ask the agency responsible for the project to distinguish money budgeted, funds available, approvals received and work underway.
 
-Capital Stat focuses on Baltimore’s capital delivery system: how the City plans, funds, coordinates, and completes major infrastructure, facilities, public realm, and technology-related capital projects. It helps leadership see where projects are on track, where they are delayed, what decisions are needed, and how capital work connects to mayoral priorities and neighborhood outcomes.
+## What to check
 
-## Staff Purpose
+Bring the planned and actual dates, the cost of a delay and the sequence of decisions still needed. Show which neighborhoods are affected and what people will be able to use once the work is complete.
 
-Staff use Capital Stat to review project status, funding readiness, procurement and contracting barriers, schedule and cost risk, interagency dependencies, and coordination among capital-owning agencies.
+## What to decide and bring back
 
-## Core Management Questions
+If one permit is holding up the work, identify the reviewing office and what it still needs. If costs have risen, take the options to the person who can decide on scope or funding. At the next review, check the start date against the work record and keep the public opening date separate.
 
-- Which capital projects are on track, delayed, blocked, or at risk?
-- What decisions are needed to move priority projects forward?
-- Where are procurement, permitting, utilities, funding, or interagency dependencies slowing delivery?
-- How does capital investment align to mayoral priorities, equity, and neighborhood outcomes?
+## Read alongside
 
-## Starter Focus Areas
+For a delay in purchasing or payment, see [Finance Stat](finance-stat.md).
 
-- Priority project readiness and risk management
-- Procurement / contracting / permitting bottlenecks
-- Geographic visibility into capital investments and neighborhood outcomes
-
-## Standard Artifacts and Data Products
-
-- Pre-meeting memo, Stat deck, follow-up memo, and follow-up tracker.
-- Core data product: Capital project portfolio and delivery risk dashboard.
-
-## Tiger Team / Delivery Triggers
-
-- Priority project delayed by cross-agency dependency
-- Cost escalation or schedule risk requiring executive decision
-- Capital coordination issue requiring tiger team support
+See the [CitiStat Portfolio](index.md) for related briefs and the [follow-up memo outline](../templates.md#template-3-follow-up-memo) for recording commitments.

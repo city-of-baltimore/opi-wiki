@@ -47,7 +47,13 @@ def test_define_env_registers_card_grid_macro() -> None:
     rendered = macro("index.cards.yml")
 
     assert 'class="opi-card-grid"' in str(rendered)
-    assert "What OPI is and why it exists" in str(rendered)
+    for title in (
+        "Explore 311 requests",
+        "Ask OPI for help",
+        "Prepare for CitiStat",
+        "Test a change to a service",
+    ):
+        assert title in str(rendered)
 
 
 def test_card_loader_rejects_non_mapping_card_entries(tmp_path: Path) -> None:

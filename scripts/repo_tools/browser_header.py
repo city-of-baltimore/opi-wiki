@@ -202,7 +202,17 @@ def _mobile_header_journey(page: Any, base_url: str) -> list[str]:
     search_control.click(no_wait_after=True)
     search_input = page.locator(".md-search__input")
     search_input.press_sequentially("CitiStat", delay=10)
-    result_link = page.locator("a.md-search-result__link", has_text="CitiStat").first
+    # The search worker can briefly show results for a prefix while the user types.
+    # Wait for the final tokens before recording the destination of the first result.
+    page.wait_for_function(
+        """() => {
+          const hit = document.querySelector("a.md-search-result__link");
+          if (!hit) return false;
+          const query = new URL(hit.href).searchParams.get("h") || "";
+          return query.toLowerCase().replaceAll(" ", "") === "citistat";
+        }"""
+    )
+    result_link = page.locator("a.md-search-result__link").first
     result_link.wait_for(state="visible")
     issues.extend(
         _focus_trap_issues(

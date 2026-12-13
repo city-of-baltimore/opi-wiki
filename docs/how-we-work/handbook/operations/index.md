@@ -1,14 +1,19 @@
 # Working at OPI
 
-Everyday agreements for clear work, fair feedback, and responsible leadership.
+## When two assignments are due at once
 
-## Pages in this section
+Use the [Staff Working Norms](staff-working-norms.md#when-priorities-change)
+to discuss what should move. [Leadership Norms](leadership-norms.md) explains
+what staff should expect from a manager.
 
-- [Staff Working Norms](staff-working-norms.md): the everyday habits staff use
-  to make work clear, respectful, and reliable.
-- [Productivity and Collaboration Playbook](productivity-and-collaboration-playbook.md):
-  how to communicate, store shared files, record decisions, and track work.
-- [Performance Standards for Staff](performance-standards-staff.md): observable
-  expectations and what staff can expect from managers.
-- [Leadership Norms](leadership-norms.md): what staff should be able to expect
-  from people who supervise or direct their work.
+## When a colleague needs to pick up your work
+
+The [Productivity and Collaboration Playbook](productivity-and-collaboration-playbook.md)
+shows where to record a decision and how to confirm who takes the next step.
+
+## When you need feedback or support
+
+[Performance Standards for Staff](performance-standards-staff.md) helps you
+agree on what a good result looks like before an assignment starts.
+[Find a route for a protected concern](leadership-norms.md#when-leadership-falls-short)
+if you need to go directly to another office or representative.

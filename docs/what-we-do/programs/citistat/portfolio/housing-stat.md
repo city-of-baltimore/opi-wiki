@@ -1,46 +1,21 @@
 # Housing Stat
 
-{{ page_header(summary="CitiStat brief for Housing.") }}
+{{ page_header(summary="For buildings already known to be vacant, where did crews lose time?") }}
 
-| **Field**                      | **Value**                                                                                                  |
-|--------------------------------|------------------------------------------------------------------------------------------------------------|
-| Government Cluster             | Community and Economic Development                                                                         |
-| Stat Type                      | Agency Stat                                                                                                |
-| Executive Sponsor / Authorizer | Deputy Mayor for Community and Economic Development                                                        |
-| Primary Agency / Agencies      | Department of Housing and Community Development                                                            |
-| OPI lead                        | OPI-operated / Performance Team                                                                            |
-| Core Data Product              | Housing and neighborhood conditions dashboard                                                              |
+Baltimore’s [2025 housing review, pages 20–21](https://www.baltimorecity.gov/media/document/citistat-annual-report-20250pdf#page=22) considered sending work directly to Public Works when a 311 cleaning and boarding request concerned a building with a Vacant Building Notice. At the time, the City waited for an inspection before assigning the work.
 
-Housing is one of the first operating agencies moving to the [place-based model](../strategic-framework.md#the-place-based-model), alongside DOT. It runs today as an agency Stat; as the model takes hold, sessions will increasingly concentrate on the specific geographies where a priority housing outcome is stuck, taking one outcome, no more than two geographies, and two or three operational pressure points at a time.
+The report describes a proposal. Before comparing results, check whether the process changed, when and for which buildings.
 
-## Purpose
+## What to check
 
-Housing Stat focuses on housing conditions, neighborhood stability, code enforcement, vacant properties, rental licensing, housing rehabilitation, and pathways to safer, healthier neighborhoods.
+Identify properties with a notice in effect on the day of the call. Compare dates for the request, issuance of the work order, assignment to a crew and completion of boarding. Count buildings still waiting, too. A visit can establish conditions today. It takes a dated work record to establish when the building was secured.
 
-## Staff Purpose
+## What to decide and bring back
 
-Staff use Housing Stat to improve code enforcement workflows, vacant building response, in rem foreclosure progress, rental licensing, and property maintenance inspections.
+If assignments still wait for inspections, ask Housing and Public Works which cases could proceed directly. If assignments arrived earlier but boarding took just as long, bring in the crew schedulers. Agree when to compare the next group of cases.
 
-## Core Management Questions
+## Read alongside
 
-- Are housing and code enforcement workflows reducing risk and improving neighborhood conditions?
-- Where are vacant property, rental licensing, or inspection backlogs slowing progress?
-- Are residents able to access housing programs and repairs efficiently?
-- Which neighborhood conditions need coordinated intervention?
+Other housing questions include rental licensing, code enforcement, foreclosure proceedings, rehabilitation and access to home repairs. See [the CitiStat example](../index.md) for how to prepare a review.
 
-## Starter Focus Areas
-
-- Vacant building and code enforcement performance
-- In rem foreclosure and disposition pipeline
-- Home repair / LIGHT intake and customer access improvements
-
-## Standard Artifacts and Data Products
-
-- Pre-meeting memo, Stat deck, follow-up memo, and follow-up tracker.
-- Core data product: Housing and neighborhood conditions dashboard.
-
-## Tiger Team / Delivery Triggers
-
-- Vacant property issue requiring DPW, Fire, Police, Law, or Finance coordination
-- Housing intake or inspection bottleneck requiring product or process redesign
-- Neighborhood condition pattern requiring tiger team support
+See the [CitiStat Portfolio](index.md) for related briefs and the [follow-up memo outline](../templates.md#template-3-follow-up-memo) for recording commitments.

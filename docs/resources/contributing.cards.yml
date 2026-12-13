@@ -1,13 +1,13 @@
-- meta: "Quick fix"
-  title: "Edit this page"
-  body: "Spot a typo or factual error? Use the edit control near the opening content to open the source file on GitHub and propose a change."
-- meta: "Larger change"
-  title: "Open an issue"
-  body: "Suggest a structural change, propose new content, or flag a topic that's missing entirely. We use issue templates to make it easy."
+- meta: Quick fix
+  title: Edit this page
+  body: Use the edit link on the page with the error to propose a change on GitHub.
+- meta: Missing topic
+  title: Open an issue
+  body: Tell us what you expected to find. Anyone can read the issue.
   href: https://github.com/city-of-baltimore/opi-wiki/issues/new/choose
-  link_label: "Choose an issue template"
-- meta: Direct
-  title: "Email us"
-  body: "For sensitive feedback or content we should not handle in the open, email opi@baltimorecity.gov."
+  link_label: Choose an issue template
+- meta: Without GitHub
+  title: Email OPI
+  body: Include a link to the page and a short description. Keep private records out of the message.
   href: mailto:opi@baltimorecity.gov
-  link_label: "Email opi@baltimorecity.gov"
+  link_label: Email opi@baltimorecity.gov

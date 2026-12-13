@@ -1,46 +1,21 @@
 # Fire and EMS Stat
 
-{{ page_header(summary="CitiStat brief for Fire and EMS.") }}
+{{ page_header(summary="Where might repeated emergency calls point to a gap in ongoing support?") }}
 
-| **Field**                      | **Value**                                                                                                         |
-|--------------------------------|-------------------------------------------------------------------------------------------------------------------|
-| Government Cluster             | Public Safety                                                                                                     |
-| Stat Type                      | Agency Stat                                                                                                       |
-| Executive Sponsor / Authorizer | Deputy Mayor for Public Safety                                                                                    |
-| Primary Agency / Agencies      | Baltimore City Fire Department; Health, Housing, Police, MONSE, MOHS, and other partners as needed                |
-| OPI lead                        | Deputy Mayor-led / OPI-supported                                                                                  |
-| Core Data Product              | Fire and EMS performance dashboard                                                                                |
+Fire and Emergency Medical Services (EMS) reviews can examine response times, prevention, overdose response and crew readiness. Repeated calls in one area can raise questions for Fire, Health, Housing or human services staff.
 
-Fire and EMS is part of the public-safety extension of the [place-based model](../strategic-framework.md#the-place-based-model), after Housing and DOT. Fire and EMS Stat runs today as a Deputy Mayor-led agency Stat; as the model reaches life safety, sessions will increasingly concentrate on the places and populations that drive repeat risk and demand.
+The [2025 report, page 30](https://www.baltimorecity.gov/media/document/citistat-annual-report-20250pdf#page=32) describes the City’s Fire and EMS review. An overall change in calls can have several explanations, including changes in how incidents are recorded.
 
-## Purpose
+## What to check
 
-Fire and EMS Stat focuses on life safety, emergency medical response, fire prevention, overdose response, community risk reduction, and operational readiness. This Stat is Deputy Mayor-led, with OPI analytics and performance support.
+Compare similar types of calls over the same periods. Ask service partners what changed in prevention, access to support or staffing. Use aggregate patterns and protect individual patient and household information.
 
-## Staff Purpose
+## What to decide and bring back
 
-Staff use Fire and EMS Stat to review emergency response performance, high-utilizer trends, EMS demand, prevention initiatives, deployment issues, and coordination with health, housing, and human services partners.
+Identify one gap that a partner can investigate and who will check back. Compare access to support and relevant outcomes alongside call volume. A decline in calls alone cannot tell us whether people got the help they needed.
 
-## Core Management Questions
+## Read alongside
 
-- Are emergency response, prevention, and readiness indicators improving?
-- Which places or populations create repeat demand or elevated risk?
-- Where do Fire and EMS priorities require coordination with health, housing, police, or human services?
-- What interventions can reduce harm before emergencies occur?
+For a question about access to a public health service, see [Health Stat](health-stat.md).
 
-## Starter Focus Areas
-
-- EMS demand and high-utilizer coordination
-- Fire fatality, arson, and prevention trends
-- Operational readiness and cross-agency risk reduction
-
-## Standard Artifacts and Data Products
-
-- Pre-meeting memo, Stat deck, follow-up memo, and follow-up tracker.
-- Core data product: Fire and EMS performance dashboard.
-
-## Tiger Team / Delivery Triggers
-
-- High-utilizer or place-based risk pattern requiring multi-agency intervention
-- Operational readiness issue requiring executive decision
-- Prevention initiative needing coordinated implementation
+See the [CitiStat Portfolio](index.md) for related briefs and the [follow-up memo outline](../templates.md#template-3-follow-up-memo) for recording commitments.

@@ -1,44 +1,21 @@
 # Water Stat
 
-{{ page_header(summary="CitiStat brief for Water.") }}
+{{ page_header(summary="When another leak is reported on the same block, is it the same problem?") }}
 
-| **Field**                      | **Value**                                                                                                                                           |
-|--------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
-| Government Cluster             | Operations and Infrastructure                                                                                                                       |
-| Stat Type                      | Agency Stat                                                                                                                                         |
-| Executive Sponsor / Authorizer | Deputy Mayor for Operations                                                                                                                         |
-| Primary Agency / Agencies      | DPW Water, Wastewater, Engineering and Construction Management, Finance / billing partners as needed                                                |
-| OPI lead                        | OPI-operated / Performance Team                                                                                                                     |
-| Core Data Product              | Water and wastewater utility performance dashboard                                                                                                  |
+Public Works handles water and wastewater operations. A review may examine recurring main breaks, leaks, sewer overflows, water in basements, treatment operations and coordination with billing staff.
 
-## Purpose
+The [2025 Public Works review, page 26](https://www.baltimorecity.gov/media/document/citistat-annual-report-20250pdf#page=28) covered both utility and sanitation work. These services need different measures. A utility repair can involve several reports about a single event.
 
-Water Stat focuses on the utility operations that provide safe, reliable water and wastewater services for Baltimore. This is separate from Solid Waste because the operating model, infrastructure, regulation, and risk profile are different.
+## What to check
 
-## Staff Purpose
+Compare locations, report times, work records and repair notes. Check when service was restored and whether a later report describes an unresolved issue at the same location or a separate incident nearby.
 
-Staff use Water Stat to review water main breaks, sewer overflows, water-in-cellar calls, wastewater treatment, billing-related operational issues, and compliance risks.
+## What to decide and bring back
 
-## Core Management Questions
+Ask operations staff whether a return visit is needed. If a wider pattern emerges, bring the evidence to the people who plan infrastructure work. Keep a related billing correction with the office that can authorize it and check both results.
 
-- Are water and wastewater services reliable, safe, and responsive?
-- Where are leaks, breaks, overflows, or water-in-cellar issues recurring?
-- Which infrastructure, billing, or capital coordination issues require executive attention?
-- What data or process gaps limit utility performance management?
+## Read alongside
 
-## Starter Focus Areas
+See [Capital Stat](capital-stat.md) for infrastructure decisions and [Finance Stat](finance-stat.md) for recurring payment issues.
 
-- Water main breaks, leaks, and response performance
-- Sewer overflows, water-in-cellar calls, and wastewater treatment indicators
-- Utility billing and infrastructure coordination issues
-
-## Standard Artifacts and Data Products
-
-- Pre-meeting memo, Stat deck, follow-up memo, and follow-up tracker.
-- Core data product: Water and wastewater utility performance dashboard.
-
-## Tiger Team / Delivery Triggers
-
-- Utility issue requiring coordination with Finance, DGS, DOT, Law, or capital partners
-- Recurring service issue requiring field validation or data quality sprint
-- Infrastructure risk requiring executive action
+See the [CitiStat Portfolio](index.md) for related briefs and the [follow-up memo outline](../templates.md#template-3-follow-up-memo) for recording commitments.

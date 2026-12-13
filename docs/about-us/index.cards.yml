@@ -1,12 +1,15 @@
-- meta: Document
-  title: "Mission, Vision, and Values"
-  body: "Why this office exists, where it's heading, and what it stands for."
+- meta: Purpose
+  title: Mission, Vision, and Values
+  body: What OPI works toward and how to tell if a change helps residents.
   href: mission-vision-identity/
-- meta: Document
-  title: "Operating Principles and Culture"
-  body: "How we work together: the rules of the road inside OPI."
+  link_label: Read the mission
+- meta: Practice
+  title: Operating Principles and Culture
+  body: How colleagues handle a missed commitment or a number they can’t explain.
   href: operating-principles-and-culture/
-- meta: Section
-  title: "Letters from the Director"
-  body: "Periodic letters from OPI's Executive Director."
+  link_label: See decisions in practice
+- meta: Perspective
+  title: Letters from the Director
+  body: Read the Director’s reflections on running a performance and innovation office.
   href: letters-from-the-director/
+  link_label: Browse the letters

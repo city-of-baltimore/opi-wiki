@@ -1,76 +1,95 @@
 - meta: "CitiStat Brief"
   title: "311 Stat"
-  body: "The 311 Stat brief: what we measure, why, and how we use it."
+  body: "Did the right crew get the report, and did the resident get an accurate answer?"
   href: 311-stat/
+  link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Capital Stat"
-  body: "The Capital Stat brief: what we measure, why, and how we use it."
+  body: "A project has funding, but crews are still waiting. What would let work begin?"
   href: capital-stat/
+  link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Clean Stat"
-  body: "The Clean Stat brief: what we measure, why, and how we use it."
+  body: "After crews clear a block, does dumping return?"
   href: clean-stat/
+  link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "DGS Stat"
-  body: "The DGS Stat brief: what we measure, why, and how we use it."
+  body: "When a repair order closes, can the agency use its building or vehicle again?"
   href: dgs-stat/
+  link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "DOT Stat"
-  body: "The DOT Stat brief: what we measure, why, and how we use it."
+  body: "What would make a particular crossing easier to use safely?"
   href: dot-stat/
+  link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Downtown Stat"
-  body: "The Downtown Stat brief: what we measure, why, and how we use it."
+  body: "Several agencies have work on the same block. Which step comes first?"
   href: downtown-stat/
+  link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Finance Stat"
-  body: "The Finance Stat brief: what we measure, why, and how we use it."
+  body: "How much time does an invoice spend waiting at each step?"
   href: finance-stat/
+  link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Fire and EMS Stat"
-  body: "The Fire and EMS Stat brief: what we measure, why, and how we use it."
+  body: "Where might repeated emergency calls point to a gap in ongoing support?"
   href: fire-and-ems-stat/
-- meta: "CitiStat Brief"
-  title: "HR and Labor Stat"
-  body: "The HR and Labor Stat brief: what we measure, why, and how we use it."
-  href: hr-and-labor-stat/
+  link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Health Stat"
-  body: "The Health Stat brief: what we measure, why, and how we use it."
+  body: "How long do residents wait for an inspection after reporting a concern?"
   href: health-stat/
+  link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Housing Stat"
-  body: "The Housing Stat brief: what we measure, why, and how we use it."
+  body: "For buildings already known to be vacant, where did crews lose time?"
   href: housing-stat/
+  link_label: Open the brief
+- meta: "CitiStat Brief"
+  title: "HR and Labor Stat"
+  body: "A candidate accepted the job. What still needs to happen before their first day?"
+  href: hr-and-labor-stat/
+  link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Permit Stat"
-  body: "The Permit Stat brief: what we measure, why, and how we use it."
+  body: "When an application comes back, can the applicant tell what to fix?"
   href: permit-stat/
+  link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Police Stat"
-  body: "The Police Stat brief: what we measure, why, and how we use it."
+  body: "When someone makes a report by phone, how can the City check what happened next?"
   href: police-stat/
+  link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Rec Stat"
-  body: "The Rec Stat brief: what we measure, why, and how we use it."
+  body: "A class is full. How many families still need a place?"
   href: rec-stat/
+  link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Solid Waste Stat"
-  body: "The Solid Waste Stat brief: what we measure, why, and how we use it."
+  body: "Which routes had missed pickups, and when did crews return?"
   href: solid-waste-stat/
+  link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Tech Stat"
-  body: "The Tech Stat brief: what we measure, why, and how we use it."
+  body: "After a system comes back online, can staff finish the cases that were waiting?"
   href: tech-stat/
+  link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Water Stat"
-  body: "The Water Stat brief: what we measure, why, and how we use it."
+  body: "When another leak is reported on the same block, is it the same problem?"
   href: water-stat/
+  link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Workplace Safety Stat"
-  body: "The Workplace Safety Stat brief: what we measure, why, and how we use it."
+  body: "After winter training, can crews get the equipment they need at the start of a shift?"
   href: workplace-safety-stat/
+  link_label: Open the brief
 - meta: "CitiStat Brief"
   title: "Youth Stat"
-  body: "The Youth Stat brief: what we measure, why, and how we use it."
+  body: "When a young person is referred to a career program, what happens next?"
   href: youth-stat/
+  link_label: Open the brief

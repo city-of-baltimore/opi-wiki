@@ -187,6 +187,20 @@ def check_service_sections(
     except ValueError:
         return []
 
+    # These two public bookmarks now point to distinct sections of the agency guide.
+    # Check the destination instead of asking a former service to claim a mandate.
+    if relative_path.parent == Path("cross-agency-delivery"):
+        anchor = {
+            "index.md": "working-across-agencies",
+            "service-definition.md": "accepting-a-handoff",
+        }.get(path.name)
+        if anchor:
+            target = f"../../../how-we-work/how-work-moves-through-opi.md#{anchor}"
+            first = re.search(r"\]\(([^)]+)\)", text)
+            if first is None or first.group(1) != target:
+                return [f"{_relative_path(path, repo_root)}: first link must go to {target}"]
+            return []
+
     # A service can be a direct file or a nested section landing page. The
     # services landing page and supporting detail pages do not use this shape.
     is_direct_service_page = len(relative_path.parts) == 1 and path.name != "index.md"

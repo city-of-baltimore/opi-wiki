@@ -49,7 +49,7 @@ def _check_table_focus_after_instant_navigation(page: Any, base_url: str, scheme
     if issues:
         return issues
 
-    target_link = page.locator('.md-content a[href*="service-definition/"]').first
+    target_link = page.locator('.md-content a[href*="service-crosswalk/"]').first
     if target_link.count() == 0:
         issues.append(f"Table scroll region ({scheme}, instant navigation): link was not found.")
         return issues

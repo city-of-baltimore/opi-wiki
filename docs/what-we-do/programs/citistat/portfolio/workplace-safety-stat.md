@@ -1,44 +1,21 @@
 # Workplace Safety Stat
 
-{{ page_header(summary="CitiStat brief for Workplace Safety.") }}
+{{ page_header(summary="After winter training, can crews get the equipment they need at the start of a shift?") }}
 
-| **Field**                      | **Value**                                                                                                                  |
-|--------------------------------|----------------------------------------------------------------------------------------------------------------------------|
-| Government Cluster             | Internal Services                                                                                                          |
-| Stat Type                      | Thematic Stat                                                                                                              |
-| Executive Sponsor / Authorizer | Deputy City Administrator                                                                                                  |
-| Primary Agency / Agencies      | Finance / Risk Management, DHR, DGS, DPW, DOT, BCRP, DHCD, and operational agencies                                        |
-| OPI lead                        | Director’s Office-led with Performance method support                                                                      |
-| Core Data Product              | Workplace safety performance dashboard                                                                                     |
+Workplace Safety Stat looks at how agencies prepare staff for the job and respond to recurring risks. Training records, safety committee work, vehicle incidents and injury trends answer different questions.
 
-## Purpose
+The [2025 report, page 37](https://www.baltimorecity.gov/media/document/citistat-annual-report-20250pdf#page=39) describes reviews of vehicle incidents and agency safety practices. The winter example shows how a review can connect training to daily work.
 
-Workplace Safety Stat focuses on the systems that keep City employees safe and ready to serve the public. A safer workforce reduces service disruption, protects staff, and strengthens operational reliability across agencies.
+## What to check
 
-## Staff Purpose
+Compare training completion with equipment availability and what crews report across shifts. Check how much work or driving took place before comparing incident counts. Use aggregate figures and protect individual injury and compensation records.
 
-Staff use Workplace Safety Stat to monitor training, safety committees, vehicle accidents, workers’ compensation trends, agency safety plans, and compliance with safety expectations.
+## What to decide and bring back
 
-## Core Management Questions
+If staff know the procedure but lack equipment, identify who can supply it and check availability on a later shift. If the obstacle affects several agencies, ask the appropriate risk management or operations lead what decision is needed.
 
-- Are agencies meeting basic safety expectations and training requirements?
-- Where are injuries, vehicle accidents, or readiness gaps concentrated?
-- Which agencies need support to implement safety committees, plans, or practices?
-- What barriers require DHR, Risk Management, DGS, or executive action?
+## Read alongside
 
-## Starter Focus Areas
+See [DGS Stat](dgs-stat.md) for vehicle availability and building maintenance.
 
-- Safety training completion and committee participation
-- Vehicle accidents and workers’ compensation trends
-- Winter readiness, PPE, and agency safety plan implementation
-
-## Standard Artifacts and Data Products
-
-- Pre-meeting memo, Stat deck, follow-up memo, and follow-up tracker.
-- Core data product: Workplace safety performance dashboard.
-
-## Tiger Team / Delivery Triggers
-
-- Safety compliance issue affecting multiple agencies
-- Repeated injury or accident pattern requiring coordinated intervention
-- Readiness gap requiring executive action or field validation
+See the [CitiStat Portfolio](index.md) for related briefs and the [follow-up memo outline](../templates.md#template-3-follow-up-memo) for recording commitments.

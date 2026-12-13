@@ -1,21 +1,17 @@
 # Baltimore City Performance Portal
 
-{{ page_header(summary="A portal for residents, partners, and City staff to browse Baltimore's agency plans, services, and performance measures.", category="OPI · PRODUCT") }}
+{{ page_header(summary="Find an agency’s plan, see what it set out to do and check the results it has published.", category="OPI · PRODUCT") }}
 
-The Baltimore City Performance Portal lets residents, partners, and City staff see how Baltimore is performing. It brings the City's agency plans, services, and performance measures into one place, so anyone can look up what an agency set out to do and how it is doing against those commitments.
+## How quickly does the City inspect a streetlight outage?
 
-Explore it at [balt-performance-portal.fly.dev](https://balt-performance-portal.fly.dev).
+1. Open the [Performance Portal](https://balt-performance-portal.fly.dev/) and choose **Browse Agency Performance Plans**. Find the Baltimore City Department of Transportation.
+2. In [Transportation’s fiscal year 2027 plan](https://balt-performance-portal.fly.dev/agency-plans/transportation-fy2027?fiscalYear=2027&reportingPeriod=FY2027+Annual), open **Street Lighting** in the service view.
+3. Find the measure for reported outages routed to Transportation. Open **See details** to check what counts. The measure asks what share the department inspected within four days. You would need a repair date to know when the lights came back on.
 
-## What you can do
+## Compare results fairly
 
-The portal opens on a citywide explorer of agency plans. From there you can open an agency's detail page to see its services and the measures that track them, and read quarterly and annual performance for each measure across fiscal years and reporting periods. Filters, tables, and charts stay in sync as you narrow the view, detail panels add context on a selected measure, and you can export what you are looking at to CSV.
+A target is the result the agency aims for. An actual result describes what it reported for that period. If a result is missing, check [when results are due](https://balt-performance-portal.fly.dev/methodology#schedule) before drawing a conclusion. A blank cell does not mean zero.
 
-## How it fits OPI's work
+Before comparing years, check whether the definition changed and whether both figures cover the same length of time. Use **Download table (CSV)** to work with the agency’s measures in a spreadsheet.
 
-The portal makes the plans and measures behind [Citywide Performance Management](../services/citywide-performance-management.md) and the [CitiStat program](../programs/citistat/index.md) available in one place. The [Innovation Lab](../../about-us/our-teams/innovation-lab/index.md) builds it, and it runs on the City's performance data.
-
-## Read alongside
-
-- [Citywide Performance Management](../services/citywide-performance-management.md)
-- [CitiStat program](../programs/citistat/index.md)
-- [Performance team](../../about-us/our-teams/performance/index.md)
+See [CitiStat and Performance Management](../services/citywide-performance-management.md) for how agencies and OPI use measures to decide what needs attention.

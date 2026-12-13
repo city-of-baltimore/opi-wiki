@@ -1,18 +1,13 @@
 # Products
 
-> The tools and platforms OPI builds and supports for the City.
+## Look up a City service
 
-A **product** is a tool, platform, or resource OPI builds or maintains. Products are distinct from services (what OPI delivers) and programs (ongoing routines): a product is a lasting thing with a roadmap, an owner, and users. Products often draw on more than one team: the [Innovation Lab](../../about-us/our-teams/innovation-lab/index.md) for design and build, and [Data and Analytics](../../about-us/our-teams/data-and-analytics/index.md) for the data layer.
+- [Baltimore City Performance Portal](baltimore-city-performance-portal.md) shows agency plans, the targets agencies set and the results they publish. For example, how quickly does Transportation inspect a reported streetlight outage?
+- [Baltimore 311 Explorer](baltimore-311-explorer.md) lets you look for patterns in service requests by type, neighborhood and date. To report a problem or check a request, use [Baltimore 311](https://www.baltimorecity.gov/311services).
 
-| Product | What it is | Status |
-| --- | --- | --- |
-| [Baltimore Intelligence Center](baltimore-intelligence-center/index.md) | Governed intelligence and responsible-AI capabilities built on city data | In build |
-| [Baltimore City Data Platform](baltimore-city-data-platform.md) | The governed data foundation behind the city's analytics and AI | In build |
-| [Baltimore City Performance Portal](baltimore-city-performance-portal.md) | Agency plans, services, and performance measures for residents, partners, and City staff | Live |
-| [Baltimore 311 Explorer](baltimore-311-explorer.md) | An explorer that lets anyone browse the City's 311 service requests | Live |
+## See how the City prepares and uses data
 
-## Read alongside
+- [Baltimore City Data Platform](baltimore-city-data-platform.md) explains how City teams prepare, check and share records for an approved use.
+- [Baltimore Intelligence Center](baltimore-intelligence-center/index.md) describes how staff could ask questions of City records and check the sources behind an answer.
 
-- [Innovation Lab](../../about-us/our-teams/innovation-lab/index.md): the team behind most OPI products
-- [Citywide Data and Analytics](../services/citywide-data-and-analytics.md): the service that powers the data products
-- [How this site is organized](../../index.md#how-this-site-is-organized)
+The [Innovation Lab](../../about-us/our-teams/innovation-lab/index.md) helps design and build tools around the people who use them. [Data Governance & Analytics](../../about-us/our-teams/data-and-analytics/index.md) works with agencies to check the records, definitions and permissions behind those tools.

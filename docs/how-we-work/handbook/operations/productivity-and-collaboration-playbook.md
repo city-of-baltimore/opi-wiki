@@ -44,8 +44,8 @@ For work that requires follow-through, write down:
 - the reviewer or decision-maker, if there is one; and
 - anything blocking the work.
 
-Several people may contribute, but "everyone" is not an owner. One person
-should know that they hold the next action.
+When you ask another team to take over, keep the action and its due date
+until the receiving lead agrees to take it on. Record what they accepted.
 
 When new work arrives, ask what should move. Do not hide a capacity problem by
 accepting every request and missing several of them later.
@@ -77,7 +77,10 @@ Before inviting people, provide:
 - what the meeting should produce.
 
 During or soon after the meeting, record decisions, owners, and next actions.
-Cancel or shorten a meeting when the work can be handled clearly in writing.
+If you organize an optional team meeting and a short note would settle the
+question, consider shortening or canceling it. Follow the requirements for
+formal meetings and check with the organizer before changing someone else’s
+meeting.
 
 ## Write for the reader
 
@@ -119,5 +122,9 @@ Before closing it, confirm that:
 - open follow-up has an owner;
 - the current file is findable; and
 - people affected by the outcome know what happens next.
+
+Separate a completed action from its effect. Sending corrected instructions
+is one step. Finding out whether fewer people need help is a separate check.
+Name who will make that check and when.
 
 These practices support the [Staff Working Norms](staff-working-norms.md).

@@ -92,6 +92,22 @@ def test_nested_service_landing_pages_require_the_shared_skeleton() -> None:
     assert not any("## What this service does" in issue for issue in issues)
 
 
+def test_old_agency_bookmarks_point_to_the_right_tasks() -> None:
+    """The former overview and definition must each send readers to the correct section."""
+
+    folder = DOCS / "what-we-do" / "services" / "cross-agency-delivery"
+    guide = "../../../how-we-work/how-work-moves-through-opi.md"
+    coordination = f"[Coordinate]({guide}#working-across-agencies)"
+    handoff = f"[Handoff]({guide}#accepting-a-handoff)"
+    for path, correct, wrong in (
+        (folder / "index.md", coordination, handoff),
+        (folder / "service-definition.md", handoff, coordination),
+    ):
+        assert not check_service_sections(path, f"{correct}\n\n{wrong}")
+        assert check_service_sections(path, f"{wrong}\n\n{correct}")
+        assert check_service_sections(path, "\n".join(SERVICE_REQUIRED))
+
+
 def test_complete_service_page_and_supporting_pages_pass() -> None:
     """Complete summaries pass while section and detail pages stay out of scope."""
 

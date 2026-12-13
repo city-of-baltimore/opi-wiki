@@ -3,9 +3,10 @@
 {{ page_header(summary="A manager's checklist for giving a new employee a clear and supported start.") }}
 
 This checklist is for the manager responsible for onboarding a new OPI
-employee. The manager owns the checklist and confirms work assigned to Human
-Resources, Baltimore City Information Technology (BCIT), AdminOps, and the
-onboarding buddy.
+employee. The manager tracks requests with Human Resources, Baltimore City
+Information Technology (BCIT) and OPI Administration and Operations
+(AdminOps). Each office handles its own approvals. If you assign an
+onboarding buddy, agree on what they can help with.
 
 City hiring, pay, benefits, leave, accommodation, security, and technology
 requirements control. This checklist helps people coordinate their work; it
@@ -36,8 +37,8 @@ complete.
   accessibility support.
 - Request only the equipment, accounts, software, workspace, and building
   access required for the job.
-- Check each request. Submitting a ticket is not the same as confirming
-  readiness.
+- Follow up on each request. Once the employee starts, check that they
+  can open the materials for their first assignment with their own account.
 - Prepare a short first-week schedule with time for setup, introductions,
   questions, and focused work.
 - Assign an onboarding buddy when that support would be useful.

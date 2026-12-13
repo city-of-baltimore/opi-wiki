@@ -45,6 +45,9 @@ def _home_hero_result() -> dict[str, object]:
         "eyebrowVisible": True,
         "summaryText": "How a modern performance and innovation office runs.",
         "summaryVisible": True,
+        "requestHref": "https://www.baltimorecity.gov/311services",
+        "requestText": "Contact Baltimore 311",
+        "requestVisible": True,
         "words": [
             {"text": "OPI", "lineCount": 1, "fragmentWidths": [59.55]},
             {"text": "Foundations", "lineCount": 1, "fragmentWidths": [201.81]},
@@ -163,6 +166,22 @@ def test_home_hero_reflow_rejects_vacuous_hidden_or_empty_headings() -> None:
     assert len(issues) == 1
     assert "heading bounds -9999–-9719px" in issues[0]
     assert "fell outside hero bounds" in issues[0]
+
+
+def test_resident_request_link_is_visible_and_distinct_from_request_data() -> None:
+    """The homepage must not send people to an analytics tool for service."""
+
+    for key, value in (
+        ("requestHref", "https://balt-311-explorer.fly.dev/"),
+        ("requestVisible", False),
+        ("requestText", ""),
+    ):
+        result = _home_hero_result()
+        result[key] = value
+        issues = _check_home_hero_reflow_state(_EvaluationPage(result), "desktop", 320)
+        assert issues == [
+            "Home hero (320px, desktop): missing visible link to Baltimore 311 services."
+        ]
 
 
 def test_home_hero_reflow_rejects_missing_or_hidden_authored_copy() -> None:

@@ -1,14 +1,15 @@
 # Team and Roles
 
-{{ page_header(summary="Who is on each OPI team, and what each role does.", category="ABOUT · TEAM") }}
+{{ page_header(summary="Look up a role or find the team that can help.", category="About OPI") }}
 
-This page lists OPI's City staff by team and gives a plain-language summary of what each role does.
+For a service question, [contact OPI](../../what-we-do/how-to-engage-opi.md).
+You don’t need an individual’s name. For current responsibilities see
+[Our Teams](index.md) and the [FY27 reporting notes](../../how-we-work/organization/org-structure.md).
 
-To see who reports to whom, see the [Org Structure](../../how-we-work/organization/org-structure.md) chart.
+## Earlier directory (August 2026)
+
+Some responsibilities have changed since this directory appeared. The
+Senior Portfolio Manager now reports directly to the Executive Director.
+Check the current City directory before routing work to a person.
 
 {{ org_structure("team_roles") }}
-
-## Read alongside
-
-- [Org Structure](../../how-we-work/organization/org-structure.md): the org chart and reporting lines.
-- [Our Teams](index.md): what each team is for and how it works.

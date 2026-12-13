@@ -1,46 +1,21 @@
 # Police Stat
 
-{{ page_header(summary="CitiStat brief for Police.") }}
+{{ page_header(summary="When someone makes a report by phone, how can the City check what happened next?") }}
 
-| **Field**                      | **Value**                                                                                                                                  |
-|--------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
-| Government Cluster             | Public Safety                                                                                                                              |
-| Stat Type                      | Agency Stat                                                                                                                                |
-| Executive Sponsor / Authorizer | Deputy Mayor for Public Safety                                                                                                             |
-| Primary Agency / Agencies      | Baltimore Police Department; MONSE, Law, Health, Fire, and other partners as needed                                                        |
-| OPI lead                        | Deputy Mayor-led / OPI-supported                                                                                                           |
-| Core Data Product              | Public safety performance dashboard                                                                                                        |
+Police Stat can examine public safety trends alongside the experience of residents reporting concerns. The [2025 report, page 36](https://www.baltimorecity.gov/media/document/citistat-annual-report-20250pdf#page=38) recommended better documentation and review of follow-up from telephone reports.
 
-Public safety is where the [place-based model](../strategic-framework.md#the-place-based-model) extends next, after Housing and DOT. Police Stat runs today as a Deputy Mayor-led agency Stat; as the model reaches public safety, sessions will increasingly focus on the specific places where a priority safety outcome is concentrated.
+A change in reporting options can affect the figures. If people gain another way to file a report, do reports rise overall or shift between channels?
 
-## Purpose
+## What to check
 
-Police Stat focuses on public safety outcomes, crime trends, operational coordination, community safety priorities, and the systems that support effective policing. This Stat is Deputy Mayor-led, with OPI analytics and performance support.
+Compare counts across channels over the same period. Look at how reports are recorded, whether they reached the right office and what follow-up is documented. Use aggregate examples that protect residents and avoid attributing a change in reported incidents to a single cause.
 
-## Staff Purpose
+## What to decide and bring back
 
-Staff use Police Stat to review violent crime trends, operational priorities, reporting and service issues, nuisance business coordination, multi-agency enforcement, and data quality.
+Ask the Police Department which step needs attention. If another agency must respond, confirm how that office receives the request. Check a later sample for evidence of follow-up and communication with residents.
 
-## Core Management Questions
+## Read alongside
 
-- What public safety outcomes are improving or worsening, and where?
-- Which priority places, people, or issues require coordinated attention?
-- Are follow-ups from reporting, enforcement, or multi-agency strategies being completed?
-- Where is data quality limiting decision-making?
+For a question about City service requests, see [311 Stat](311-stat.md).
 
-## Starter Focus Areas
-
-- Violent crime and priority area trends
-- Nuisance business and multi-agency coordination
-- Telephone reporting, resident service, and follow-up quality
-
-## Standard Artifacts and Data Products
-
-- Pre-meeting memo, Stat deck, follow-up memo, and follow-up tracker.
-- Core data product: Public safety performance dashboard.
-
-## Tiger Team / Delivery Triggers
-
-- Public safety issue requiring coordinated city resources beyond BPD
-- Data quality or reporting issue affecting public safety decisions
-- Place-based priority needing cross-agency delivery support
+See the [CitiStat Portfolio](index.md) for related briefs and the [follow-up memo outline](../templates.md#template-3-follow-up-memo) for recording commitments.

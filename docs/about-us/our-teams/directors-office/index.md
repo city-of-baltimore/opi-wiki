@@ -1,21 +1,11 @@
-# Director's Office
+# Director’s Office
 
-The Executive Director's office, plus the AdminOps function that keeps OPI running day to day.
+The Executive Director sets OPI’s priorities. The Chief of Staff leads office operations. The Senior Portfolio Manager reports directly to the Executive Director on progress and risks across OPI’s commitments.
 
-The Director's Office sets direction, coordinates executive work, and oversees
-the AdminOps service that keeps the office aligned.
-
-## Pages in this section
+## Who can resolve a conflict?
 
 {{ card_grid_from("about-us/our-teams/directors-office/index.cards.yml") }}
 
-## Role overview
+For help with a purchase, a Council reply or getting a new colleague ready to work, see [OPI Administration and Operations](../../../what-we-do/services/admin-ops.md).
 
-Summaries of Director's Office roles are available in
-[Team and Roles](../team-and-roles.md). Full position descriptions are
-maintained in the City's SharePoint environment.
-
-## Read alongside
-
-- [Org Structure](../../../how-we-work/organization/org-structure.md): the
-  leadership chart, team leads, and operating structure.
+Use [Team and Roles](../team-and-roles.md) to see what each role covers and the [organization chart](../../../how-we-work/organization/org-structure.md) to see who reports to whom.

@@ -1,124 +1,71 @@
 # CitiStat Quality Standards
 
-{{ page_header(summary="The QA bar for every Stat artifact, from raw data to the session itself.", category="QUALITY STANDARDS", tagline="The standards every Stat product is held to before it leaves the analyst, the Stat lead, and the room.") }}
+{{ page_header(summary="Checks for the analyst and reviewer, from the first calculation to the next visit or follow-up.", category="CITISTAT · QUALITY STANDARDS") }}
 
 ## How quality control runs
 
-Quality control runs from raw data through the analytic product to the session itself. Every Stat product has a named lead and an independent reviewer, the **CitiStat Program Manager**, who did not build the work. Both sign off before materials go out.
+Start by asking which decision the analysis will inform. If crews are taking longer to secure vacant buildings, the next step depends on where the delay occurs. Counting how quickly the City issues work orders could leave out the longest part of the wait.
 
-The standards on this page apply in sequence:
-
-1. Code and data QC, checked before any visualization is built.
-2. Visualization and product standards, applied as the lead builds visuals from QCed data.
-3. Pre-memo quality checklist, confirmed before the pre-memo is distributed.
-4. Session quality checklist, observed during and immediately after the session.
-5. Follow-up quality checklist, confirmed before follow-up materials are issued and as follow-ups close.
+Identify the analyst responsible for the work and an independent reviewer who did not prepare it. Agree with the CitiStat Program Manager on the checks and who will clear the materials for distribution. Keep the review with the working records in the designated City system.
 
 ## Code and data QC
 
-QCed before any visualization is built. The Program Manager fills out this part first.
+Before making a chart, check what each row represents. If two calls concern the same building, are you measuring the number of callers, requests or properties? Document how you identify repeat reports.
 
 ### Code
 
-- Every business-rule decision is documented in the code or a paired memo, and the document is linked from the deck or pre-memo.
-
-- Comments let the reviewer understand each section's intent without asking the analyst.
-
-- Code is version-controlled and can be re-run end to end against the source data.
-
-- The Program Manager ran the code line by line, confirmed each line does what it should, and checked that intermediate outputs match. Issues are returned to the lead with line-by-line notes.
+- Document the definitions, exclusions and calculation rules in the code or a linked methods note.
+- Keep a version of the code and source details that another authorized analyst can use to reproduce the results.
+- Trace the calculation through the code. Compare intermediate totals with the source, especially after combining files or filtering records.
+- Return discrepancies to the analyst with the affected step and an example. Check the correction before using the result.
 
 ### Spreadsheet output and data table
 
-- The output follows the documented business rules.
+- Trace sample rows back to source records. Check totals, formulas, denominators and dates.
+- Investigate unusual values, blank fields, duplicate records and cases that changed status.
+- Check which rows the calculation excludes. For a measure of time to completion, show how many people are still waiting.
+- Include what readers need to interpret the figure. Leave personal details and unrelated fields out of meeting materials.
 
-- Edge cases and outliers have been examined; any unusual values are explained.
-
-- No cells in the final output are unexplained or implausible.
-
-- The output contains the data needed for the final deliverable, nothing missing and nothing extraneous.
+If two totals disagree, check the period, definitions and matching rules with the agency. If the total changes after review, explain the correction and which comparisons still hold. Take the revised analysis back to the reviewer and tell anyone who received the earlier figure.
 
 ## Visualization and product standards
 
-Applied once the data table is QCed and the lead is building visuals.
+Choose a chart that answers one question. Use comparable scales for related charts and include the full range of relevant values. If the scale starts above zero, make the starting point obvious and explain the choice.
 
-- The chart type is chosen to answer the question and avoid clutter.
+Label units, dates and series clearly. Use distinct markers or direct labels so the reader can follow a series without depending on color. Use comma separators for large numbers. Keep notes, keys and the last update date legible. Include definitions and the source, and remove gridlines that make comparisons harder.
 
-- Scales are inclusive of all data; graphs measuring the same unit on the same page use consistent scales.
-
-- Zero is the baseline unless the data justifies otherwise; the justification is noted.
-
-- Notes and keys live outside the plot area; notes show the current data refresh date.
-
-- Data labels appear on every visualization but do not crowd the visual.
-
-- Markers are present so every data point is visible and distinguishable.
-
-- Numbers of four digits or more use comma separators; gridlines are removed unless they aid reading.
-
-- Business rules and definitions are documented as footnotes or in a glossary on the product.
-
-- The correct CitiStat or Stat-specific logo is used; brand and color usage match the standard.
-
-- If any of the above is missing because of time, the lead names a written iteration plan in the deck or memo.
-
-- External products meet Section 508 accessibility standards (see [Data standards and evidence](method-playbook.md#data-standards-and-evidence) in the Method Playbook).
+Check the appropriate City and CitiStat branding. Provide a text explanation or accessible table for important figures. Check reading order, contrast and meaningful alternative text before sharing. See [Accessibility](../../../resources/accessibility.md) for examples of checks that need human review.
 
 ## Pre-memo quality checklist
 
-- Purpose is clear and written in plain language.
+Before circulating the [pre-meeting memo](templates.md#template-1-pre-meeting-memo), ask the following questions.
 
-- At least one decision, follow-up, or learning objective is explicit.
-
-- Prior follow-ups are updated with status and evidence.
-
-- KPIs are defined, sourced, and paired with caveats.
-
-- Underlying data and visuals have passed Code and data QC and Visualization and product standards.
-
-- Resident signals, maps, or field validation are included where relevant.
-
-- No budget or policy debate is placed in the room without pre-coordination.
-
-- The right decision-makers, data owners, and central command staff are invited.
-
-- The memo was distributed at least 48 hours before the session.
+- Can a reader identify the question, the options and who can decide?
+- Are previous commitments current, with evidence and unresolved items?
+- Can a reader tell what each measure counts, where it came from and what it leaves out?
+- Have the analyst and reviewer checked the calculations, charts and any late changes?
+- Do field observations or resident accounts support or challenge the explanation?
+- Have the right people been consulted about budget and policy questions?
+- Have you checked the [memo deadline](method-playbook.md#what-the-city-code-requires) and separately confirmed when invited participants will receive the materials?
 
 ## Session quality checklist
 
-- Agency voice came first.
-
-- The session focused on 2–3 priority issues rather than a long list of updates.
-
-- Facilitation balanced candor, urgency, and respect.
-
-- Conversation stayed anchored in data, resident impact, root causes, and options.
-
-- Budget and policy issues were captured and routed instead of consuming the session.
-
-- Every follow-up had an owner, date, evidence standard, and escalation path.
-
-- Unresolved issues were explicitly kept on the tracker, escalated, or routed to another routine.
+- Did agency staff get to explain what they tried and ask for help?
+- Did participants focus on the most important decisions and question the evidence respectfully?
+- Did they consider what people using the service actually experienced?
+- For decisions outside the group’s authority, who will seek an answer?
+- Did someone accept each follow-up, agree to a date and say what evidence they’ll bring back?
 
 ## Follow-up quality checklist
 
-- Follow-up memo was issued within two business days.
-
-- Tracker entries are specific enough that a new staff member could understand the follow-up.
-
-- Evidence of done is named before the follow-up is closed.
-
-- Delayed items have a revised plan, not just a revised date.
-
-- Open items are carried into the next pre-memo.
-
-- Major changes are embedded into SOPs, dashboards, alerts, training, or sustainment plans.
-
-- Published summaries are updated where appropriate.
+- Check the [CitiStat memo deadline](method-playbook.md#what-the-city-code-requires). Include the agency’s requests, commitments and the materials needed next time.
+- Write each action so a colleague who missed the meeting can follow it. Record delays, what needs to change and when to check again.
+- Confirm evidence of completion. For a revised procedure, identify who will train staff, maintain instructions and check use.
+- Ask what happened to the service afterward. If the agency sent a new notice, did fewer people need to call for help?
+- Carry open questions into the next review. Correct published summaries through the appropriate review process when needed.
 
 ## Read alongside
 
-- [CitiStat Method Playbook](method-playbook.md): the operating standards these quality bars enforce.
-- [CitiStat Templates](templates.md): the artifacts these standards apply to.
-- [CitiStat Method Playbook → Data standards and evidence](method-playbook.md#data-standards-and-evidence): the data discipline that feeds these checklists.
-- [CitiStat Method Playbook → Follow-ups, escalation, and sustainment](method-playbook.md#follow-ups-escalation-and-sustainment): what the follow-up checklist supports.
+- [CitiStat Method Playbook](method-playbook.md)
+- [CitiStat Templates](templates.md)
+- [Following up on commitments](method-playbook.md#follow-ups-escalation-and-sustainment)

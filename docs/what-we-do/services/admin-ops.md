@@ -1,38 +1,33 @@
-# AdminOps
+# OPI Administration and Operations
 
-{{ page_header(summary="The service that keeps priority work coordinated, communicated, and delivered.", category="OPI · SERVICE") }}
+{{ page_header(summary="OPI staff call this service AdminOps. It helps teams arrange the people, funding, equipment and approvals they need to keep their commitments.", category="OPI · SERVICE") }}
+
+Suppose a Council member asks at a hearing how many residents a new service reached. The team has a count of applications. Some people may have applied twice. Who can check the count, and who will get back to Council?
 
 ## What this service does
 
-AdminOps runs the administrative, operational, communications, and portfolio
-work that keeps the Mayor's Office of Performance and Innovation moving. That
-includes portfolio intake and tracking, project coordination, executive
-briefings, communications, Council relations, knowledge management, resource
-coordination, and quality assurance for published materials.
+AdminOps coordinates OPI’s communications, partnerships and Council follow-up. In this example, the team preparing the answer checks what the records support with the agency and [Data Governance & Analytics](citywide-data-and-analytics.md). AdminOps helps the team explain the figure, arrange review and track the reply.
+
+The Chief of Staff leads AdminOps. Its daily work includes coordinating OPI’s budget, purchases, hiring, onboarding, access, facilities and records. If you need help, tell AdminOps what you’re trying to do, who depends on it, what still needs approval and when a delay would affect the work.
+
+## When an OPI commitment is at risk
+
+If a support contract is about to expire, AdminOps checks the renewal dates and what the purchasing office has approved. A renewal request can still be pending when the existing contract ends.
+
+The Senior Portfolio Manager reports directly to the Executive Director and reviews commitments across OPI. If covering support would delay another project, the manager explains the tradeoff so the Executive Director can decide which work takes priority. See [how the Director’s Office works](../../about-us/our-teams/directors-office/about-admin-ops.md).
 
 ## The goal
 
-Keep OPI's work coordinated, well-documented, properly resourced, and clearly communicated to City leadership, Council, agencies, partners, and residents.
-
-## Mandate
-
-Operationally required to execute Baltimore City Code, Article 1, Subtitles 61 and 9.
-
-## Priority outcomes
-
-- Priority work is driven, tracked, and communicated rather than left to chance.
-- Partners get clear timelines, expectations, and responsive coordination.
-- City commitments are delivered, and progress is transparent to residents.
+Keep work moving when a deadline approaches, an approval takes longer than expected or the usual contact is away.
 
 ## What this means for people
 
-City leaders want confidence that priority work is being driven, tracked, and
-communicated. Agency partners want clear timelines, expectations, and
-responsive coordination. Residents benefit when the City keeps its commitments
-and shows its progress.
+The Council member should be able to tell whether the answer counts people or applications. If the number of residents is still unknown, say what the team can confirm and who will follow up.
 
-## Read alongside
+## Priority outcomes
 
-- [How Work Moves Through OPI](../../how-we-work/how-work-moves-through-opi.md): where this service sits in the loop
-- [Org Structure](../../how-we-work/organization/org-structure.md): leadership and team structure
-- [Director's Office](../../about-us/our-teams/directors-office/index.md)
+Look for a reply that answers the original question, a record of what the office promised and a colleague who can pick up any unfinished work. For a contract renewal, check whether people could still get help during the transition.
+
+## Mandate
+
+AdminOps supports OPI’s responsibilities for [CitiStat](../programs/citistat/index.md) and [Open Data](../programs/open-data/index.md). The City offices responsible for purchasing, personnel and access decisions retain their approval authority.

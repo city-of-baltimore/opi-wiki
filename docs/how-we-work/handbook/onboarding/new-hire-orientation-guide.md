@@ -6,10 +6,25 @@ This guide explains what to expect before you start, during your first day, and
 in your first months at OPI. Your manager will confirm the details that apply to
 your job.
 
-City instructions for hiring, pay, benefits, leave, technology, security,
-accommodations, and workplace access control. Complete those steps through the
-City office that owns them. This guide does not change eligibility, rights, or
-deadlines.
+Follow official City instructions for hiring, pay, benefits, leave, technology,
+security, accommodations and workplace access. The responsible City office
+sets the requirements, eligibility and deadlines.
+
+If your badge or account isn’t ready, tell your manager what you can’t do.
+Ask for a first assignment you can start with the access you have.
+
+## Where to ask for help
+
+| Question | Start here |
+| --- | --- |
+| Your work, priorities, or approvals | Your manager or the person leading the work |
+| Pay, benefits, leave, hiring records, or accommodations | The current City Human Resources or benefits route |
+| Accounts, devices, access, or security | Baltimore City Information Technology (BCIT) support |
+| Workplace access or office logistics | The office responsible for facilities or administration |
+| Conduct, discrimination, ethics, safety, union rights, or another protected concern | The appropriate City, union, or protected-reporting route |
+
+You may use a formal reporting or support route directly when appropriate. This
+guide does not require you to raise a protected concern with your manager first.
 
 ## Before your first day
 
@@ -23,7 +38,7 @@ Your manager should tell you:
 - whom to contact if your start plans change.
 
 You may receive separate instructions from Human Resources, payroll, benefits,
-security, or BCIT. Do not send sensitive personal information through an
+security or BCIT. Do not send sensitive personal information through an
 ordinary email or store City records in a personal account.
 
 If an instruction is missing or two instructions conflict, ask the City office
@@ -68,7 +83,7 @@ long explanation.
 These pages will help you learn how OPI works:
 
 - [How Work Moves Through OPI](../../how-work-moves-through-opi.md)
-- [Team and Roles](../../../about-us/our-teams/team-and-roles.md)
+- [Our Teams](../../../about-us/our-teams/index.md)
 - [Staff Working Norms](../operations/staff-working-norms.md)
 - [Productivity and Collaboration Playbook](../operations/productivity-and-collaboration-playbook.md)
 - [Glossary](../../../resources/reference/glossary.md)
@@ -107,16 +122,3 @@ should not be added silently on top of existing commitments.
 
 The [Onboarding Process and Checklist](onboarding-process-and-checklist.md)
 gives managers and support staff the companion checklist.
-
-## Where to ask for help
-
-| Question | Start here |
-| --- | --- |
-| Your work, priorities, or approvals | Your manager or the person leading the work |
-| Pay, benefits, leave, hiring records, or accommodations | The current City Human Resources or benefits route |
-| Accounts, devices, access, or security | The current BCIT support route |
-| Workplace access or office logistics | The office responsible for facilities or administration |
-| Conduct, discrimination, ethics, safety, union rights, or another protected concern | The appropriate City, union, or protected-reporting route |
-
-You may use a formal reporting or support route directly when appropriate. This
-guide does not require you to raise a protected concern with your manager first.

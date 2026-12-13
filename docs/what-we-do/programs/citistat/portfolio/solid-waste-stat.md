@@ -1,44 +1,21 @@
 # Solid Waste Stat
 
-{{ page_header(summary="CitiStat brief for Solid Waste.") }}
+{{ page_header(summary="Which routes had missed pickups, and when did crews return?") }}
 
-| **Field**                      | **Value**                                                                                                  |
-|--------------------------------|------------------------------------------------------------------------------------------------------------|
-| Government Cluster             | Operations and Infrastructure                                                                              |
-| Stat Type                      | Agency Stat                                                                                                |
-| Executive Sponsor / Authorizer | Deputy Mayor for Operations                                                                                |
-| Primary Agency / Agencies      | DPW Solid Waste and sanitation functions                                                                   |
-| OPI lead                        | OPI-operated / Performance Team                                                                            |
-| Core Data Product              | Solid waste operations dashboard                                                                           |
+The Department of Public Works runs trash and recycling collection, street sweeping and other sanitation services. A route can finish within its allotted time even when a household still needs a pickup.
 
-## Purpose
+The [2025 report, page 26](https://www.baltimorecity.gov/media/document/citistat-annual-report-20250pdf#page=28) compared routes that finished within ten hours and described delays at the landfill. That measure tells us about route time. Checking a particular stop takes more evidence.
 
-Solid Waste Stat focuses on DPW’s sanitation and public right-of-way cleaning functions, including trash collection, recycling, missed pickups, dirty alleys, dirty streets, bulk trash, street sweeping, route performance, staffing, equipment, and disposal constraints.
+## What to check
 
-## Staff Purpose
+Compare planned routes with crew records, disposal site waits, equipment availability, missed pickup reports and return visits. Check whether the address was due for collection that day. Separate repeat calls about one missed pickup from repeated missed collections.
 
-Staff use Solid Waste Stat to manage core sanitation operations, improve service reliability, identify route and disposal bottlenecks, monitor on-time completion, and coordinate improvements that make neighborhoods cleaner and services more predictable.
+## What to decide and bring back
 
-## Core Management Questions
+If the same routes fall behind, ask supervisors where crews lost time and what change they can test. Compare later route completion times with confirmed pickups and repeat reports at affected stops.
 
-- Are trash, recycling, sweeping, and right-of-way cleaning services being delivered reliably?
-- Where are route, staffing, equipment, or disposal constraints creating delays?
-- Which service request types or neighborhoods need operational attention?
-- What changes would improve predictability and reduce repeat complaints?
+## Read alongside
 
-## Starter Focus Areas
+For dumping that returns after cleanup, see [Clean Stat](clean-stat.md). To request a pickup or check a request, use [Baltimore 311](https://www.baltimorecity.gov/311services).
 
-- Trash and recycling route reliability
-- Street sweeping and right-of-way cleaning performance
-- Disposal site delays, staffing, and equipment readiness
-
-## Standard Artifacts and Data Products
-
-- Pre-meeting memo, Stat deck, follow-up memo, and follow-up tracker.
-- Core data product: Solid waste operations dashboard.
-
-## Tiger Team / Delivery Triggers
-
-- Sanitation issue requiring DOT, DHCD, DGS, or enforcement coordination
-- Persistent service failure requiring process redesign or field validation
-- Operational tool need for route, asset, or service tracking
+See the [CitiStat Portfolio](index.md) for related briefs and the [follow-up memo outline](../templates.md#template-3-follow-up-memo) for recording commitments.

@@ -159,6 +159,11 @@ finding.
 
 ## Cross-link discipline
 
+Keep the Baltimore 311 service link in the home header ahead of the page tools.
+The request button leads to the City site. The Explorer card introduces data
+and its limits. Retest both paths whenever their labels or destinations change.
+Use a real service comparison table for the keyboard and instant navigation checks.
+
 The Reference section (`docs/resources/reference/`) is cross-cutting. Every section page should link to:
 
 - The [Glossary](docs/resources/reference/glossary.md) when a term is first used in a section.
@@ -191,14 +196,14 @@ mapping in mind when locating content, and keep the `.pages` title, the
 |---|---|---|
 | `about-us/our-teams/` | Our Teams | The four team pages live under About Us. |
 | `about-us/our-teams/directors-office/` | Director's Office | The team that delivers the **AdminOps** operations and communications service. |
-| `about-us/our-teams/performance/` | Performance | The team that delivers **Citywide Performance Management**; the **CitiStat** program itself lives in `what-we-do/programs/citistat/`. |
-| `about-us/our-teams/data-and-analytics/` | Data and Analytics | The team that delivers **Citywide Data and Analytics**. |
+| `about-us/our-teams/performance/` | Performance | The team that delivers **CitiStat and Performance Management**; the **CitiStat** program itself lives in `what-we-do/programs/citistat/`. |
+| `about-us/our-teams/data-and-analytics/` | Data Governance & Analytics | The team that delivers **Citywide Data and Analytics**. |
 | `about-us/our-teams/innovation-lab/` | Innovation Lab | Both a team and a service; the products it builds live in `what-we-do/products/`. |
 | `how-we-work/organization/` | Organization | Leadership chart and team-purpose overview, generated from the limited organization data in `docs/_data/people.yml`. |
 | `what-we-do/` | What We Do | OPI's services, programs, and products. |
 | `what-we-do/programs/citistat/` | CitiStat | A **program** supported by all teams — its own section, not a team. |
 | `what-we-do/products/` | Products | Tools and platforms OPI builds, including the Baltimore Intelligence Center. |
-| `what-we-do/services/` | Services | The five services OPI delivers, including **Cross-Agency Delivery** — a service, not a staffed team. |
+| `what-we-do/services/` | Services | The four services OPI delivers. The two prior addresses under `cross-agency-delivery/` serve existing bookmarks. |
 | `how-we-work/` | How We Work | Operating model, leadership structure, and the Staff Guide for OPI staff. |
 
 ### Check a new folder name against the ignore file first
@@ -239,8 +244,8 @@ silently reclassify one as another.
 
 | Type | What it is | Members | Lives under |
 |---|---|---|---|
-| **Teams** | Groups with staff and budget (also called portfolios) | Director's Office, Performance, Data and Analytics, Innovation Lab | `about-us/our-teams/` |
-| **Services** | What OPI delivers for the City | AdminOps, Citywide Performance Management, Citywide Data and Analytics, Innovation Lab, Cross-Agency Delivery | `what-we-do/services/` |
+| **Teams** | Groups with staff and budget (also called portfolios) | Director's Office, Performance, Data Governance & Analytics, Innovation Lab | `about-us/our-teams/` |
+| **Services** | What OPI delivers for the City | CitiStat and Performance Management, Citywide Data and Analytics, Innovation Lab, OPI Administration and Operations | `what-we-do/services/` |
 | **Programs** | Ongoing routines that may span teams | CitiStat, Data Governance, Open Data, Citywide Data Network | `what-we-do/programs/` |
 | **Products** | Tools and platforms OPI builds | Baltimore Intelligence Center, Baltimore City Data Platform, Baltimore City Performance Portal, Baltimore 311 Explorer | `what-we-do/products/` |
 
@@ -250,11 +255,11 @@ Rules to enforce on every page:
   duplication error — say so explicitly where it could confuse.
 - **CitiStat is a program, not a team.** It is supported by all teams and owned
   by the CitiStat Director.
-- **Cross-Agency Delivery is a service, not a staffed team.** There is no
-  `about-us/our-teams/cross-agency-delivery/` directory — it activates through Tiger
-  Teams and Innovation Lab projects.
-- **Never write "CAD."** Spell out Cross-Agency Delivery; "x-agency delivery" is
-  the only allowed short form.
+- **Performance coordinates known steps.** The Lab leads intensive improvement
+  and Tiger Teams. An agency keeps its operating authority.
+- Keep former service bookmarks out of current navigation and search. Link the
+  old overview to `#working-across-agencies` and the definition to
+  `#accepting-a-handoff` in How Work Moves Through OPI.
 - **Every canonical page names an owner and a review cadence** through the
   nearest `.metadata.yml` (`owner`, `last_reviewed`, `next_review`). New
   sections get their own `.metadata.yml`.
@@ -792,7 +797,6 @@ When reviewing method pages, confirm that each method has a clear source of trut
 - CitiStat language should defer to the CitiStat Method Playbook and portfolio register.
 - Innovation Lab language should defer to About the Innovation Lab and the
   Digital Product Methodology.
-- Cross-Agency Delivery language should defer to its service overview and
-  service definition.
+- Use How Work Moves Through OPI for cross-agency responsibilities and handoffs.
 - Template pages should explain structure without copying system locations,
   contact lists, or controlled working copies.

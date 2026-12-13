@@ -1,214 +1,200 @@
-# Glossary of OPI Terms
+# Glossary of OPI terms
 
-{{ page_header(summary="Plain-language definitions for OPI's work.", category="SERIES · OPI FOUNDATIONS") }}
+{{ page_header(summary="Look up a term from a City report, a CitiStat meeting or a conversation with the Mayor’s Office of Performance and Innovation (OPI).", category="Reference") }}
 
 ## Why this glossary exists
 
-Words shape behavior. When OPI uses one word for something and an agency
-partner uses another, simple conversations turn into translation work. This
-glossary explains the vocabulary used across this site.
+An agency might ask which team runs CitiStat, which service to request or which product shows 311 data. The [service crosswalk](service-crosswalk.md) connects those questions to the people who can help. The definitions below also explain terms you may see in earlier documents.
 
 ## Active terms
 
-Jump to a letter: [0-9](#0-9) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [H](#h) · [I](#i) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [S](#s) · [T](#t) · [W](#w)
+[0-9](#0-9) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [H](#h) · [I](#i) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [S](#s) · [T](#t) · [W](#w) · [Acronyms](#acronyms-and-status-terms)
 
 ### 0-9
 
-**311.** The city’s service-request system across phone, app, and web. Resident requests are routed to the agency that owns the service. OPI’s 311 reform work focuses on intake, handoffs, and transparency.
+**311.** Use [Baltimore 311](https://www.baltimorecity.gov/311services) to request City service. Use the [Baltimore 311 Explorer](../../what-we-do/products/baltimore-311-explorer.md) to study patterns in those requests.
 
 ### A
 
-**Accela.** The platform that powers Baltimore’s permitting workflows. Improving
-its configuration and the processes it supports can make permit work more
-consistent and easier to manage.
+**Accela.** Software used in Baltimore’s [permit process](../../what-we-do/programs/citistat/portfolio/permit-stat.md).
 
-**AdminOps.** OPI’s administration and operations service. Run through the
-Director’s Office, it coordinates intake, project management, communications,
-knowledge management, finance, contracts, and other officewide support.
+**AdminOps.** Short for [OPI Administration and Operations](../../what-we-do/services/admin-ops.md), the service the Chief of Staff leads for office operations, staffing, purchases and communications.
 
-**Authorizer.** The executive who authorizes a Stat, a Tiger Team, or a Cross-Agency Delivery activation and provides the executive cover the work needs. For agency-scoped work, the authorizer is the agency director. For Cross-Agency Delivery activations, the authorizer is a Deputy Mayor or the City Administrator. The authorizer is named on the charter.
+**Authorizer.** A person with authority to approve a particular action. For a project, clarify [who can commit resources and who can change the service](tiger-teams-playbook.md#roles-on-a-tiger-team).
 
 ### B
 
-**BBMR.** Bureau of the Budget and Management Research, Baltimore’s budget office. OPI partners with BBMR on outcome-based budgeting and performance trainings.
+**BBMR.** The Bureau of the Budget and Management Research, the City’s [budget office](https://www.baltimorecity.gov/bbmr).
 
-**BCIT.** Baltimore City Information Technology, the city’s IT agency. OPI partners with BCIT on platforms, integration, and engineering work.
+**BCIT.** Baltimore City Information Technology. OPI works with BCIT on City systems, security and [technology decisions](../../about-us/our-teams/innovation-lab/digital-product-methodology.md).
+
+**Book of Business.** The [record of OPI’s commitments](../../about-us/our-teams/directors-office/about-admin-ops.md) that helps the Senior Portfolio Manager identify competing demands on staff time.
 
 ### C
 
-**Charter.** The artifact that opens any new OPI project. Names the problem, sponsor, scope, team, decision rights, and intended outcome. Required for intake to advance.
+**Charter.** A short [description of agreed work](tiger-teams-playbook.md#standard-artifacts), including the problem, intended result, scope, participants and who can decide what.
 
-**CitiStat.** The city’s performance management program, established in Baltimore City Code Article 1, Subtitle 61, and operated by OPI’s Performance team. See the CitiStat Method Playbook.
+**CitiStat.** The [City program](../../what-we-do/programs/citistat/index.md) that brings agency leaders and OPI together to review performance, decide what needs attention and follow up.
 
-**CitiStat Director.** The leader of the CitiStat Program. The Executive Director of the Mayor’s Office of Performance and Innovation serves as CitiStat Director. The Deputy Chief Performance Officer serves as Deputy Director of the program. The CitiStat Director sets program strategy, owns the citywide portfolio, and is the senior point of accountability for the program.
+**CitiStat and Performance Management.** The [service](../../what-we-do/services/citywide-performance-management.md) that includes CitiStat, agency planning, coordination across agencies and monitoring the Mayor’s Action Plan. Earlier pages called the service Citywide Performance Management.
 
-**CitiStat Inspector.** The OPI role responsible for field checks that keep Stat conversations honest: ride-alongs, site visits, and on-the-ground validation.
+**CitiStat Director.** OPI’s Executive Director, who is accountable for the [CitiStat Program](../../what-we-do/programs/citistat/method-playbook.md#roles-and-decision-rights).
 
-**Citywide Data Network.** The interagency data forum coordinated by OPI Data and Analytics. Convenes data leaders from agencies, BCIT, and partners to align on data standards, shared definitions, and access.
+**CitiStat Inspector.** The [Performance team member](../../about-us/our-teams/performance/about-performance.md) who checks conditions in the field when records leave questions open.
 
-**Closure.** The end of a commitment, project, or Tiger Team, proven by a link, a metric, or a changed process rather than just declared. Carry-forward is named explicitly when closure is not complete.
+**Citywide Data and Analytics.** The [service](../../what-we-do/services/citywide-data-and-analytics.md) that helps people find, interpret, compare and reuse City data.
 
-**Commitment.** The basic unit of accountability in CitiStat. Every commitment
-has an owner, a date, and a definition of done. It is tracked as a follow-up
-between meetings.
+**Citywide Data Network.** A [program](../../what-we-do/programs/citywide-data-network/index.md) connecting agencies, residents, researchers and other partners around questions they can explore with City data.
 
-**Commitment ledger.** The running record of who owns what, by when, in a Cross-Agency Delivery activation. It is the delivery equivalent of the CitiStat follow-up tracker. Reviewed at each delivery cadence and carried until closure.
+**Closure.** Recording that work has ended. [Check what the evidence shows](../../how-we-work/how-work-moves-through-opi.md#checking-the-result). A closed request can still leave a resident waiting for a repair.
 
-**Cross-Agency Delivery.** OPI’s way of running work on problems that cross agency lines. Not a team and not a cost center. It owns the coordination authority (named Authorizers, decision rights, sustainment commitments, and the weekly delivery cadence) that lets several agencies ship together. Activates as a Tiger Team, a standing delivery review, or an embedded delivery engagement, depending on the problem; see the Tiger Teams Playbook for the test. Always written in full; do not abbreviate as CAD, which collides with Computer-Aided Dispatch.
+**Commitment.** An [agreed action](../../what-we-do/programs/citistat/templates.md#stat-artifact-templates) with a responsible person, a date and a way to tell when the work is complete.
+
+**Commitment ledger.** A list of commitments and follow-up dates. See the [CitiStat tracker example](../../what-we-do/programs/citistat/templates.md#stat-artifact-templates).
+
+**Cross-Agency Delivery.** An earlier service name. For help coordinating known steps or investigating a recurring problem, see [working across agencies](../../how-we-work/how-work-moves-through-opi.md#working-across-agencies).
 
 ### D
 
-**Data and Analytics.** OPI’s team for data infrastructure, governance,
-decision-grade analytics products, and agency support. The team delivers the
-[Citywide Data and Analytics](../../what-we-do/services/citywide-data-and-analytics.md)
-service and reports to the Executive Director through the Deputy Chief Data
-Officer.
+**Data and Analytics.** Earlier name for the [Data Governance & Analytics team](../../about-us/our-teams/data-and-analytics/index.md).
 
-**Data-Driven Officer.** The agency executive designated by each principal agency to manage the agency’s internal CitiStat process. Reports directly to the agency head, coordinates agency data submissions, runs the agency’s internal Stat, and partners with the OPI analyst on each pre-memo and follow-up. Some agencies use the alternate title *Agency Performance and Data Lead*.
+**Data-driven officer (DDO).** The person who manages a principal agency’s CitiStat process and reports directly to its head under [City Code § 61-5](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/61-5).
 
-**Debrief.** The standing meeting held within 24 hours after each Stat to reflect on what worked, draft preliminary agenda items for the next Stat, and review the drafted follow-ups before the follow-up memo is issued. For agency-based Stats, two debriefs are held: one with the agency, one with Mayor’s Office leadership.
+**Data Governance & Analytics.** The [OPI team](../../about-us/our-teams/data-and-analytics/about-data-analytics.md) that maintains shared data, investigates differences between reports and runs Open Baltimore.
 
-**Decision-grade.** A standard for analytics work: data and analysis credible enough to anchor a real decision. Sourced, current, defined, and tested.
+**Debrief.** A [conversation after a meeting](../../what-we-do/programs/citistat/templates.md#debrief-agenda) to check what participants agreed to and what needs further discussion.
 
-**Deputy Chief Data Officer.** OPI’s senior leader for data infrastructure, analytics, open data, and applied analytics products. Reports to the Executive Director. Directs the Baltimore City Data Platform product and the citywide analytics function and partners with the Innovation Lab on shared product infrastructure.
+**Decision-grade.** Shorthand for [evidence reliable enough for the decision at hand](../../what-we-do/programs/citistat/method-playbook.md#data-standards-and-evidence).
 
-**Deputy Chief Performance Officer.** OPI’s senior leader for performance strategy and CitiStat, and Deputy Director of the CitiStat Program. Reports to the Executive Director. Oversees the CitiStat team, runs the citywide performance system, and partners with agencies on performance plans and BBMR on metric alignment.
+**Deliverable type.** The [form a response takes](../../what-we-do/programs/citistat/templates.md#follow-up-deliverable-types), such as a memo, meeting or written update.
 
-**Deliverable type.** The fixed vocabulary used to classify each follow-up in
-the follow-up memo and tracker. Eight types: E-mail Update, Memo, Meeting, New
-Workgroup/Project, Stat-Agenda Item, Stat-Report-Out, To-Do, Written Update
-(formal). Each type pairs with an evidence standard for closure.
+**Delivery review.** A discussion of progress, obstacles and the decisions needed to [complete shared work](../../how-we-work/how-work-moves-through-opi.md#working-across-agencies).
 
-**Delivery review.** A standing cross-agency forum that meets on a fixed cadence to drive a single multi-agency outcome, such as vacancies, permitting, or workforce. Convened under Cross-Agency Delivery. Has a named Authorizer, a Senior Responsible Owner, the agencies at the table, and a closure plan.
+**Deputy Chief Data Officer.** Leads [Citywide Data and Analytics](../../about-us/our-teams/data-and-analytics/about-data-analytics.md) and oversees the Innovation Lab portfolio.
 
-**Director’s Office.** OPI team that hosts AdminOps, the PMO, communications,
-knowledge management, and officewide coordination. Led by the Chief of Staff.
+**Deputy Chief Performance Officer.** Leads [Performance](../../about-us/our-teams/performance/about-performance.md) and guides day-to-day CitiStat work.
+
+**Director’s Office.** The [OPI team](../../about-us/our-teams/directors-office/index.md) that includes the Executive Director, the Senior Portfolio Manager and AdminOps staff led by the Chief of Staff.
 
 ### E
 
-**Executive Director.** The OPI agency head, who also serves as the city’s Chief Data Officer and Chief Performance Officer. Currently Dartanion Swift-Williams.
+**Executive Director.** OPI’s [agency head](../../how-we-work/organization/org-structure.md), responsible for setting priorities and deciding what OPI can commit to.
 
 ### F
 
-**Follow-up memo.** The written record issued within two business days after each Stat. Captures session summary, decisions made, commitments with owner and due date, data requests, escalations, and next-session focus. Each commitment is classified by deliverable type and tracked to closure with evidence.
+**Follow-up memo.** The record of requests, commitments and materials needed for the next meeting. [City Code § 61-4(c)](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/61-4) requires the CitiStat Program to produce the memo within two days after a meeting.
 
-**Frame.** The shared statement of what a given Stat is for and what it is trying to decide. The frame anchors the pre-memo, sets the priority topics, and is reviewed with stakeholders before each Stat.
+**Frame.** The [question a Stat will address](../../what-we-do/programs/citistat/method-playbook.md#issue-selection-and-continuation) and the decision participants need to make.
 
-**Frame review.** The standing meeting held five to eight days before each Stat to review the draft frame, deck, and agenda with stakeholders. Confirms attendees, sequences priority topics, and identifies any data still being finalized. For agency-based Stats, two frame reviews are held: one with the agency, one with Mayor’s Office leadership.
+**Frame review.** A [discussion before a Stat](../../what-we-do/programs/citistat/templates.md#frame-review-agenda) to check the question, the evidence and who needs to be there.
 
-**Front door.** The single intake path for new work. All requests for OPI involvement enter through the front door, are scoped, and either chartered, deferred, or declined. Projects do not start on their own; everything comes through here.
+**Front door.** Informal language for [how an agency can ask OPI for help](../../what-we-do/how-to-engage-opi.md).
 
 ### H
 
-**Handoff.** The transition from a Tiger Team or design engagement to the agency that will operate the result. Designed from week one, not negotiated at the end.
+**Handoff.** An [agreement to take responsibility for specific work](../../how-we-work/how-work-moves-through-opi.md#accepting-a-handoff). Until the receiving lead accepts, the current owner keeps the commitment and its review date.
 
 ### I
 
-**Innovation Lab.** OPI’s multidisciplinary design and product team. It brings
-civic design, applied data science, engineering, and operations disciplines to
-service research, prototyping, responsible-AI pilots, digital products, and
-sustainment. The Lab uses and adapts the Public Innovation Toolkit; Bloomberg
-Philanthropies and the Johns Hopkins Bloomberg Center for Government Excellence
-authored it. Lab engagements can serve one agency or several; when work requires
-cross-agency coordination authority, the Lab partners with Cross-Agency
-Delivery. Led by {{ role_holder("Innovation Program Manager") }}, Innovation
-Program Manager. The current roster is maintained on
-[Team and Roles](../../about-us/our-teams/team-and-roles.md).
+**Innovation Lab.** Both the [team](../../about-us/our-teams/innovation-lab/index.md) and the [service](../../what-we-do/services/innovation-lab.md) for investigating problems, testing improvements with people, leading Tiger Teams and building digital services.
 
-**Inspection.** A direct observation used to validate what the data describes against what is happening on the ground: a ride-along, site visit, counter visit, or field walk. Planned during the frame review, conducted by or with the CitiStat Inspector, and brought back into the Stat as evidence alongside the data.
+**Inspection.** In CitiStat, a [field check](../../about-us/our-teams/performance/about-performance.md) to compare what a report says with what people observe on site.
 
-**Intake.** OPI’s process for receiving, scoping, and chartering new work.
-Owned by AdminOps in the Director’s Office.
+**Intake.** [Receiving and assessing a request](../../what-we-do/how-to-engage-opi.md). OPI and the agency clarify the problem, the decision needed and who could help.
+
+### K
+
+**Key performance indicator (KPI).** A [measure](../../what-we-do/programs/citistat/method-playbook.md#data-standards-and-evidence) chosen to track progress toward a goal, such as the share of repairs completed on time.
 
 ### L
 
-**LIGHT.** A DHCD process the city is reviewing for how rehab requests are received and routed. Surfaced in DHCD Stat in 2025.
+**LIGHT.** Baltimore Housing’s [intake and assessment unit](https://www.baltimorecity.gov/dhcd/resources-for-homeowners) for connecting households with home repair and related assistance.
 
 ### M
 
-**Mayor’s Action Plan.** The Mayor’s commitments and the shared frame for
-connecting agency work to citywide outcomes.
+**Mayor’s Action Plan.** City priorities and commitments that [Performance monitors with agencies](../../about-us/our-teams/performance/about-performance.md).
 
 ### N
 
-**North star.** “Respond when necessary. Build so we do not have to respond again.” OPI’s shorthand for choosing systemic, durable fixes over one-off responses.
+**North star.** In earlier OPI writing, the [longer-term result](../../about-us/mission-vision-identity.md) that guides choices about how to improve a service.
 
 ### O
 
-**Operational metrics.** The standing operating measures that appear on every Stat deck: the day-to-day performance signals an agency or service runs by, distinct from the strategic KPIs and the priority deep-dive topics. Operational metrics are reviewed each Stat to surface emerging issues before they become priority topics.
+**Open Baltimore.** The City’s [public data portal](https://data.baltimorecity.gov/).
 
-**Open Baltimore.** The city’s open data portal product. Operated by OPI Data and Analytics, it publishes datasets for residents, researchers, and partners.
+**Open Data.** The [City program](../../what-we-do/programs/open-data/index.md) for making publishable data freely available under the Chief Data Officer’s oversight.
 
-**OPI Operating Model.** The explanation of how OPI's teams and services
-work together to move from a problem to a sustained improvement. See
-[How Work Moves Through OPI](../../how-we-work/how-work-moves-through-opi.md).
+**Open data coordinator.** The [agency lead](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/9-7) who manages participation in the Open Data Program.
 
-**ORF.** Opioid Restitution Fund. OPI built and operates the application that tracks ORF-funded recovery projects.
+**Operational metrics.** [Measures of daily work](../../what-we-do/programs/citistat/method-playbook.md#the-session-agendas), such as incoming requests or jobs waiting for a crew.
+
+**OPI operating model.** [How OPI teams work with each other and agencies](../../how-we-work/how-work-moves-through-opi.md) to address a service problem.
+
+**ORF.** [Opioid Restitution Fund](https://www.baltimorecity.gov/morp/orf). The City uses these funds to address harms related to opioids.
 
 ### P
 
-**Performance.** OPI’s team for the city’s performance management routine. The
-team delivers [Citywide Performance Management](../../what-we-do/services/citywide-performance-management.md)
-and stewards CitiStat operations, the analyst bench, and agency relationships.
+**Performance.** The [OPI team](../../about-us/our-teams/performance/index.md) that helps agencies plan, review progress and coordinate work. It operates CitiStat day to day.
 
-**PMO.** OPI’s Project Management Office. Sits in the Director’s Office and runs the project gate process across the OPI portfolio.
+**PMO.** Project management office. For current responsibility for OPI’s portfolio, see the [Senior Portfolio Manager’s role](../../about-us/our-teams/directors-office/about-admin-ops.md).
 
-**Portfolio.** OPI’s organizational unit, also called a *team*. Four portfolios: Director’s Office; Performance; Data and Analytics; Innovation Lab. See **Team**.
+**Portfolio.** A group of related commitments, programs or products that leaders [review together](../../about-us/our-teams/directors-office/about-admin-ops.md) when deciding how to use resources.
 
-**Pre-memo.** The two-to-four-page document that opens a Stat. Frames the problem, presents the data, names hypotheses, asks for decisions, and lists discussion questions.
+**Pre-memo.** The agency memo covering the data and questions for a CitiStat meeting. [City Code § 61-4(c)](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/61-4) requires the Program to produce it 48 hours before a principal agency’s meeting.
 
-**Principal Agency.** A city agency that runs its own internal Stat, designates a Data-Driven Officer, and participates in CitiStat as a primary accountable agency. Distinguished from partner or supporting agencies that participate when their authority is needed but do not host their own Stat.
+**Principal agency.** One of the nine City departments named in [City Code § 61-1(q)](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/61-1) for CitiStat.
 
-**Product.** A tool, platform, or resource OPI builds or supports, distinct from a service (what OPI delivers) and a program (an ongoing effort). OPI products include the Baltimore Intelligence Center, the Baltimore City Data Platform, the Baltimore City Performance Portal, and Baltimore 311 Explorer.
+**Product.** A tool OPI builds or supports, such as the [Baltimore City Data Platform](../../what-we-do/products/baltimore-city-data-platform.md). See [OPI products](../../what-we-do/products/index.md).
 
-**Program.** An ongoing routine or body of work that may involve more than one team, distinct from a team (staff and budget) and a service (what OPI delivers). CitiStat is OPI’s flagship program, operated by the Performance team and supported by all teams.
+**Program.** Continuing work with a defined purpose. [CitiStat and Open Data](../../what-we-do/programs/index.md) are examples.
 
-**Project gates.** The PMO process by which a project advances through its lifecycle. Each gate has named requirements; advancement is a leadership decision, not a calendar event.
+**Project gates.** Decision points where someone with authority considers whether work should proceed. For example, see [who decides whether to release a digital product](../../about-us/our-teams/innovation-lab/digital-product-methodology.md#who-decides-whether-to-release).
 
-**Public Innovation Toolkit.** The civic innovation playbook OPI’s Innovation Lab uses for problem framing, human-centered design, product methods, and civic technology. Authored by [Bloomberg Philanthropies in partnership with the Johns Hopkins Bloomberg Center for Government Excellence](https://publicinnovation.jhu.edu/news/new-playbook-on-innovation/). OPI uses it; OPI does not own or author it.
+**Public Innovation Toolkit.** The [Path to Public Innovation Toolkit](https://publicinnovation.jhu.edu/programs/the-path/toolkit/) from the Bloomberg Center for Public Innovation at Johns Hopkins University. The Lab adapts these resources for Baltimore.
 
 ### S
 
-**Senior Responsible Owner (SRO).** The named accountable owner for a delivery review or a Tiger Team. Typically a Deputy Chief, an agency deputy, or an OPI team lead. Owns the routine, the closure plan, and the relationship with the Authorizer. Distinct from the Authorizer, who provides executive cover but does not run the work day to day.
+**Senior Portfolio Manager.** Reports directly to the Executive Director and [reviews commitments across OPI](../../about-us/our-teams/directors-office/about-admin-ops.md) to identify risks and follow up on decisions.
 
-**Service.** A standing capability OPI provides to the city. Five services: Citywide Performance Management; Citywide Data and Analytics; Innovation Lab; Cross-Agency Delivery; AdminOps.
+**Senior Responsible Owner (SRO).** A title in some project documents for the person accountable for an agreed result. Check [who has accepted each responsibility](tiger-teams-playbook.md#roles-on-a-tiger-team).
 
-**Standing topic.** A recurring section of a Stat agenda that appears at every meeting: typically the four tenets, working purpose, prior follow-ups, KPI chart, operational metrics, system health, and repeat-back. Standing topics give the meeting a predictable spine; priority deep dives change cycle to cycle.
+**Service.** Work OPI offers the City. The [four services](../../what-we-do/services/index.md) are CitiStat and Performance Management, Citywide Data and Analytics, Innovation Lab and OPI Administration and Operations.
 
-**Stat.** Short for CitiStat. A specific kind of meeting, with a performance problem, a decision-maker, reliable data, pre-read discipline, and a closure mechanism. Not every recurring data meeting is a Stat.
+**Standing topic.** An item that returns to the [meeting agenda](../../what-we-do/programs/citistat/method-playbook.md#the-session-agendas), such as prior commitments.
 
-**Sustain plan.** The artifact that closes a Tiger Team. Names the agency owner, SOPs, training, metric set, and CitiStat cadence that will keep the gain after the team disbands.
+**Stat.** A [performance review meeting](../../what-we-do/programs/citistat/method-playbook.md) where participants examine evidence, make decisions and agree on follow-up.
 
-**System Health.** A standing slide on the Stat deck that summarizes the health of the underlying service or intake system (for example, 311 System Health) alongside the agency’s KPIs and operational metrics. Surfaces upstream issues (intake, routing, data quality) that can distort downstream performance.
+**Stocktake.** A [review of progress on a strategy](../../what-we-do/services/citywide-performance-management.md) that helps identify obstacles and decisions for City leaders.
+
+**Sustain plan.** An agreement on [who will keep a change working](tiger-teams-playbook.md#standard-artifacts), including training, support and future checks.
+
+**System health.** A check on the [process behind a measure](../../what-we-do/programs/citistat/method-playbook.md#data-standards-and-evidence). For example, missing reports can make a backlog look smaller.
 
 ### T
 
-**Team.** A group with staff and budget; OPI also calls these *portfolios*. Four teams: Director’s Office, Performance, Data and Analytics, Innovation Lab. A team is distinct from a service (what OPI delivers), a program (an ongoing effort), and a product (a tool OPI builds).
+**Team.** A group of people who work together. [OPI’s teams](../../about-us/our-teams/index.md) are the Director’s Office, Performance, Data Governance & Analytics and Innovation Lab.
 
-**Tiger Team.** A time-boxed, cross-functional delivery sprint focused on one service problem, typically three to six months. Uses the Public Innovation Toolkit. The Innovation Lab provides the team and the method. A Tiger Team can serve one agency or several; what determines the path is whether the work needs Cross-Agency Delivery’s coordination authority. See the Tiger Teams Playbook for that test.
+**Tiger Team.** A [temporary group led by the Innovation Lab](tiger-teams-playbook.md#when-to-use-a-tiger-team) that investigates a service problem with an agency, tests changes and helps put them into practice.
 
 ### W
 
-**Working purpose of Stat.** The one-to-two-sentence statement that names what a particular Stat exists to do. For example, *“To ensure timely and effective service delivery related to trash, littering, illegal dumping, and overall cleanliness in the city.”* Set during the new-Stat alignment, displayed on the deck, and revisited at frame reviews.
+**Workday.** A system the City uses for human resources and payroll. See the [City’s Workday resources](https://www.baltimorecity.gov/workday).
 
-**Workday.** The city’s enterprise system for HR, finance, reporting, grants,
-capital-budget management, and related administrative workflows.
+**Working purpose of a Stat.** A short explanation of [why a review exists](../../what-we-do/programs/citistat/templates.md#new-stat-alignment-agenda) and what participants hope to improve.
 
 ## Acronyms and status terms
 
-A quick reference for acronyms that recur across the wiki and are easy to read past.
-
-| Acronym | Expansion |
+| Acronym | Meaning |
 | --- | --- |
-| **ARPA** | American Rescue Plan Act |
-| **DCA** | Deputy City Administrator |
-| **DDO** | Data-Driven Officer (see entry above) |
-| **GIS** | Geographic Information System (mapping and spatial analytics) |
-| **MOCFS** | Mayor's Office of Child and Family Services |
-| **MOHS** | Mayor's Office of Homeless Services |
-| **PII** | Personally Identifiable Information |
-| **RAG** | Red / Amber / Green status rating |
-| **TPM** | Technical Program Manager (a Director's Office role) |
-
-Standard IT and HR acronyms, when needed on this site, carry their common
-meanings.
+| AI | Artificial intelligence |
+| ARPA | American Rescue Plan Act |
+| DCA | Deputy City Administrator |
+| DDO | Data-driven officer |
+| DHCD | Department of Housing and Community Development |
+| GIS | Geographic information system |
+| KPI | Key performance indicator |
+| MOCFS | Mayor’s Office of Children and Family Success |
+| MOHS | Mayor’s Office of Homeless Services |
+| PII | Personally identifiable information |
+| RAG | Red, amber and green status rating. Check the report’s key for what each color means. |
+| TPM | Technical Program Manager |

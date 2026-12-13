@@ -1,44 +1,21 @@
 # Youth Stat
 
-{{ page_header(summary="CitiStat brief for Youth.") }}
+{{ page_header(summary="When a young person is referred to a career program, what happens next?") }}
 
-| **Field**                      | **Value**                                                                                                                   |
-|--------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
-| Government Cluster             | Health and Human Services                                                                                                   |
-| Stat Type                      | Thematic Stat                                                                                                               |
-| Executive Sponsor / Authorizer | Deputy Mayor for Health and Human Services                                                                                  |
-| Primary Agency / Agencies      | MOCFS, MONSE, BPD, DJS, City Schools partners, MOED, BCRP, BCHD, community partners                                         |
-| OPI lead                        | OPI-operated / Performance Team                                                                                             |
-| Core Data Product              | Youth outcomes and initiative tracker                                                                                       |
+Youth Stat can bring agencies, schools and community partners together to examine early childhood enrollment, safety, transitions between services and pathways into work. The [2025 report, page 39](https://www.baltimorecity.gov/media/document/citistat-annual-report-20250pdf#page=41) describes work on early childhood and career opportunities.
 
-## Purpose
+A referral records a step one program took. Enrollment and first attendance help show whether the next program reached the young person.
 
-Youth Stat focuses on Baltimore’s cradle-to-career youth priorities, including early childhood, youth safety, opportunity youth, career pathways, and coordination among agencies and partners serving young people.
+## What to check
 
-## Staff Purpose
+Check which programs are included, whether referrals can be counted more than once and how many young people chose another option. Use permitted aggregate information and protect individual records. Ask partners and participants what happened between referral and enrollment.
 
-Staff use Youth Stat to align agencies and partners around the Mayor’s youth priorities, track initiative progress, identify service gaps, coordinate youth justice transitions, and connect resources to measurable outcomes.
+## What to decide and bring back
 
-## Core Management Questions
+If people are unsure whom to contact, try a clearer introduction between programs. If places are full, bring capacity and waiting times to the person who can address them. Compare the next group’s experience with the earlier one.
 
-- Are youth priorities moving from strategy to implementation?
-- Where are young people falling through handoffs between systems?
-- Which programs, services, or investments need better coordination?
-- How are agencies and partners measuring progress across the cradle-to-career continuum?
+## Read alongside
 
-## Starter Focus Areas
+For an example about program capacity and attendance, see [Rec Stat](rec-stat.md).
 
-- Early childhood enrollment and family outreach
-- Youth justice transition process mapping
-- Opportunity youth and career pathways coordination
-
-## Standard Artifacts and Data Products
-
-- Pre-meeting memo, Stat deck, follow-up memo, and follow-up tracker.
-- Core data product: Youth outcomes and initiative tracker.
-
-## Tiger Team / Delivery Triggers
-
-- Youth service handoff failure requiring multi-agency coordination
-- Priority initiative stalled due to unclear ownership or data gaps
-- Program inventory or outcome tracking need requiring data product support
+See the [CitiStat Portfolio](index.md) for related briefs and the [follow-up memo outline](../templates.md#template-3-follow-up-memo) for recording commitments.

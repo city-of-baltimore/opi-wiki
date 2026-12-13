@@ -1,44 +1,21 @@
 # Clean Stat
 
-{{ page_header(summary="CitiStat brief for Clean.") }}
+{{ page_header(summary="After crews clear a block, does dumping return?") }}
 
-| **Field**                      | **Value**                                                                                                  |
-|--------------------------------|------------------------------------------------------------------------------------------------------------|
-| Government Cluster             | Operations and Infrastructure                                                                              |
-| Stat Type                      | Thematic Stat                                                                                              |
-| Executive Sponsor / Authorizer | Deputy Mayor for Operations                                                                                |
-| Primary Agency / Agencies      | DPW, DHCD, DOT, ECB, Clean Corps, BCRP, community partners, and other agencies as needed                   |
-| OPI lead                        | OPI-operated / Performance Team with delivery support as needed                                            |
-| Core Data Product              | Clean Block Scorecard and cleanliness hotspot dashboard                                                    |
+Clean Stat looks across sanitation, vacant properties, enforcement and community cleanup efforts. A block may need more than another pickup if people keep leaving debris at the same site.
 
-## Purpose
+The [2025 report, page 13](https://www.baltimorecity.gov/media/document/citistat-annual-report-20250pdf#page=15) describes a change in how 311 sent illegal dumping reports for cleanup. That tells us about routing. To learn whether a block stayed clear, we need observations after the visit.
 
-Clean Stat focuses on Baltimore’s citywide cleanliness system. It coordinates sanitation, vacant property maintenance, illegal dumping response, enforcement, public realm conditions, community cleanups, and hotspot reduction.
+## What to check
 
-## Staff Purpose
+Compare reports about the same location with dates when crews actually cleared it. Check lot conditions, collection access and what neighbors observed. A rise in calls can also reflect changes in how people report problems.
 
-Staff use Clean Stat to coordinate work across agencies and partners. It should not duplicate Solid Waste Stat. Solid Waste Stat manages DPW sanitation performance; Clean Stat manages the cross-agency strategy required to make Baltimore visibly cleaner.
+## What to decide and bring back
 
-## Core Management Questions
+Ask which response fits the site. Public Works may need access, Housing may need to address a vacant property, or partners may need to coordinate prevention and cleanup. Agree who will return and check the condition of the block.
 
-- Which places are persistently dirty or experiencing repeat dumping?
-- Are sanitation, enforcement, vacant property, and community cleanup strategies aligned?
-- Which hotspots need cross-agency intervention rather than routine service?
-- What evidence shows that conditions improved block by block?
+## Read alongside
 
-## Starter Focus Areas
+For a missed collection or route delay, see [Solid Waste Stat](solid-waste-stat.md).
 
-- Clean Block Scorecard and hotspot narrowing
-- Illegal dumping prevention, response, and enforcement coordination
-- Vacant lot maintenance and public realm condition improvements
-
-## Standard Artifacts and Data Products
-
-- Pre-meeting memo, Stat deck, follow-up memo, and follow-up tracker.
-- Core data product: Clean Block Scorecard and cleanliness hotspot dashboard.
-
-## Tiger Team / Delivery Triggers
-
-- Persistent cleanliness hotspot despite routine service
-- Illegal dumping pattern requiring enforcement, prevention, and cleanup coordination
-- Neighborhood or corridor cleanliness issue requiring a tiger team
+See the [CitiStat Portfolio](index.md) for related briefs and the [follow-up memo outline](../templates.md#template-3-follow-up-memo) for recording commitments.

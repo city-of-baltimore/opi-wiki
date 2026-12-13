@@ -1,173 +1,166 @@
+---
+search:
+  boost: 1.6
+---
+
 # CitiStat Templates
 
-{{ page_header(summary="Stakeholder agendas, artifact standards, and the deliverable-type vocabulary that supports every Stat.", category="TEMPLATES", tagline="The recurring artifacts that sit alongside the Method Playbook: generic by design, ready to adapt.") }}
+{{ page_header(summary="Sample agendas and outlines for preparing a Stat, recording decisions and checking progress.", category="CITISTAT · TEMPLATES") }}
 
-Templates are intentionally generic. Names, dates, and content are placeholders to be replaced for each Stat.
+These outlines show what to include. For a fillable working copy, ask the analyst coordinating your session where to find the current file in the designated City system. Keep completed records there.
+
+- Before a meeting, use the [pre-meeting memo](#template-1-pre-meeting-memo) and [Stat deck](#template-2-stat-deck).
+- Afterward, use the [debrief agenda](#debrief-agenda) and [follow-up memo](#template-3-follow-up-memo).
+- Between meetings, use the [follow-up tracker](#template-4-follow-up-tracker) and [weekly report](#template-5-weekly-status-report).
 
 ## Stakeholder agenda templates
 
-CitiStat uses three recurring stakeholder meetings: a new-Stat alignment, a frame review before each Stat, and a debrief after each Stat. These are the working agendas analysts adapt for their portfolio. None of these templates name individuals; specific attendees are determined by the analyst with the Deputy Chief Performance Officer and the agency Data-Driven Officer.
+The analyst can adapt these agendas with the agency’s data-driven officer and the Deputy Chief Performance Officer. The times are examples. For an agenda for the Stat itself, see the [Method Playbook](method-playbook.md#the-session-agendas).
 
 ### New-Stat alignment agenda
 
-Use when a Stat is being established or reset. Length is typically 45 minutes.
+When a review is starting or changing, agree on the problem and the reason for meeting. Here’s one way to use 45 minutes.
 
-| **Time**     | **Topic**                                                                                                                                                      |
-|--------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 5 minutes    | Introductions and working purpose. Confirm who is in the room and the proposed working purpose of the Stat.                                                    |
-| 15 minutes   | Initial Stat agenda walkthrough. Review the standing topics: opening, four tenets, purpose, follow-ups, KPI chart, operational metrics, agenda topics, and repeat-back. |
-| 10 minutes   | Starting points. Confirm strategic goals, key work underway, the initial KPI set, and data sources.                                                            |
-| 10 minutes   | Cadence and roles. Confirm Stat cadence, the Data-Driven Officer, the OPI lead, and the cabinet partners likely to be invited.                                 |
-| 5 minutes    | Next steps. Confirm pre-memo timing, frame review, and the date of the first Stat.                                                                             |
+| Time | Discussion |
+| --- | --- |
+| 5 minutes | Who is here, and what do we want to change for people using the service? |
+| 15 minutes | Walk through a sample agenda. Which decisions belong here? How will we revisit commitments? |
+| 10 minutes | Identify the goals, work underway, measures and sources. |
+| 10 minutes | Confirm meeting dates, the agency data-driven officer, the OPI lead and the officials who may need to participate. |
+| 5 minutes | Agree on the first session, the planning discussion and when materials are needed. |
 
 ### Frame review agenda
 
-Use 5 to 8 days before each Stat. Length is typically 45 minutes.
+A frame review is a planning conversation about what the next Stat should address. Allow enough time afterward to check the evidence and prepare the memo.
 
-| **Time**     | **Topic**                                                                                                                                                                                       |
-|--------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 2 minutes    | Welcome and introductions.                                                                                                                                                                      |
-| 5 minutes    | Status of previous Stat follow-up items. Identify items of note, items needing support, and items to highlight in the next Stat.                                                                |
-| 5 minutes    | Proposed agenda. Walk through the deck's agenda slide and time allotments. Adjust topics and time, and confirm whether additional participants are needed.                                     |
-| 15 minutes   | Review the frame. Walk through the draft deck. Note any data still being finalized, ask for feedback on organization and content, and identify suggested questions for panelists.               |
-| 10 minutes   | Operational metrics and follow-ups. Review the operational metrics slide and the running follow-up table; flag anything that should change before send-out.                                     |
-| 5 minutes    | Final adjustments and send-out. Confirm what changes are needed before pre-memo distribution and the timing for the send-out.                                                                   |
-| 3 minutes    | Action steps and owners.                                                                                                                                                                        |
+| Example time | Discussion |
+| --- | --- |
+| 2 minutes | Confirm the purpose and who can decide. |
+| 5 minutes | Review earlier commitments that need attention. |
+| 5 minutes | Agree on the agenda and the time to reserve for each decision. Identify missing participants. |
+| 15 minutes | Review the proposed slides. What questions should people be ready to answer? What evidence is still missing? |
+| 10 minutes | Check the measures and follow-up table against the latest records. |
+| 5 minutes | Agree on changes, review and distribution. |
+| 3 minutes | Confirm who will do each task and when. |
 
 ### Debrief agenda
 
-Use within 24 hours after each Stat. Length is typically 30 minutes. For agency-based Stats, hold two debriefs, one with the agency and one with Mayor's Office leadership, as described in the Method Playbook.
+Soon after a Stat, check your understanding with the agency. Review questions for Mayor’s Office leadership separately when needed. Use the same commitments in both conversations so conflicting accounts come to light before the memo goes out.
 
-| **Time**     | **Topic**                                                                                                                                                          |
-|--------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 2 minutes    | Welcome and introductions.                                                                                                                                         |
-| 10 minutes   | Stat reflection. What worked, what could be different, and feedback received from attendees.                                                                       |
-| 5 minutes    | Strategy for the next Stat. Draft preliminary agenda items emerging from the discussion; identify potential inspections or ride-alongs.                            |
-| 10 minutes   | Review drafted follow-ups. Walk the drafted follow-up table for additions, removals, or edits before the follow-up memo is sent.                                   |
-| 3 minutes    | Action steps before the follow-up memo is issued.                                                                                                                  |
+| Example time | Discussion |
+| --- | --- |
+| 2 minutes | Confirm which decisions need to go in the memo. |
+| 10 minutes | What did the agency ask for? What did it agree to do? What did OPI or another partner agree to do? |
+| 5 minutes | Which questions need a site visit, ride-along or more analysis before the next session? |
+| 10 minutes | Read back the proposed follow-ups. Check the owner, date and evidence for each. |
+| 3 minutes | Confirm corrections, who will make them and when the memo is due. |
 
 ## Materials send-out standard
 
-Pre-meeting materials are distributed at least 48 hours before the Stat (T-2 in
-the [CitiStat cycle](method-playbook.md#the-citistat-cycle)). The standard
-package includes the prior follow-up memo, the pre-memo, and the deck with
-questions. Materials are shared with invited participants through City
-systems designated for CitiStat records and collaboration.
+Check the [memo requirements and preparation timeline](method-playbook.md#the-citistat-cycle). Agree separately on when participants will receive the materials. Use the City’s designated systems to share the pre-meeting memo, slides with questions and previous follow-up memo, if there is one. Check who can access each item.
 
 ### File naming
 
-All Stat materials use the same naming convention so files sort cleanly and
-read clearly across designated City recordkeeping and publishing systems.
+Keep the agency name, document type and date easy to scan. These examples use spaces, a dash between parts and dates in year-month-day order.
 
-- Use spaces, not underscores.
-- Add a space before "Stat" when the agency code precedes it: `DGS Stat`, not `DGSStat`.
-- Use ISO dates: `YYYY-MM-DD`.
-- Use a dash with spaces between segments.
-
-| **Artifact**             | **Pattern**                                       | **Example**                            |
-|--------------------------|---------------------------------------------------|----------------------------------------|
-| Stat deck                | `<Agency> Stat - Deck - YYYY-MM-DD`               | `DGS Stat - Deck - 2025-10-29`         |
-| Pre-memo                 | `<Agency> Stat - Pre-Memo - YYYY-MM-DD`           | `DGS Stat - Pre-Memo - 2025-10-29`     |
-| Follow-up memo           | `<Agency> Stat - Follow-Up Memo - YYYY-MM-DD`     | `DGS Stat - Follow-Up Memo - 2025-10-29` |
-| Frame review agenda      | `<Agency> Stat - Frame Review Agenda - YYYY-MM-DD`| `DGS Stat - Frame Review Agenda - 2025-10-22` |
-| Debrief agenda           | `<Agency> Stat - Debrief Agenda - YYYY-MM-DD`     | `DGS Stat - Debrief Agenda - 2025-10-30` |
-| Weekly status report     | `<Agency> Stat - Weekly Status - YYYY-MM-DD`      | `DGS Stat - Weekly Status - 2025-10-22` |
+| Document | Example file name |
+| --- | --- |
+| Slides | `DGS Stat - Deck - 2025-10-29` |
+| Pre-meeting memo | `DGS Stat - Pre-Memo - 2025-10-29` |
+| Follow-up memo | `DGS Stat - Follow-Up Memo - 2025-10-29` |
+| Planning agenda | `DGS Stat - Frame Review Agenda - 2025-10-22` |
+| Debrief agenda | `DGS Stat - Debrief Agenda - 2025-10-30` |
+| Weekly report | `DGS Stat - Weekly Status - 2025-10-22` |
 
 ### Print order
 
-Printed packets for the room follow a standard top-to-bottom order so panelists can flip through them consistently:
-
-1. Last cycle's follow-up memo.
-2. Pre-memo for the current Stat.
-3. Deck with questions.
+For a printed packet, start with the previous follow-up memo if available, then the current pre-meeting memo and the slides with questions.
 
 ## Follow-up deliverable types
 
-Every follow-up recorded in the follow-up memo and tracker uses one of eight standard deliverable types. Using a fixed vocabulary makes the tracker filterable, the weekly status report consistent, and the difference between an information-only update and a substantive deliverable explicit.
+Choose the description that best fits the commitment. Agree in advance on what will show the work happened.
 
-| **Deliverable type**     | **Use when…**                                                                                                                              |
-|--------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
-| E-mail Update            | A short, time-bounded update that closes with an emailed answer; no document or meeting is required.                                       |
-| Memo                     | A short written analysis or recommendation on an issue raised in the Stat; the deliverable is the memo itself.                             |
-| Meeting                  | A working session is required to align stakeholders, resolve a question, or sequence next steps.                                           |
-| New Workgroup/Project    | The issue is large enough to warrant a chartered workgroup, tiger team, or project with its own owner, scope, and end date.                |
-| Stat-Agenda Item         | The issue should return as a discussion topic at a future Stat, with a defined frame, data, and decision needed.                           |
-| Stat-Report-Out          | The deliverable is a structured update from the agency at a future Stat, typically a status, dashboard, or progress brief.                |
-| To-Do                    | A discrete operational action with a clear owner, due date, and definition of done.                                                        |
-| Written Update (formal)  | A formal written update, often to leadership or external stakeholders, beyond an email, such as a memo packet, brief, or report.     |
-
-Each deliverable type pairs with an evidence standard in the follow-up tracker so closure is unambiguous: the email itself, the memo, the meeting notes and decisions, the workgroup charter, the next Stat agenda, the report-out artifact, the verified action, or the formal document.
+| Type | Example evidence |
+| --- | --- |
+| E-mail Update | An email answering a specific question. |
+| Memo | A written analysis of the options and a recommendation. |
+| Meeting | Notes showing the decision or question still open. |
+| New Workgroup/Project | An agreed charter describing the problem, scope, lead and end date. |
+| Stat-Agenda Item | An agenda naming the question to bring back and the decision needed. |
+| Stat-Report-Out | An agency update presented at a later Stat. |
+| To-Do | A record showing completion of a specific task. |
+| Written Update (formal) | The requested briefing, report or other formal document. |
 
 ## Stat artifact templates
 
-Templates should create consistency without creating bureaucracy. Use them to make the work easier to prepare, easier to review, and easier to sustain. The templates below are for the artifacts produced inside a Stat: the pre-memo, the deck, the follow-up memo, the follow-up tracker, and the weekly status report. Every artifact below pairs with a checklist on the [CitiStat Quality Standards](quality-standards.md) page.
-
-!!! note "Where to get the fillable files"
-    This page documents each template's structure. Current fillable versions
-    are controlled City records and are not published on this site. Authorized
-    staff should use the current controlled version.
+Use the [quality checklists](quality-standards.md) alongside these outlines. The [housing example](index.md) illustrates how a question can carry from one memo to the next.
 
 ### Template 1: Pre-meeting memo
 
-| **Section**                  | **Purpose**                                                                                            |
-|------------------------------|--------------------------------------------------------------------------------------------------------|
-| Purpose and decisions needed | Name the objective, decision context, sponsor, and what the session must resolve or advance.           |
-| Agenda and attendees         | List topics, time allocations, required participants, and decision-makers.                             |
-| Prior follow-ups             | Show open, closed, overdue, and escalated follow-ups from the prior session.            |
-| KPI snapshot                 | Summarize core performance measures, targets, trends, and caveats.                                     |
-| Priority topics              | Frame 2–3 issues with data, root-cause hypotheses, resident/field signals, and questions for the room. |
-| Data quality notes           | Define sources, refresh dates, exclusions, limitations, confidence level, and any changes in method.   |
-| Requested preparation        | List agency data, documents, decisions, or participants needed before the session.                     |
+Open with the decision. For example, which requests for cleaning and boarding could Public Works receive directly when a Vacant Building Notice is already in place?
+
+| Section | Include |
+| --- | --- |
+| Purpose | What needs to change and who has authority to decide. |
+| Agenda and attendees | Topics, time needed for decisions and participants. |
+| Prior follow-ups | What happened, the evidence and any overdue or unresolved work. |
+| Measures | Results, targets, trends, dates and important limitations. |
+| Priority topics | Possible explanations, field observations, resident accounts and options to discuss. |
+| Data notes | Sources, update dates, exclusions, missing information and changes in method. |
+| Preparation | Records, answers or people the agency should bring. |
 
 ### Template 2: Stat deck
 
-| **Slide / section**               | **Minimum content**                                                                 |
-|-----------------------------------|-------------------------------------------------------------------------------------|
-| 1\. Purpose and decisions         | What this session is for and what decisions are needed.                             |
-| 2\. Follow-ups from last session | Status by owner, date, and evidence.                                                |
-| 3\. KPI snapshot                  | Core KPIs, targets, trends, and caveats.                                            |
-| 4\. Resident and field signal     | 311, complaints, surveys, field observations, maps, photos, or frontline insights.  |
-| 5\. Deep dive 1                   | Problem statement, data, root causes, options, decision needed, and proposed owner. |
-| 6\. Deep dive 2                   | Same structure; avoid adding topics that cannot receive meaningful discussion.      |
-| 7\. Follow-ups and next steps    | Owners, dates, evidence standards, and escalation path.                             |
+Use the slides to show what people need to see to make a decision. Keep the time plan in the agenda. A single question may need several slides, while another may need only a brief discussion.
+
+| Section | What to show |
+| --- | --- |
+| Opening | Purpose, agenda and decisions needed. |
+| Earlier commitments | What happened, who acted, the date and supporting evidence. |
+| Performance | Measures, targets, trends and limits on comparisons. |
+| Resident experience | Relevant 311 reports, surveys, maps, field observations or frontline accounts. |
+| Each priority question | The problem, evidence, possible causes, options, decision and proposed lead. |
+| Next steps | Agreed actions, owners, dates and how to raise unresolved questions. |
 
 ### Template 3: Follow-up memo
 
-| **Section**        | **Purpose**                                                                                         |
-|--------------------|-----------------------------------------------------------------------------------------------------|
-| Session summary    | Briefly state what was reviewed and what changed as a result of the session.                        |
-| Decisions made     | Record decisions, decision-maker, date, and operational effect.                                     |
-| Follow-ups          | List action item, owner, due date, definition of done, and evidence standard.                       |
-| Data requests      | List requested data, source owner, due date, and intended use.                                      |
-| Escalations        | Name issues needing executive decision, delivery activation, product discovery, or data governance. |
-| Next session focus | Identify likely topics, carry-forward items, and data needed for the next cycle.                    |
+| Section | Include |
+| --- | --- |
+| Session summary | Issues, relevant data and responses to previous follow-ups. |
+| Decisions | Who decided, when and how the work changes. |
+| Requests and commitments | Each agency request, agreed action, responsible person, date and evidence expected. |
+| Materials needed | Additional data or documents for the next meeting, who can provide them and when. |
+| Decisions still needed | The unresolved question and who can answer it. Identify any request for coordination, data help or service redesign. |
+| Next review | What to check again, including the effect on the service. |
 
 ### Template 4: Follow-up tracker
 
-| **Field**             | **Definition**                                                                            |
-|-----------------------|-------------------------------------------------------------------------------------------|
-| ID                    | Unique follow-up identifier.                                                             |
-| Stat / agency / issue | Routine and topic that produced the follow-up.                                           |
-| Follow-up             | Specific action to be taken; written as a result-oriented task.                           |
-| Owner                 | One accountable person, not a group.                                                      |
-| Due date              | Date agreed in session or immediately after.                                              |
-| Evidence of done      | What must be shown to close the item.                                                     |
-| Status                | One of the follow-up colors: White (not due), Yellow (in progress), Red (overdue), Green (complete). |
-| Notes / blockers      | Current update, blocker, or decision needed.                                              |
-| Escalation path       | Named authorizer or routine if the item cannot move.                                      |
+Use the existing entry when updating an action. An agency may have issued a clearer notice while still waiting to learn whether fewer applicants need to call for an explanation. Keep the date of the notice and the later check on calls distinct.
+
+| Field | What to record |
+| --- | --- |
+| ID | The identifier for this follow-up. |
+| Stat, agency and issue | Where the action originated. |
+| Follow-up | A specific action and its purpose. |
+| Owner | The person who agreed to take the next step. |
+| Due date | When that person agreed to complete it. |
+| Evidence | How to confirm completion and what still needs checking. |
+| Status | Write the [status in words](method-playbook.md#weekly-status-report), even when the tracker also uses color. |
+| Notes | Latest update, cause of any delay and plan to recover. |
+| Escalation | Who can resolve the obstacle or decide between options. |
 
 ### Template 5: Weekly status report
 
-| **Section**                 | **Question answered**                                             |
-|-----------------------------|-------------------------------------------------------------------|
-| New or emerging issues      | What should leadership know before the next Stat?                 |
-| Top blockers                | What decisions or interventions are needed this week?             |
-| Overdue follow-ups          | Which follow-ups missed deadlines and what is the recovery plan? |
-| Completed items             | What was closed with evidence this week?                          |
-| Risks to commitments to residents | What could affect trust, service continuity, or published reporting? |
-| Looking ahead               | What sessions, decisions, or deadlines are coming next?           |
+| Section | Question answered |
+| --- | --- |
+| New issues | What should leadership know before the next Stat? |
+| Decisions | Which choices need attention this week? |
+| Overdue work | What missed its deadline and what will change? |
+| Completed actions | Which actions have evidence of completion? What effect still needs checking? |
+| Risks to residents | What could interrupt a service or change what people have been told? |
+| Looking ahead | Which sessions, decisions or deadlines are coming next? |
 
 ## Read alongside
 
-- [CitiStat Method Playbook](method-playbook.md): the operating standards these templates support.
-- [CitiStat Quality Standards](quality-standards.md): the QA bar every template output must meet.
+- [CitiStat Method Playbook](method-playbook.md)
+- [CitiStat Quality Standards](quality-standards.md)

@@ -1,134 +1,107 @@
 # CitiStat Strategic Framework
 
-{{ page_header(summary="How Baltimore uses CitiStat to turn priority outcomes into focused, measurable action.", category="CITISTAT · STRATEGIC FRAMEWORK", tagline="How the City focuses on a few priority problems and stays with them until they move.") }}
+{{ page_header(summary="How Baltimore chooses a service problem for review, brings the right people together and checks the result.", category="CITISTAT · STRATEGIC FRAMEWORK") }}
 
 ## What CitiStat is
 
-CitiStat is how Baltimore reviews performance at the top. In these sessions, City leadership, agencies, and the Mayor's Office of Performance and Innovation (OPI) use data to choose a small number of problems that matter, decide what to do about them, and follow through until conditions change. Baltimore pioneered CitiStat in 1999. [City Code Article 1, Subtitle 61](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/61) makes it law.
+At [CitiStat](index.md), City leaders, agency staff and the Mayor’s Office of Performance and Innovation (OPI) examine how a City service is working. The purpose is to make a decision that can change someone’s experience of that service.
 
-CitiStat works because it does one job and refuses the others. It does not review everything an agency does. It finds the places where a priority outcome is required but not moving, concentrates attention and resources there, tests a specific tactic, and stays with it until the result changes or the approach is retired.
+Take illegal dumping. Crews may be clearing sites faster across the city while the same blocks still need attention every week. The agency can look at when crews visit, how long the block stays clear and what residents say happens between visits. If a change depends on several agencies, the people who can agree on that change need to be part of the review.
 
-### How CitiStat fits: three connected jobs
+### How CitiStat fits
 
-CitiStat is one link in a connected chain. The Mayor's Action Plan sets the destination, Agency Performance Plans map how each agency gets there, and CitiStat is where leadership and agencies work the goals that need executive attention until they move.
+The Mayor’s Action Plan describes the City’s priorities. Agency performance plans identify the services and measures each agency will use to track progress. An agency’s own reviews help managers work out what they can change directly and where they need help.
 
-| Layer | What it sets | How it connects to CitiStat |
-| --- | --- | --- |
-| **Mayor's Action Plan** | The Mayor's goals, strategies, and KPIs | The source of the outcomes CitiStat drives toward |
-| **Agency Performance Plans** | Each agency's services, initiatives, and measures | Translate the Mayor's goals into what each agency delivers and how it is measured |
-| **CitiStat** | Where leadership works the priorities that need its attention | Takes the goals and measures that are off track or need coordination and drives them, in specific places, until they move |
-
-The three reinforce each other: every CitiStat topic should trace back to a Mayor's Action Plan goal and an Agency Performance Plan measure. If a problem is not important enough to sit in the Action Plan or a Performance Plan, it is not important enough for CitiStat.
+CitiStat gives agency staff and City leaders a place to examine those questions together. A strategy review, sometimes called a stocktake, looks across commitments to a goal in the Mayor’s Action Plan. If a cleanup commitment matters to both reviews, use the same dates, observations and account of what the agencies have agreed to do. Explain any differences in what the reviews measure.
 
 ## What CitiStat should and should not be
 
-| CitiStat should be | CitiStat should not be |
+Keep the discussion focused on the decisions people can make. Invite agency staff to describe the work first. They may know why a promising change failed, which part of a report needs correction or what help would let them try again.
+
+| If the question is… | Start with… |
 | --- | --- |
-| An executive forum focused on a limited number of priority outcomes and locations | A comprehensive review of every agency activity |
-| A structured problem-solving process built on clear actions, ownership, and follow-through | A routine dashboard review or status update |
-| A way to coordinate cross-agency resources and remove barriers | A replacement for agency leadership or project management |
-| A place to test, evaluate, and scale what works | A permanent home for every pilot or task force |
-| A source of both support and accountability for agency leaders | A forum that rewards rehearsed answers or accepts vague commitments |
+| Can we change tomorrow’s route? | The agency manager who can adjust the work. |
+| Why do two reports count the same block differently? | The people responsible for the records and definitions. |
+| Can two agencies coordinate visits to the same block? | The agencies and OPI’s Performance team to agree on the sequence. |
+| Do we need a different approach, more resources or a decision across agencies? | The people with authority to decide, using CitiStat when a joint review and follow-up would help. |
 
 ## The four tenets of Stat
 
-Every Stat holds to the four tenets that have defined the work since Baltimore founded CitiStat in 1999:
+The [2025 CitiStat Annual Report, page 4](https://www.baltimorecity.gov/media/document/citistat-annual-report-20250pdf#page=6) sets out four principles. Here’s how they apply to repeat dumping.
 
-1. Timely, accurate intelligence shared by all: reliable data, resident signals, and field validation, so the room is not arguing about the numbers.
-2. Rapid deployment of resources: use the session to move people, attention, tools, and funding toward the problem.
-3. Effective tactics and strategies: ask what was tried, what changed, why, and what to test next.
-4. Relentless follow-up and assessment: track every follow-up to closure with evidence.
+1. **Timely, accurate information.** Compare service requests with crew records and recent observations of the block. Identify any gaps.
+2. **Rapid deployment of resources.** If access is blocking a cleanup, bring in the person who can arrange access while the crew is available.
+3. **Effective tactics and strategies.** Ask why the problem returns. Decide what to try and what would make the agency change course.
+4. **Relentless follow-up and assessment.** Check whether the crew completed the work and whether dumping returned.
 
 ## The place-based model
 
-For operating agencies, CitiStat is moving to a place-based model, beginning with Housing (DHCD) and DOT and extending to Police and Fire & EMS. Place is the unit of action.
+A place-based review starts with one outcome in a defined area. It might concentrate on a group of blocks with repeat dumping, a corridor where people have difficulty crossing safely or a cluster of vacant buildings. Define the area precisely enough to guide work and keep it stable long enough to compare results.
 
-Citywide averages describe Baltimore's overall condition, but they hide sharp differences between blocks, corridors, and neighborhoods. An agency can improve on average while the places with the greatest need stay stuck. So CitiStat narrows its focus. Each session takes one outcome, no more than two geographies, and two or three operational pressure points. A geography is drawn to fit the problem: a cluster of blocks for vacant housing, a single corridor or intersection for traffic safety. It is precise enough to guide where resources go, and stable enough to measure progress over time. The data points to the location, the location focuses the conversation, and follow-through shows whether the fix worked.
+One way to keep the discussion manageable is to choose one or two places and two or three things the City can change there. For example, collection access and vacant lot maintenance may both affect whether a block stays clear.
 
 ### When a place earns executive attention
 
-CitiStat and agency partners weigh a candidate geography against six criteria:
-
-| Criterion | The question |
+| Consider | Ask |
 | --- | --- |
-| Severity | Is the harm or service gap large enough to warrant executive time? |
-| Concentration | Is much of the problem concentrated in a clearly defined, manageable area? |
-| Ability to act | Does the City have the authority, resources, and tactics to improve the condition? |
-| Value of coordination | Will coordinated action beat what any single agency could do alone? |
-| Equity and resident impact | Will it reduce a documented disparity or resident burden without stigmatizing the community? |
-| Readiness and learning value | Can the City set a baseline, launch on time, and generate evidence to guide what comes next? |
-
-A stable or on-track measure is acknowledged and passed over. Session time goes to a visible performance deficit, an active tactic, a barrier, or a decision that needs executive authority.
+| Severity | How much harm or delay are people experiencing? |
+| Concentration | How much of the problem occurs in this area? |
+| Ability to act | Which change is within the City’s authority and resources? |
+| Coordination | What would agencies working together accomplish that one agency could not? |
+| Fairness | Whose experience might be missing from the reports? Could the way we describe the area stigmatize residents? |
+| Learning | What can we observe now and check again after the change? |
 
 ## How a Stat runs
 
-CitiStat runs in two formats. The **monthly agency Stat** is the standing review for each principal agency named in Subtitle 61. The **biweekly place-based Stat** is a two-hour working session for operating agencies, chaired by the City Administrator, with the extra time reserved for deeper analysis and decisions, not a longer agenda. A place-based session works through:
+Agency reviews start with earlier commitments, relevant measures and what staff have observed. A review focused on a place adds evidence about conditions there. A review of a topic such as [permitting](portfolio/permit-stat.md) may bring together several agencies that handle different steps in the same process.
 
-- The priority outcome and the geographic focus
-- Prior commitments, progress, and open actions
-- Root-cause diagnosis using data and field intelligence
-- Tactics, and where to deploy resources
-- Barriers to resolve and executive decisions to make
-- Commitments, owners, deadlines, and next steps
-
-The mechanics that make a Stat repeatable are in the [Method Playbook](method-playbook.md#the-session-agendas): the time-boxed agendas, the step-by-step preparation cycle keyed to the meeting date, facilitation questions, and cabinet attendance.
+The [session agendas](method-playbook.md#the-session-agendas) show how to leave time for a decision. A place or topic can merit additional attention alongside the [required principal-agency meetings](#the-legal-mandate).
 
 ## When to escalate an issue to CitiStat
 
-An issue moves from an agency's own performance management into CitiStat when executive attention can materially change the outcome, and at least one of these holds. Performance is materially off track, meaning a Mayor's Action Plan outcome or Agency Performance Plan milestone has missed its target for two straight cycles or is projected to miss by a wide margin. The problem is concentrated where coordinated action could produce a visible improvement. Two or more agencies share responsibility and none can clear the barrier alone. There is a significant risk to life-safety, legal, financial, reputational, or resident-service interests that needs timely executive attention. Or a tactic has produced enough evidence to decide whether to expand, fund, standardize, redesign, or stop it.
+Bring a question to City leaders when their decision could materially change the result. An agency might miss a target in two successive reporting periods, project a serious shortfall or find a local problem that citywide figures obscure. Other reasons include a dependency no single agency can resolve or a choice about whether to expand, change or stop a pilot.
 
-Admission is not permanent. A Stat that stops producing decisions, commitments, or learning is redesigned, paused, merged, or handed off. The [continuation test](method-playbook.md#issue-selection-and-continuation) in the Playbook sets the bar.
+Explain the consequence of waiting. Urgent threats to safety, legal obligations, public funds or continuity of service may need action before the next meeting. Use the appropriate immediate response process.
+
+At the next review, ask whether the discussion led to a decision, a change in practice or new evidence. The [continuation test](method-playbook.md#issue-selection-and-continuation) helps decide what deserves further discussion.
 
 ## The legal mandate
 
-Subtitle 61 gives CitiStat a management mandate and sets obligations for both OPI and principal agencies:
+[Article 1, Subtitle 61 of the Baltimore City Code](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/61) establishes the CitiStat Program. The [nine principal agencies](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/61-1) are Fire, Finance, General Services, Health, Housing and Community Development, Police, Public Works, Recreation and Parks, and Transportation.
 
-| Mandate | What it requires |
-| --- | --- |
-| Monthly Stats with each principal agency | OPI keeps an annual schedule and convenes recurring sessions with the agencies Subtitle 61 covers. |
-| Annual report to the Mayor and Council by January 31 | The report summarizes agency performance, areas to improve, and recommendations for the year ahead. |
-| Authority to request relevant data | Agencies provide the data needed for review, analysis, transparency, and follow-up. |
-| Agency internal Stat and Data-Driven Officer | Each principal agency runs its own internal Stat and names a Data-Driven Officer reporting to the agency head. |
+Under [§ 61-4](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/61-4), the Program develops an annual schedule for at least one meeting a month with each principal agency. It prepares annual performance plans in consultation with those agencies and the City Administrator, may request relevant data and must produce [meeting memoranda](method-playbook.md#the-citistat-cycle). By January 31, the Program must report to the Mayor and City Council on the previous year’s performance of participating principal agencies, areas for improvement and recommendations for the year ahead.
 
-The nine principal agencies are the Fire Department, Department of Finance, Department of General Services, Health Department, Department of Housing and Community Development, Police Department, Department of Public Works, Department of Recreation and Parks, and Department of Transportation.
+[Section 61-5](https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/61-5) assigns each principal agency its own responsibilities. These include running an internal CitiStat process, monitoring its plan, addressing gaps in service outcomes and reporting relevant data on request. Each agency identifies a data-driven officer who reports directly to the agency head.
 
 ## Governance and roles
 
-CitiStat depends on a clear division of authority. The City Administrator chairs the place-based sessions, sets a collaborative tone, and keeps agencies accountable for attendance, data, and follow-through. The Mayor, or a designee, sets the priority outcomes, approves the priority geographies, receives a short update each cycle, and attends at least once a quarter. Deputy Mayors advocate for their agencies in agenda-setting and hold them accountable to the schedule. Agencies provide data in the least restrictive form the law allows, complete their follow-ups, and manage their own CitiStat process through their Data-Driven Officer.
+The Mayor’s Office helps set priorities and bring decisions to the officials who can make them. A City Administrator or Deputy Mayor chairing a session can resolve questions within their authority or take them to the appropriate decision-maker. Agencies retain responsibility for their operations, employees and results.
 
-The CitiStat team runs the sessions and applies the four tenets. The Executive Director is the CitiStat Director and owns the program; the Deputy Chief Performance Officer leads it day to day. The Playbook's [roles and decision rights](method-playbook.md#roles-and-decision-rights) set out who owns each deliverable.
-
-CitiStat has no agency management authority. It recommends, coordinates, and monitors commitments; agencies own the work.
+OPI’s Executive Director serves as CitiStat Director. The Deputy Chief Performance Officer leads the Performance team’s day-to-day work. The [Method Playbook](method-playbook.md#roles-and-decision-rights) explains who prepares the analysis, checks it and follows up with agencies.
 
 ## Data you can trust
 
-CitiStat only earns leadership's time if the numbers hold up. Every Stat product passes an independent quality review by the **CitiStat Program Manager** before it is presented, checking the logic, investigating outliers, confirming a coherent narrative, and making sure the data is documented and reproducible. The full quality bar is in the [Method Playbook](method-playbook.md#the-quality-bar).
+If one report counts requests and another counts sites, the totals can differ even when both are accurate. Before using either figure, check what it counts, which dates it covers and how it handles repeat reports. Tell decision-makers what remains uncertain and how it might affect the choice. See the [quality checks](quality-standards.md).
 
 ## How CitiStat connects to the rest of OPI
 
-CitiStat identifies the problem; the rest of OPI helps explain, design, deliver, and sustain the fix:
-
-| OPI service | How it supports CitiStat |
+| Service | When it can help |
 | --- | --- |
-| Citywide Performance Management | Runs the Stat method, the session cycle, KPI discipline, follow-up, and annual reporting. |
-| Citywide Data and Analytics | Builds the KPI definitions, dashboards, pipelines, maps, and open data behind the sessions. |
-| Innovation Lab | Turns service problems into practical fixes through service design, product work, and responsible AI pilots. |
-| Cross-Agency Delivery | Activates when an issue needs sequencing across agencies, named decision rights, and weekly delivery discipline. |
-| AdminOps | Maintains portfolio visibility, published reporting, Council readiness, and knowledge management. |
+| [CitiStat and Performance Management](../../services/citywide-performance-management.md) | Plan agency reviews, monitor the Mayor’s Action Plan, coordinate known steps across agencies and check commitments. |
+| [Citywide Data and Analytics](../../services/citywide-data-and-analytics.md) | Work with agencies to reconcile records, document a measure or build a reliable feed for recurring analysis. |
+| [Innovation Lab](../../services/innovation-lab.md) | Investigate a persistent problem with residents and staff, test a change or lead an agreed intensive effort such as a Tiger Team. |
+| [OPI Administration and Operations](../../services/admin-ops.md) | Coordinate office resources, records, briefings and public communication. |
+
+A request for help leaves the current commitment and review date with the existing owner until the receiving lead accepts the work. See [How Work Moves Through OPI](../../../how-we-work/how-work-moves-through-opi.md).
 
 ## What success looks like
 
-| Dimension | What success looks like |
-| --- | --- |
-| Routine reliability | Sessions happen as scheduled; memos are on time; follow-ups are tracked and closed with evidence. |
-| Service improvement | Priority places show measurable gains: shorter cycle times, smaller backlogs, fewer repeat problems. |
-| Data integrity | Priority measures are defined with owner, formula, source, cadence, caveats, and equity or geographic cuts. |
-| Agency utility and culture | Agencies find sessions useful, humane, and decision-oriented, and act on them outside the room. |
-| Cross-agency throughput | Stuck issues move to delivery with named owners, milestones, and sustainment plans. |
-| Public trust | Residents and Council can see what is being measured, what changed, and what remains open. |
+A useful review leaves the agency clear about the decision and what to do next. A timely memo lets others check the agreement. Evidence of better service comes from what happens afterward.
+
+For the block in our example, check how long the site stayed clear, whether dumping moved nearby and what residents observed. A fall in calls could reflect a change in reporting. Say what the evidence supports, what still needs checking and when the agency will look again.
 
 ## Read alongside
 
-- [CitiStat Method Playbook](method-playbook.md): the operating manual, covering roles, the full session cycle, and the quality bar.
-- [CitiStat Portfolio](portfolio/index.md): the portfolio register and its Stat briefs.
-- [About Performance](../../../about-us/our-teams/performance/about-performance.md): how CitiStat fits inside citywide performance management.
+- [CitiStat Portfolio](portfolio/index.md)
+- [About Performance](../../../about-us/our-teams/performance/about-performance.md)
+- [Glossary of OPI Terms](../../../resources/reference/glossary.md)

@@ -9,6 +9,7 @@
     <p class="opi-hero-eyebrow">{{ page.meta.hero_eyebrow }}</p>
     <h1>{{ page.meta.hero_title }}</h1>
     <p class="opi-hero-summary">{{ page.meta.hero_summary }}</p>
+    <a class="opi-service-link" href="https://www.baltimorecity.gov/311services">{{ page.meta.service_link | e }}</a>
   </header>
   {% include "partials/home-actions.html" %}
   {{ page.content }}

@@ -1,12 +1,15 @@
-- meta: Section
-  title: Reference
-  body: "Shared definitions, service accountability, playbooks, and supporting references."
+- meta: Reference
+  title: Find a definition or method
+  body: Compare services or see how a Tiger Team tests a change.
   href: reference/
-- meta: Page
-  title: Accessibility
-  body: "What OPI Foundations promises, how accessibility is tested, and how to report a barrier."
+  link_label: Open the reference guides
+- meta: Accessibility
+  title: Report a barrier
+  body: Tell us which page or task gave you trouble and what would help.
   href: accessibility/
-- meta: Page
-  title: Contributing
-  body: "How to suggest a change, report a problem, or propose new content."
+  link_label: Find accessibility help
+- meta: Contributing
+  title: Suggest a change
+  body: Send a correction by email or propose an edit on GitHub.
   href: contributing/
+  link_label: Send a correction

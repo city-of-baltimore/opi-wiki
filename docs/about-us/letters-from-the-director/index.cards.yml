@@ -1,24 +1,30 @@
 - meta: Letter
   title: "On OPI Foundations"
-  body: "Why we're publishing this body of work, and what it's for."
+  body: "Why publish a guide to how a City office works?"
   href: on-opi-foundations/
+  link_label: Read the letter
 - meta: Letter
   title: "On Innovation and Civic Design"
-  body: "What it means to bring innovation discipline and civic design into city hall."
+  body: "What can you learn by watching someone fill out a form?"
   href: on-innovation-and-civic-design/
+  link_label: Read the letter
 - meta: Letter
   title: "On Trustworthy Data"
-  body: "Why trustworthy data is a precondition for everything else."
+  body: "What makes a City figure worth relying on?"
   href: on-trustworthy-data/
+  link_label: Read the letter
 - meta: Letter
   title: "On Performance Management"
-  body: "What modern performance management looks like inside a city government."
+  body: "How do we know what happened after a meeting?"
   href: on-performance-management/
+  link_label: Read the letter
 - meta: Letter
   title: "On Cross-Agency Delivery"
-  body: "Why some of the city's most important problems can only be solved across agency boundaries."
+  body: "Who follows through when a problem crosses department lines?"
   href: on-cross-agency-delivery/
+  link_label: Read the letter
 - meta: Letter
   title: "On AdminOps"
-  body: "Why an office's operations and administration matter as much as its strategy."
+  body: "What has to happen before someone can start work at OPI?"
   href: on-admin-ops/
+  link_label: Read the letter

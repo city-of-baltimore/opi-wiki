@@ -1,5 +1,9 @@
 # On Trustworthy Data
 
+**Reading note.** See how [Data Governance & Analytics](../our-teams/data-and-analytics/index.md) works with agencies to check a number.
+
+---
+
 {{ page_header(summary="Why trustworthy data is a precondition for everything else.") }}
 
 **Trustworthy Data Is the Foundation of Smarter Government**

@@ -1,24 +1,25 @@
 # Services
 
-> What OPI delivers for the City: five services, delivered by four teams.
+OPI offers four services. If you work for a City agency, you can
+[describe the problem to OPI](../how-to-engage-opi.md) without choosing one first.
 
-A **service** is what OPI delivers. It is distinct from a **team** (a group with staff and budget) and a **program** (an ongoing routine). Each of OPI's four teams delivers a service. Cross-Agency Delivery is delivered across teams, which makes five services in all.
-
-| Service | What OPI delivers | Delivered by |
+| Service | Who provides it | When it can help |
 | --- | --- | --- |
-| [AdminOps](admin-ops.md) | Keeps OPI running, documented, and sustained | Director's Office |
-| [Citywide Performance Management](citywide-performance-management.md) | Turns priorities into measures and commitments through regular performance reviews | Performance team |
-| [Citywide Data and Analytics](citywide-data-and-analytics.md) | Data and analytics the City can rely on to act | Data and Analytics team |
-| [Innovation Lab](innovation-lab.md) | Design, product, and delivery methods that solve service problems | Innovation Lab |
-| [Cross-Agency Delivery](cross-agency-delivery/index.md) | Coordination when a problem requires multiple agencies to act together | Drawn from across all of OPI; no standing team |
+| [CitiStat and Performance Management](citywide-performance-management.md) | Performance | A service keeps missing a target, or two agencies need to coordinate work they’ve agreed to do. |
+| [Citywide Data and Analytics](citywide-data-and-analytics.md) | Data Governance & Analytics | Two reports disagree, or staff need a reliable way to measure progress. |
+| [Innovation Lab](innovation-lab.md) | Innovation Lab | A process is hard to use or deliver. The agency wants to test a change with residents or staff. |
+| [OPI Administration and Operations](admin-ops.md) | Director’s Office | OPI needs to keep a contract, purchase or staffing request moving. |
 
 ## How services relate to teams, programs, and products
 
-Teams have staff and budget; services are what those teams deliver. [CitiStat](../programs/citistat/index.md) is a program, a routine that the Performance team operates and all teams support. Products like the [Baltimore City Data Platform](../products/baltimore-city-data-platform.md) are the tools and platforms OPI builds while delivering these services.
+A [team](../../about-us/our-teams/index.md) is a group of people. A service is
+what they do for the City. The Innovation Lab is the name of both.
 
-## Read alongside
+[CitiStat](../programs/citistat/index.md) is a program within the performance
+service. The Performance team runs it day to day with help from across OPI.
+[Products](../products/index.md) include tools such as the Baltimore 311 Explorer.
 
-- [Service Crosswalk](../../resources/reference/service-crosswalk.md): mandate, goal, and outcomes for all five services, on one page
-- [How Work Moves Through OPI](../../how-we-work/how-work-moves-through-opi.md): how work moves from a problem to a fix across all five services
-- [Our Teams](../../about-us/our-teams/index.md)
-- [Glossary of OPI Terms](../../resources/reference/glossary.md)
+## Working with more than one agency
+
+Start with [working across agencies](../../how-we-work/how-work-moves-through-opi.md#working-across-agencies).
+For a comparison of responsibilities and evidence, see the [service crosswalk](../../resources/reference/service-crosswalk.md).

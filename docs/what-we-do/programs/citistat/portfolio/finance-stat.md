@@ -1,44 +1,21 @@
 # Finance Stat
 
-{{ page_header(summary="CitiStat brief for Finance.") }}
+{{ page_header(summary="How much time does an invoice spend waiting at each step?") }}
 
-| **Field**                      | **Value**                                                                                                                               |
-|--------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------|
-| Government Cluster             | City Administrator                                                                                                                      |
-| Stat Type                      | Agency Stat                                                                                                                             |
-| Executive Sponsor / Authorizer | Chief Financial Officer and City Administrator, depending on issue                                                                      |
-| Primary Agency / Agencies      | Department of Finance, BBMR, Procurement, Grants Management, Revenue Collections, MWBOO/SMBA-related partners as needed                 |
-| OPI lead                        | OPI-operated / Performance Team                                                                                                         |
-| Core Data Product              | Financial operations and compliance dashboard                                                                                           |
+A vendor may wait for payment because an invoice is incomplete, a review is pending or a payment has yet to reach the vendor. Knowing which step accounts for the delay changes who can help.
 
-## Purpose
+The [2025 report, page 28](https://www.baltimorecity.gov/media/document/citistat-annual-report-20250pdf#page=30) describes how the scope of Finance Stat expanded beyond procurement. Other questions include revenue collection, online payments, grant requirements and audit findings.
 
-Finance Stat focuses on the financial systems and processes that allow Baltimore City to steward public dollars, collect revenue, pay vendors, procure goods and services, and manage grants.
+## What to check
 
-## Staff Purpose
+Compare complete submissions with those returned for corrections. Check receipt, review, authorization and payment dates. Include invoices still waiting and keep vendor and account details in the appropriate City records.
 
-Staff use Finance Stat to improve procurement, collections, payment systems, revenue operations, audit findings, and grant compliance.
+## What to decide and bring back
 
-## Core Management Questions
+If invoices keep coming back for the same reason, test clearer instructions. If approved invoices wait for payment, find out where they stop moving. Check the next set of invoices for elapsed time and repeat corrections.
 
-- Are financial operations helping agencies deliver or creating avoidable delays?
-- Where are procurement, payment, revenue, audit, or grant compliance bottlenecks?
-- Are residents and businesses able to make payments or receive services efficiently?
-- Which fiscal risks need enterprise attention?
+## Read alongside
 
-## Starter Focus Areas
+For a payment or contract delay affecting a public investment, see [Capital Stat](capital-stat.md).
 
-- Procurement and purchasing queue visibility
-- Audit findings and grant compliance accountability
-- Online payments, collections, and contract data integration
-
-## Standard Artifacts and Data Products
-
-- Pre-meeting memo, Stat deck, follow-up memo, and follow-up tracker.
-- Core data product: Financial operations and compliance dashboard.
-
-## Tiger Team / Delivery Triggers
-
-- Procurement or fiscal barrier affecting multiple agencies
-- Audit or grant compliance issue requiring executive action
-- Financial data integration issue requiring Data / Tech support
+See the [CitiStat Portfolio](index.md) for related briefs and the [follow-up memo outline](../templates.md#template-3-follow-up-memo) for recording commitments.

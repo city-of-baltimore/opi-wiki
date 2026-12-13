@@ -1,16 +1,20 @@
-- meta: "If you're new"
-  title: "What OPI is and why it exists"
-  body: "A short read on the office's mission, vision, and identity."
-  href: about-us/mission-vision-identity/
-- meta: "If you're a partner"
-  title: "How to engage OPI"
-  body: "How partner agencies request a service or respond to a CitiStat request."
+- meta: Neighborhoods
+  title: Explore 311 requests
+  body: Compare reports by place and date. Find out what a closed request can tell you.
+  href: what-we-do/products/baltimore-311-explorer/
+  link_label: Try a neighborhood search
+- meta: City agencies
+  title: Ask OPI for help
+  body: Describe a service problem or respond to a CitiStat follow-up.
   href: what-we-do/how-to-engage-opi/
-- meta: "If you're learning the language"
-  title: "Glossary of OPI Terms"
-  body: "Plain-language definitions of OPI's active vocabulary and retired terms."
-  href: resources/reference/glossary/
-- meta: "If you're curious"
-  title: "Letters from the Director"
-  body: "Plain-language reflections on what we're building and why."
-  href: about-us/letters-from-the-director/
+  link_label: Find the agency contact
+- meta: Agency staff
+  title: Prepare for CitiStat
+  body: See what happens between meetings and find the memo and slide outlines.
+  href: what-we-do/programs/citistat/
+  link_label: Plan for a Stat
+- meta: Agency partners
+  title: Test a change to a service
+  body: See what parking officers helped change and when to bring a problem to the Innovation Lab.
+  href: what-we-do/services/innovation-lab/
+  link_label: See how a pilot works

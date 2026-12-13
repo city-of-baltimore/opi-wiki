@@ -1,44 +1,21 @@
 # Health Stat
 
-{{ page_header(summary="CitiStat brief for Health.") }}
+{{ page_header(summary="How long do residents wait for an inspection after reporting a concern?") }}
 
-| **Field**                      | **Value**                                                                                            |
-|--------------------------------|------------------------------------------------------------------------------------------------------|
-| Government Cluster             | Health and Human Services                                                                            |
-| Stat Type                      | Agency Stat                                                                                          |
-| Executive Sponsor / Authorizer | Deputy Mayor for Health and Human Services                                                           |
-| Primary Agency / Agencies      | Baltimore City Health Department                                                                     |
-| OPI lead                        | OPI-operated / Performance Team                                                                      |
-| Core Data Product              | Public health service performance dashboard                                                          |
+The Baltimore City Health Department’s work includes environmental health, animal services, maternal and child health, clinical services, older adult support and substance use response. Each service needs a measure that reflects what the person seeking help experienced.
 
-## Purpose
+The [2025 report, page 7](https://www.baltimorecity.gov/media/document/citistat-annual-report-20250pdf#page=9) examines how often the department met 311 response targets. An inspection example shows what to check alongside an on-time rate.
 
-Health Stat focuses on Baltimore’s public health infrastructure, including environmental health, animal services, maternal and child health, substance use response, clinical services, older adult supports, and other health functions that affect community well-being.
+## What to check
 
-## Staff Purpose
+Compare the dates of the initial report, the visit and the follow-up. Separate urgent and routine cases, include people still waiting and ask whether staffing, contracts or a handoff affected the timeline. Use aggregate data to protect privacy.
 
-Staff use Health Stat to monitor service timeliness, public health program implementation, contract and grant management, overdose strategy, environmental health response, and coordination with housing, human services, and community partners.
+## What to decide and bring back
 
-## Core Management Questions
+If visits happen promptly but follow-up stalls, ask the office handling the next step what it needs. After a change, check time to follow-up as well as time to inspection.
 
-- Are public health services timely, reliable, and reaching priority populations?
-- Where are program implementation, contract, staffing, or data barriers slowing progress?
-- Which health issues require cross-agency coordination or public communication?
-- How are public health priorities connected to neighborhood well-being?
+## Read alongside
 
-## Starter Focus Areas
+For coordination with emergency responders, see [Fire and EMS Stat](fire-and-ems-stat.md).
 
-- Environmental health and animal service performance
-- Overdose strategy implementation and partner coordination
-- Contract lifecycle, grant management, and staffing stabilization
-
-## Standard Artifacts and Data Products
-
-- Pre-meeting memo, Stat deck, follow-up memo, and follow-up tracker.
-- Core data product: Public health service performance dashboard.
-
-## Tiger Team / Delivery Triggers
-
-- Health service issue spanning housing, public safety, or human services
-- Contract or grant barrier affecting service continuity
-- Public health data issue requiring Data and Analytics support
+See the [CitiStat Portfolio](index.md) for related briefs and the [follow-up memo outline](../templates.md#template-3-follow-up-memo) for recording commitments.

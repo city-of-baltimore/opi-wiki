@@ -1,12 +1,15 @@
-- meta: Document
-  title: "Glossary of OPI Terms"
-  body: "Plain-language definitions of every term used inside OPI."
+- meta: Language
+  title: Glossary of OPI Terms
+  body: Look up a term from a meeting or find the current name for older guidance.
   href: glossary/
-- meta: Reference
-  title: "Service Crosswalk"
-  body: "How OPI's five services connect mandate, ownership, goals, and outcomes."
+  link_label: Look up a term
+- meta: Responsibilities
+  title: Service Crosswalk
+  body: Check who decides and what evidence to bring back for each of OPI’s four services.
   href: service-crosswalk/
-- meta: Playbook
-  title: "Tiger Teams Playbook"
-  body: "How OPI runs short-cycle, cross-functional Tiger Teams."
+  link_label: Compare responsibilities
+- meta: Fieldwork
+  title: Tiger Teams Playbook
+  body: Decide when to use a Tiger Team and follow a test on a single collection route.
   href: tiger-teams-playbook/
+  link_label: Plan a test

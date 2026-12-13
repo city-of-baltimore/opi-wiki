@@ -1,44 +1,21 @@
 # Tech Stat
 
-{{ page_header(summary="CitiStat brief for Tech.") }}
+{{ page_header(summary="After a system comes back online, can staff finish the cases that were waiting?") }}
 
-| **Field**                      | **Value**                                                                                                                                                     |
-|--------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Government Cluster             | Internal Services                                                                                                                                             |
-| Stat Type                      | Thematic Stat                                                                                                                                                 |
-| Executive Sponsor / Authorizer | Deputy City Administrator                                                                                                                                     |
-| Primary Agency / Agencies      | BCIT as primary agency; agency CIOs / technology leads from BCRP, BCHD, DPW, Police, Fire, and other major operating agencies                                 |
-| OPI lead                        | OPI-operated / Data Team-led with BCIT and agency CIO participation                                                                                           |
-| Core Data Product              | Technology portfolio and service reliability dashboard                                                                                                        |
+Baltimore City Information Technology (BCIT) and agency technology leads can compare system performance with the tasks staff and residents need to complete. A restored connection may leave agencies with work to recover.
 
-## Purpose
+The [2025 BCIT Stat account, page 9](https://www.baltimorecity.gov/media/document/citistat-annual-report-20250pdf#page=11) describes a review of City technology projects, staffing and purchasing. A service interruption illustrates how to examine the effect on agency operations.
 
-Tech Stat focuses on the technology systems, service delivery, and governance practices that help City government operate reliably. BCIT is the primary agency, but major agency CIOs and technology leads should participate because technology performance is experienced across departments.
+## What to check
 
-## Staff Purpose
+Compare the time the system became available with the time users could complete the affected task. Count unfinished cases, failed retries and support requests. Keep sensitive incident details in the appropriate City systems.
 
-Staff use Tech Stat to review IT project delivery, service desk performance, enterprise system reliability, technology procurement governance, system implementation risks, and agency technology support.
+## What to decide and bring back
 
-## Core Management Questions
+Identify who can restore access, who can recover waiting work and who will tell people what to do next. After a change, ask the agency to confirm that staff can finish their tasks and report how long it took to clear the backlog.
 
-- Are enterprise technology services stable, secure, and responsive to agency needs?
-- Are major technology projects being delivered with clear requirements, governance, and change control?
-- Where are system failures, access issues, or implementation risks affecting service delivery?
-- How are BCIT and agency technology leads coordinating on shared priorities?
+## Read alongside
 
-## Starter Focus Areas
+For an issue with how 311 requests reach an agency, see [311 Stat](311-stat.md).
 
-- Technology project portfolio visibility
-- Service desk and system reliability performance
-- Agency technology coordination and implementation governance
-
-## Standard Artifacts and Data Products
-
-- Pre-meeting memo, Stat deck, follow-up memo, and follow-up tracker.
-- Core data product: Technology portfolio and service reliability dashboard.
-
-## Tiger Team / Delivery Triggers
-
-- Major system implementation risk
-- Technology dependency blocking a mayoral or agency priority
-- Cross-agency technology issue requiring executive prioritization
+See the [CitiStat Portfolio](index.md) for related briefs and the [follow-up memo outline](../templates.md#template-3-follow-up-memo) for recording commitments.

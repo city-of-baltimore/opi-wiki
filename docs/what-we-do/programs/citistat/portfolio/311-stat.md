@@ -1,44 +1,21 @@
 # 311 Stat
 
-{{ page_header(summary="CitiStat brief for 311.") }}
+{{ page_header(summary="Did the right crew get the report, and did the resident get an accurate answer?") }}
 
-| **Field**                      | **Value**                                                                                                                           |
-|--------------------------------|-------------------------------------------------------------------------------------------------------------------------------------|
-| Government Cluster             | Internal Services                                                                                                                   |
-| Stat Type                      | Thematic Stat                                                                                                                       |
-| Executive Sponsor / Authorizer | Deputy City Administrator                                                                                                           |
-| Primary Agency / Agencies      | BCIT / 311; fulfillment agencies including DPW, DOT, DHCD, DGS, BCRP and others                                                     |
-| OPI lead                        | OPI-operated / Data Team-led                                                                                                        |
-| Core Data Product              | 311 performance and resident experience dashboard                                                                                   |
+A resident can call twice about the same streetlight for different reasons. The first request might have gone to the wrong agency, the repair might still be pending or the light might have gone out again.
 
-## Purpose
+The [2025 CitiStat Annual Report, page 10](https://www.baltimorecity.gov/media/document/citistat-annual-report-20250pdf#page=12) describes a fix for requests that closed before the work was done. It does not say how many early closures the fix prevented.
 
-311 Stat focuses on Baltimore’s resident service request experience from intake to closure. It examines whether residents can report issues easily, whether requests are routed correctly, whether agencies complete work reliably, and whether closure messages clearly explain what happened.
+## What to check
 
-## Staff Purpose
+Trace a sample from phone or online intake through assignment, agency response and the message the resident received. Check how duplicates, referrals and repeat problems count toward the promised response time.
 
-Staff use 311 Stat to improve digital intake, routing accuracy, closure quality, duplicate handling, and resident communication.
+## What to decide and bring back
 
-## Core Management Questions
+If reports reach the wrong agency, ask 311 and the receiving agency to agree on routing. If crews completed the work but the message was unclear, test a revised explanation. Compare the next set of repeat calls with the actual repair records.
 
-- Are residents able to submit requests easily through phone and digital channels?
-- Are requests routed to the right agency the first time?
-- Are agencies completing work within realistic and accurate service levels?
-- Are closure messages accurate, understandable, and useful to residents?
+## Read alongside
 
-## Starter Focus Areas
+Use [Baltimore 311](https://www.baltimorecity.gov/311services) to request service or check a request. Use the [311 Explorer](../../../products/baltimore-311-explorer.md) to look for patterns in published data.
 
-- SLA accuracy and service request taxonomy cleanup
-- Routing quality and duplicate / repeat request reduction
-- Closure quality and resident communication improvements
-
-## Standard Artifacts and Data Products
-
-- Pre-meeting memo, Stat deck, follow-up memo, and follow-up tracker.
-- Core data product: 311 performance and resident experience dashboard.
-
-## Tiger Team / Delivery Triggers
-
-- Repeated routing failures affecting multiple agencies
-- Closure quality issues that create resident distrust or repeat contacts
-- Digital intake or service request workflow changes requiring product discovery or a tiger team
+See the [CitiStat Portfolio](index.md) for related briefs and the [follow-up memo outline](../templates.md#template-3-follow-up-memo) for recording commitments.

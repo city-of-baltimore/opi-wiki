@@ -1,12 +1,22 @@
 # What We Do
 
-> The services OPI delivers, the programs it runs, and the products it builds for the City.
+[Ask OPI for help](how-to-engage-opi.md) if your agency needs to understand a
+delay, check a report or try a different way to deliver a service.
 
-This section covers everything OPI produces for Baltimore. [Services](services/index.md) are what OPI delivers for the City: AdminOps, Citywide Performance Management, Citywide Data and Analytics, the Innovation Lab, and Cross-Agency Delivery. [Programs](programs/index.md) are the ongoing routines that may span teams: CitiStat, Data Governance, Open Data, and the Citywide Data Network. [Products](products/index.md) are the tools and platforms OPI builds: the Baltimore Intelligence Center, the Baltimore City Data Platform, the Baltimore City Performance Portal, and Baltimore 311 Explorer.
+## Find the work
 
-The fourth content type is **teams**, the people who do the work, under [Our Teams](../about-us/our-teams/index.md). The [home page](../index.md#how-this-site-is-organized) and the [glossary](../resources/reference/glossary.md) explain how the four fit together.
+[Services](services/index.md) explains what the office offers and
+[our teams](../about-us/our-teams/index.md) introduces the people who do it.
+See [how work moves through OPI](../how-we-work/how-work-moves-through-opi.md)
+if several agencies need to act.
 
-## Read alongside
+## Follow a program
 
-- [How Work Moves Through OPI](../how-we-work/how-work-moves-through-opi.md): how work moves from a problem to a fix across the services
-- [Glossary of OPI Terms](../resources/reference/glossary.md)
+[Programs](programs/index.md) includes [CitiStat](programs/citistat/index.md)
+and the work behind the data the City publishes.
+
+## Find a tool
+
+[Products](products/index.md) explains which tools you can use and which are
+in development. [Explore patterns in 311 requests](products/baltimore-311-explorer.md)
+or [go to Baltimore 311 to make a request](https://www.baltimorecity.gov/311services).

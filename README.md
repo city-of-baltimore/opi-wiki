@@ -349,6 +349,12 @@ behavior together.
 - Run `task prepush` before merging structural or config changes.
 - Treat `site/` as generated output, not source.
 
+The [service directory](docs/what-we-do/services/index.md) lists the four services.
+See [How Work Moves Through OPI](docs/how-we-work/how-work-moves-through-opi.md)
+for coordination and handoffs. Keep the two former service addresses usable for
+people following existing links. The [maintainer guide](MAINTAINERS.md#content-taxonomy-guardrails)
+explains the distinction between current navigation and those bookmarks.
+
 ## Page data model
 
 Use the smallest shared pattern that matches the page need:

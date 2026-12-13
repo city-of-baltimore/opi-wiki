@@ -1,23 +1,21 @@
 # Data Governance
 
-Data Governance is OPI's standing program for making city data trustworthy by design. It sets how data is classified, who stewards it, how quality is checked, how it may be shared, and how AI use is held accountable, so every downstream dashboard, open dataset, and AI product inherits the same discipline.
+Data governance helps City staff decide what a record means, when they can rely on it and who may use it. The agency that collected the data explains the work behind it. [Data Governance & Analytics](../../../about-us/our-teams/data-and-analytics/index.md) helps the agency document definitions, check quality and review how to share the information.
 
-The guiding principle is that OPI owns what the data means, and the platform enforces it. Definitions, sensitivity tiers, and access rules are governance decisions, not engineering ones.
+## When two reports disagree
 
-## What the program covers
+Suppose one report counts missed trash pickups and another counts calls about them. Several neighbors might call about one stop. Compare a few records with the agency and check the dates, duplicate reports, referrals and status changes.
 
-The program starts with classification: every data element carries a sensitivity tier (Public, Protected, Confidential, or Restricted), aligned to the State of Maryland's four-tier scheme. Stewardship names owners for priority datasets and sets up the councils and cadences that keep them accountable. Quality means baseline data-quality checks and standardized PII tagging across the platform's governed data. The KPI dictionary gives each priority metric one official definition. And responsible AI adds use-case intake, risk tiering, human oversight, grounding, and logging before anything scales.
+If a source record is wrong, ask the agency responsible for it to check and correct it. If the reports count different things, label each measure clearly. Check which charts or reports need an update and explain the change to the people who use them.
 
-The full policy covers classification tiers, stewardship roles, privacy, security, inter-agency sharing, and AI accountability. It lives in the [Data Governance Framework](../../../about-us/our-teams/data-and-analytics/data-governance-framework.md).
+## When the purpose changes
 
-## Responsible AI
+A map of repeat requests can help a supervisor spot a pattern across a neighborhood. Using those records to make a decision about one household raises different questions. What evidence connects each report to that household? Who can authorize the use? Can staff answer the question with fewer personal details?
 
-The same governance that classifies and protects data also governs how the City uses AI on it. Access defaults to deny: a governance gate refuses to serve any field or metric that has not cleared governance, and that gate applies both to direct queries and to AI products, so access control and AI governance share one control surface.
+Check the rules for the specific records and purpose. For public release, use the [Open Data publication requirements](../open-data/index.md#what-the-city-can-publish).
 
-Each AI use follows a governed lifecycle. It states the decision it supports, the approved data it needs, its risks, the role of human review, and how results will be evaluated. Models work from governed outputs rather than raw source data, answers stay grounded in approved definitions and sources, activity is logged for monitoring, and a use can be changed, paused, or retired when the evidence or the risk changes.
+## When a tool recommends a decision
 
-## Read alongside
+For a proposed use of artificial intelligence, name the decision and who has authority to make it. Ask how that person can check the sources, challenge an error and stop using a result that could mislead staff. Test the approach on cases with known outcomes, including cases where records are missing.
 
-- [Data Governance Framework](../../../about-us/our-teams/data-and-analytics/data-governance-framework.md): the full policy, including the four sensitivity tiers and AI-accountability rules.
-- [Data and Analytics](../../../about-us/our-teams/data-and-analytics/index.md): the team that runs the program.
-- [Baltimore Intelligence Center](../../products/baltimore-intelligence-center/index.md): the city's governed intelligence and AI product.
+See the [Data Governance Framework](../../../about-us/our-teams/data-and-analytics/data-governance-framework.md) for more on reviewing data quality, privacy and access.

@@ -1,16 +1,20 @@
 - meta: Team
-  title: "Director's Office"
-  body: "The Executive Director's office and the AdminOps function."
+  title: "Director’s Office"
+  body: "What takes priority when two commitments need the same staff? Who can help with office operations or communications?"
   href: directors-office/
+  link_label: See office responsibilities
 - meta: Team
   title: "Performance"
-  body: "The team that runs citywide performance management and operates CitiStat day to day."
+  body: "Where has a service fallen behind? Which agencies need to act, and when will they check the result?"
   href: performance/
+  link_label: See how reviews work
+- meta: Team
+  title: "Data Governance & Analytics"
+  body: "Why do two reports disagree? Which records can we use, and what can we share?"
+  href: data-and-analytics/
+  link_label: Check a measure
 - meta: Team
   title: "Innovation Lab"
-  body: "The team that brings innovation discipline and digital product methodology to city government."
+  body: "Where do people get stuck using a service? How can we try a change with the people who use it?"
   href: innovation-lab/
-- meta: Team
-  title: "Data and Analytics"
-  body: "The team that runs data governance, analytics, and data engineering across the city."
-  href: data-and-analytics/
+  link_label: Learn about the Lab

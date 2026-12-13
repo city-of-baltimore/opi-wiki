@@ -197,10 +197,10 @@ been "fixed" by someone who meant well:
   reconcile it.
 - CitiStat is a program supported by all teams, owned by the CitiStat Director.
   Never a team.
-- Cross-Agency Delivery is a service, not a staffed team. There is no
-  `about-us/our-teams/cross-agency-delivery/`.
-- Never write "CAD." Spell out Cross-Agency Delivery; "x-agency delivery" is the
-  only allowed short form.
+- Performance helps agencies coordinate known steps. The Innovation Lab leads
+  intensive service improvement and Tiger Teams. Agencies run their services.
+- Preserve both former Cross-Agency Delivery bookmarks. Link new guidance
+  to the corresponding sections in How Work Moves Through OPI.
 
 Page ownership and the `docs/_data/people.yml` schema are enforced by
 `check_page_metadata.py` and `check_organization_data.py`. Per the rule at the

@@ -1,44 +1,21 @@
 # Rec Stat
 
-{{ page_header(summary="CitiStat brief for Rec.") }}
+{{ page_header(summary="A class is full. How many families still need a place?") }}
 
-| **Field**                      | **Value**                                                                                                          |
-|--------------------------------|--------------------------------------------------------------------------------------------------------------------|
-| Government Cluster             | Health and Human Services                                                                                          |
-| Stat Type                      | Agency Stat                                                                                                        |
-| Executive Sponsor / Authorizer | Deputy Mayor for Health and Human Services                                                                         |
-| Primary Agency / Agencies      | Department of Recreation and Parks                                                                                 |
-| OPI lead                        | OPI-operated / Performance Team                                                                                    |
-| Core Data Product              | Recreation, parks, and forestry performance dashboard                                                              |
+Recreation and Parks can use registrations, attendance and requests for places to decide whether another session would help. The same review can examine access to recreation centers, youth sports, senior programs, parks, forestry and maintenance.
 
-## Purpose
+The [2025 report, page 11](https://www.baltimorecity.gov/media/document/citistat-annual-report-20250pdf#page=13) describes inaccurate attendance records for senior recreation programs and the start of work to correct them. Check how a count was collected before using it to change a program.
 
-Rec Stat focuses on recreation centers, parks, forestry, senior programming, youth sports, therapeutic recreation, and public spaces that shape neighborhood quality of life.
+## What to check
 
-## Staff Purpose
+Compare enrollment with attendance and any waiting list. Check for duplicate registrations and ask what keeps people from attending. Consider opening hours, accessible facilities, staffing and space.
 
-Staff use Rec Stat to monitor recreation participation, program capacity, forestry backlogs, facility maintenance, safety and security conditions, and capital or operational needs affecting parks and recreation services.
+## What to decide and bring back
 
-## Core Management Questions
+If demand exceeds available places, ask whether another session is feasible. If people enroll but cannot attend, investigate the reason. Check participation after a change, including who still cannot get a place.
 
-- Are recreation programs and facilities accessible, safe, and well-used?
-- Where are forestry, facility, or maintenance backlogs affecting neighborhoods?
-- Are priority populations being served by recreation and parks programming?
-- What operational or capital barriers need executive attention?
+## Read alongside
 
-## Starter Focus Areas
+For a maintenance backlog, ask how long a facility or park feature has been unavailable and whether the work needs [capital funding](capital-stat.md).
 
-- Forestry backlog and service request performance
-- Recreation participation and program capacity
-- Facility maintenance, safety, and staffing readiness
-
-## Standard Artifacts and Data Products
-
-- Pre-meeting memo, Stat deck, follow-up memo, and follow-up tracker.
-- Core data product: Recreation, parks, and forestry performance dashboard.
-
-## Tiger Team / Delivery Triggers
-
-- Forestry or facility backlog requiring tiger team support
-- Safety or security issue requiring interagency coordination
-- Program capacity or staffing issue affecting service access
+See the [CitiStat Portfolio](index.md) for related briefs and the [follow-up memo outline](../templates.md#template-3-follow-up-memo) for recording commitments.

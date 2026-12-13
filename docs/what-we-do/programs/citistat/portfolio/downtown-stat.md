@@ -1,44 +1,21 @@
 # Downtown Stat
 
-{{ page_header(summary="CitiStat brief for Downtown.") }}
+{{ page_header(summary="Several agencies have work on the same block. Which step comes first?") }}
 
-| **Field**                      | **Value**                                                                                                                                       |
-|--------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
-| Government Cluster             | Community and Economic Development                                                                                                              |
-| Stat Type                      | Thematic Stat                                                                                                                                   |
-| Executive Sponsor / Authorizer | Deputy Mayor for Community and Economic Development                                                                                             |
-| Primary Agency / Agencies      | BDC, Downtown partners, DOT, DPW, Police, DHCD, DGS, Finance, and other Downtown RISE partners                                                  |
-| OPI lead                        | Deputy Mayor-led / OPI-supported                                                                                                                |
-| Core Data Product              | Downtown RISE performance dashboard                                                                                                             |
+The [2025 Downtown Stat account, page 24](https://www.baltimorecity.gov/media/document/citistat-annual-report-20250pdf#page=26) describes how City agencies and local partners reviewed Downtown RISE priorities. Those priorities bring together street conditions, public safety, business activity and the experience of people who live, work in or visit downtown.
 
-## Purpose
+Consider a block where a repair and a cleanup are both planned. Completing the cleanup first may mean sending a crew back as soon as construction ends.
 
-Downtown Stat focuses on the health, safety, cleanliness, economic vitality, and public realm conditions of Downtown Baltimore. Downtown is a civic, employment, and business center; its performance affects residents, workers, visitors, and the city’s reputation.
+## What to check
 
-## Staff Purpose
+Bring a map of the affected block, the planned sequence, any open requests and observations from residents, businesses or service crews. Distinguish a change in street conditions from a longer-term change in business activity or tenant retention.
 
-Staff use Downtown Stat to coordinate implementation of Downtown RISE priorities, track public safety and cleanliness conditions, support tenant retention and business activity, align agency work, and resolve place-based barriers.
+## What to decide and bring back
 
-## Core Management Questions
+Ask the agencies and partners to agree on the order of work and when the block can be checked again. If a decision about resources is needed, identify who can make it. Compare the next visit with the original concern.
 
-- Are Downtown RISE priorities moving from plan to implementation?
-- Which blocks, corridors, or assets need coordinated action?
-- How are safety, cleanliness, economic activity, and public realm conditions changing?
-- What decisions are needed from leadership or partners to keep momentum?
+## Read alongside
 
-## Starter Focus Areas
+For recurring dumping across several blocks, see [Clean Stat](clean-stat.md).
 
-- Downtown RISE action tracking
-- Block-level service demand and public realm conditions
-- Tenant retention, economic vitality, and partner coordination
-
-## Standard Artifacts and Data Products
-
-- Pre-meeting memo, Stat deck, follow-up memo, and follow-up tracker.
-- Core data product: Downtown RISE performance dashboard.
-
-## Tiger Team / Delivery Triggers
-
-- Downtown action item stalled across agencies
-- Corridor or block condition requiring coordinated city response
-- Partner or resource issue requiring executive authorizer decision
+See the [CitiStat Portfolio](index.md) for related briefs and the [follow-up memo outline](../templates.md#template-3-follow-up-memo) for recording commitments.

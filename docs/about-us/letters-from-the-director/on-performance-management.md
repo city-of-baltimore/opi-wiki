@@ -1,5 +1,9 @@
 # On Performance Management
 
+**Reading note.** For meeting preparation and follow-up, see [CitiStat](../../what-we-do/programs/citistat/index.md).
+
+---
+
 {{ page_header(summary="What modern performance management looks like inside a city government.") }}
 
 **Performance Management Is How a City Tells the Truth**

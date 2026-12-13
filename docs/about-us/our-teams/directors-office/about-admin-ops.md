@@ -1,71 +1,27 @@
-# About AdminOps
+# About the Director’s Office
 
-{{ page_header(summary="The operations and communications team that lets a small office deliver citywide work.", category="ABOUT · TEAM") }}
+{{ page_header(summary="When an OPI commitment is at risk, bring the Director’s Office the decision you need, who depends on it and how long they can wait.", category="ABOUT · TEAM") }}
 
-AdminOps keeps OPI running. A small office doing citywide work still has to
-coordinate requests, manage resources and records, and explain the work to
-leadership, the City Council, partners, and residents. AdminOps does that so the
-Performance, Data and Analytics, and Innovation Lab teams can focus on their
-work. It covers portfolio management, communications, executive and Council
-support, and knowledge management.
+Suppose a support contract ends next month. The vendor handles calls from City staff who use a tool every day. The renewal is still pending. Who can keep those calls from going unanswered?
 
-This is not overhead. It is what lets a small, multidisciplinary office deliver
-citywide work credibly, and it keeps OPI's four teams working as one system.
+## Who checks the renewal?
 
-## Office operations
+The Chief of Staff leads [OPI Administration and Operations](../../../what-we-do/services/admin-ops.md), or AdminOps. The team checks the dates, finds out what the purchasing office has approved and helps the service lead understand what options remain. The authorized City office decides whether to approve a purchase.
 
-AdminOps coordinates a consistent intake path for new requests, weighs them
-against available capacity, and routes them to the right team. It maintains
-portfolio-level visibility so leaders can manage risks, dependencies,
-decisions, and resources.
+The Chief of Staff is responsible for the calendar of contracts, training, personnel actions and required submissions. The Project Manager helps maintain that calendar and reports to the Deputy Chief Data Officer. Service leads remain responsible for the work on it.
 
-The service coordinates records and knowledge management, fiscal and
-procurement work, HR and facilities support, and quality assurance for material
-headed to leadership, Council, or residents.
+## Who decides what can wait?
 
-## Communications
+If another OPI team could cover calls, its manager can estimate how much time that would take. The **Senior Portfolio Manager** reports directly to the Executive Director and leads officewide portfolio governance and delivery assurance. That means looking across OPI’s commitments, identifying conflicts and checking that decisions lead to action.
 
-Communications is how OPI explains what changed, what it learned, what is still hard, and what comes next. It is a plain account of the work, not spin. That means executive and Council support (briefings, talking points, testimony, and hearing prep), website and editorial work (branding, planning, and plain-language summaries), and partnership coordination (brokering, tracking, and closing the loop on commitments).
+The manager uses the **Book of Business**, OPI’s record of the work it has taken on, to show what covering calls would delay. The Executive Director sets priorities and decides how to use OPI resources. Managers continue to supervise their staff and service leads direct their programs.
 
-## What AdminOps owns
+## Who needs to hear the decision?
 
-Officewide intake and routing; portfolio visibility; communications, branding,
-and editorial planning; Council relations and executive briefing support;
-partnership coordination; knowledge management and document standards; fiscal,
-procurement, HR, and facilities coordination; and quality assurance and
-publication readiness.
+The service lead can explain what support is available and how to reach it. The Partnerships and Storytelling Lead works with the Chief of Staff on communications, Council hearings and legislative follow-up. If the office has promised an update to a partner, include when they can expect it and who will send it.
 
-## What AdminOps does not own
+## How to check coverage
 
-AdminOps coordinates, tracks, briefs, and supports these areas, but the work itself belongs to others:
+Ask an authorized backup to find the current instructions and handle a sample request while the usual lead is still available. Can they sign in, find the right contact and explain what to do if the problem needs more help? After the contract date, check whether callers actually reached support.
 
-- Stat methodology, field validation, and performance practices belong to [Performance](../performance/index.md).
-- Data engineering, open data, and KPI definitions belong to [Data and Analytics](../data-and-analytics/index.md).
-- Service design, product builds, and digital tools belong to the [Innovation Lab](../innovation-lab/index.md).
-- Long-horizon cross-agency delivery belongs to [Cross-Agency Delivery](../../../what-we-do/services/cross-agency-delivery/index.md).
-- Agency operations, and citywide HR, IT, finance, and procurement systems, belong to those agencies.
-
-## How AdminOps partners across OPI
-
-AdminOps supports every other team: Performance with coordination,
-plain-language summaries, and annual reporting for the Stat portfolio; Data and
-Analytics with publishing and partner communications; the Innovation Lab with
-launch communications, briefings, and quality assurance; and Cross-Agency
-Delivery with portfolio visibility, escalation tracking, and closeout. Each
-team owns the partnerships tied to its work, while AdminOps coordinates shared
-needs.
-
-## What success looks like
-
-Intake is predictable and routed to the right team. Portfolio status is current,
-and leaders can see risk and capacity at a glance. Briefings are timely,
-accurate, and aligned. Resident- and Council-facing materials are clear,
-accessible, factual, and checked before publication. Office knowledge remains
-reliable through transitions.
-
-## Read alongside
-
-- [Director's Office](index.md): the team AdminOps runs within.
-- [Org Structure](../../../how-we-work/organization/org-structure.md): leadership and team structure.
-- [How Work Moves Through OPI](../../../how-we-work/how-work-moves-through-opi.md): where AdminOps sits in the operating model.
-- [On AdminOps](../../letters-from-the-director/on-admin-ops.md): the Director's letter on why this work matters.
+See [Team and Roles](../team-and-roles.md) for responsibilities across the office and the [organization chart](../../../how-we-work/organization/org-structure.md) for reporting lines.
