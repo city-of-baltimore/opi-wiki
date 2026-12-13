@@ -55,9 +55,17 @@ Try a prototype before committing to a wider change. Decide what to observe, how
 
 Agree on who will run the service, train staff, maintain tools, and monitor results. Record unfinished work, any support still needed from OPI, and the next decision.
 
-## Standard outputs
+<span id="standard-outputs"></span>
 
-A team can use a current and proposed process map, an assessment of staffing, contracts and equipment, and a review of the data and technology the service requires. Choose the materials that help the agency make and sustain a decision.
+## What the team documents { #standard-artifacts }
+
+The charter records the scope, who can make decisions and when the team will review progress.
+
+A process map can help the team compare how the service works today with the proposed change. Which steps stall when a position is vacant, equipment is unavailable or a record is missing? Check whether a contract or a technology constraint limits what staff can do.
+
+For each pilot, record what the team tried, what residents and staff experienced and why the team continued, changed or stopped the test.
+
+In the closing note, name who will train the next shift, maintain the tool and check results. List outstanding work, decisions and any support the agency still needs. Raise gaps with the sponsor before [the receiving lead accepts the work](../../how-we-work/how-work-moves-through-opi.md#accepting-a-handoff).
 
 ## Roles on a Tiger Team
 
@@ -69,22 +77,13 @@ A team can use a current and proposed process map, an assessment of staffing, co
 | Residents and frontline employees | Show how the process works in practice and help assess proposed changes. |
 | Data and performance staff | Check the baseline with the agency and help test whether improvements last. |
 
-## Cadence and routines
+## When to review progress { #cadence-and-routines }
 
-Agree on working sessions, sponsor check-ins, and a date to review evidence with the agency. Use working sessions to compare field observations, plan the next test, and assign tasks. Bring the sponsor decisions that require authority or resources. Keep a clear record of what changed between reviews.
+Agree on working sessions, sponsor check-ins and a date to review the evidence with the agency. In working sessions, compare field observations, plan the next test and decide who will do what.
 
-## Standard artifacts
+At a sponsor check-in, explain what has changed since the last review. Does the evidence still support our explanation of the problem? Are we testing the right change? Flag decisions that need the sponsor’s authority or resources.
 
-A short charter records the scope and decisions. A process map can show
-where work waits. Review staffing, contracts, equipment and technology where
-they affect the problem. Keep a record of each pilot, including what the
-team changed, the evidence and the reason for its next decision.
-
-Before the planned end, review what remains with the sponsor and agency.
-Who will train the next shift, maintain the tool and check results? Record
-outstanding work and decisions in the closing note. If support is missing,
-raise that with the sponsor while the current owner is still in place.
-[Responsibility changes when the receiving lead accepts the work](../../how-we-work/how-work-moves-through-opi.md#accepting-a-handoff).
+Before the planned end, review the closing note with the sponsor and agency while the current lead is still responsible for the work.
 
 ## Common failure modes
 

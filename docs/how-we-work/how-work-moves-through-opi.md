@@ -58,6 +58,8 @@ For an existing Tiger Team, confirm the sponsor, receiving lead, available staff
 | Innovation Lab | Agency and support partners | The tested change, documentation, training, support contacts, known risks, and measures. |
 | Any team | AdminOps | The decision or resource needed, timing, and any communications or records to prepare. |
 
+For software, include what changed in the latest release, which data the tool depends on and where to find operating instructions.
+
 ## Accepting a handoff
 
 If another team is taking on work, review one open item together. Can the

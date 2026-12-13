@@ -3,11 +3,11 @@
 Permit Stat examines how residents, homeowners, contractors, developers, and small businesses navigate permitting. It follows applications across departments, including the information applicants receive, the time each review takes, and what happens when another agency needs to act.
 
 **Agencies and partners**<br>
-Permitting staff and the agencies responsible for each review.
+Permitting staff and reviewers from each agency involved in the application.
 
 ## Review times and applicant communication
 
-Compare the backlog and time spent at each stage with the steps applicants are told to follow. Check whether applicants can see when action is required of them.
+For a delayed application, mark when one review ended and when the next reviewer could act. Check what the applicant saw in between. Compare the wait with similar applications in the backlog.
 
 ## Core management questions
 

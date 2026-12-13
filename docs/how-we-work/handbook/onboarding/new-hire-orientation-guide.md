@@ -83,7 +83,7 @@ long explanation.
 These pages will help you learn how OPI works:
 
 - [How Work Moves Through OPI](../../how-work-moves-through-opi.md)
-- [Our Teams](../../../about-us/our-teams/index.md)
+- [Our Teams](../../../about-us/our-teams/index.md) for each team’s work and [Team and Roles](../../../about-us/our-teams/team-and-roles.md) for names and responsibilities
 - [Staff Working Norms](../operations/staff-working-norms.md)
 - [Productivity and Collaboration Playbook](../operations/productivity-and-collaboration-playbook.md)
 - [Glossary](../../../resources/reference/glossary.md)

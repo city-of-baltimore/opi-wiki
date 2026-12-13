@@ -2,7 +2,7 @@ defaults:
   owner: Chief of Staff
   last_reviewed: 2026-12-13
   next_review: 2027-01-31
-  change_log: Editorial review. Put accessibility help and correction routes first.
+  change_log: Kept direct access to the glossary, accessibility help and corrections without repeating the links.
 
 pages:
   accessibility.md:

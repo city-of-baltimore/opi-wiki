@@ -84,4 +84,4 @@ For an AI pilot, document what the tool would change and how the agency would ov
 5. Explain the limits of the tool and when staff should avoid using it.
 6. Agree on who monitors results, how to respond to problems, and when to expand, revise, or retire the tool.
 
-See [questions for reviewing an AI proposal](../../../what-we-do/programs/data-governance/index.md#responsible-ai) and [examples from the Baltimore Intelligence Center](../../../what-we-do/products/baltimore-intelligence-center/products-and-capabilities.md).
+See [questions for reviewing an AI proposal](../../../what-we-do/programs/data-governance/index.md#responsible-ai) and [how to check a summary against its source](../../../what-we-do/programs/data-governance/index.md#checking-a-summary-against-its-source).

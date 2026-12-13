@@ -188,7 +188,7 @@ An agency might ask which team runs CitiStat, which service to request or which 
 
 **Workday.** A system the City uses for human resources and payroll. See the [City’s Workday resources](https://www.baltimorecity.gov/workday).
 
-**Working purpose of a Stat.** A short explanation of [why a review exists](../../what-we-do/programs/citistat/templates.md#new-stat-alignment-agenda) and what participants hope to improve.
+**Working purpose of a Stat.** A short explanation of [why a review exists](../../what-we-do/programs/citistat/templates.md#new-stat-alignment-agenda) and what participants hope to improve. For example, a Clean Stat review could ask which sites need another cleanup and why dumping returns.
 
 ## Acronyms and status terms
 

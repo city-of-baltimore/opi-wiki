@@ -19,10 +19,10 @@ If two reports disagree, Data Governance & Analytics can help check definitions 
 
 ## New to CitiStat? Start here
 
-- **Residents and new colleagues** can start with the [Strategic Framework](strategic-framework.md) and the [Stat briefs](portfolio/index.md).
-- **Agency staff and Data-Driven Officers** can review the last [follow-up memo](templates.md#template-3-follow-up-memo) and bring the records behind the measures, any changes since the last review, and the decision they need.
-- **OPI staff** can use the [Method Playbook](method-playbook.md), [quality standards](quality-standards.md), [pre-meeting memo](templates.md#template-1-pre-meeting-memo), [slide outline](templates.md#template-2-stat-deck), and [debrief agenda](templates.md#debrief-agenda).
-- **Executive staff** can check [roles and decision rights](method-playbook.md#roles-and-decision-rights) and [when a decision needs leadership attention](method-playbook.md#follow-ups-escalation-and-sustainment).
+- **Residents and new colleagues** can explore [what a review of a few blocks can reveal](strategic-framework.md#the-place-based-model).
+- **Agency staff and Data-Driven Officers** can review the last [follow-up memo](templates.md#template-3-follow-up-memo). Bring the records behind the measures. Be ready to explain what has changed and what decision you need.
+- **OPI staff** can use the [pre-meeting memo](templates.md#template-1-pre-meeting-memo), [slide outline](templates.md#template-2-stat-deck) and [debrief agenda](templates.md#debrief-agenda) to prepare for a session.
+- **Executive staff** can check [who can make a decision](method-playbook.md#roles-and-decision-rights) and [when to bring an issue to leadership](method-playbook.md#follow-ups-escalation-and-sustainment).
 
 ## The method
 

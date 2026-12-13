@@ -1,8 +1,6 @@
 # Resources
 
-[Look up a term](reference/glossary.md), [report an accessibility barrier](accessibility.md)
-or [suggest a correction](contributing.md). Please leave personal details
-and private case records out of public submissions.
+[Look up a term in the glossary](reference/glossary.md) or choose a guide below. Leave personal details and private case records out of public submissions.
 
 ## Using and improving this site { #pages-in-this-section }
 

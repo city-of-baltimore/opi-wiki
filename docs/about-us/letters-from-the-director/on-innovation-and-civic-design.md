@@ -84,7 +84,7 @@ Mayor’s Office of Performance and Innovation
 
 ## How this shows up in Tiger Teams
 
-A Tiger Team is where civic design becomes operational. The team does not simply study a problem or produce a deck. It goes into the service, listens to the people closest to the work, tests practical changes, and leaves behind a routine the agency can keep using. When more than one agency must move together, Cross-Agency Delivery supplies the authority and cadence that help the change stick.
+The [Innovation Lab leads Tiger Teams](../../resources/reference/tiger-teams-playbook.md) to investigate a service problem and test changes with residents and staff. The agency decides what to adopt and how to run the service. When several agencies have agreed on a change, [Performance helps them coordinate the work](../../how-we-work/how-work-moves-through-opi.md#working-across-agencies).
 
 ## Read alongside
 

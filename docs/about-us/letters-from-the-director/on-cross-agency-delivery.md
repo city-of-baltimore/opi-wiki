@@ -61,6 +61,6 @@ Mayor’s Office of Performance and Innovation
 - [Working across agencies](../../how-we-work/how-work-moves-through-opi.md#working-across-agencies)
 - [Tiger Teams Playbook](../../resources/reference/tiger-teams-playbook.md)
 
-## Plain-language operating distinction
+## Who leads the work today? { #plain-language-operating-distinction }
 
 Performance helps agencies coordinate commitments and resolve delays. The Innovation Lab leads Tiger Teams when a service needs deeper investigation and testing. Agencies decide how to run their services and remain responsible for the result.

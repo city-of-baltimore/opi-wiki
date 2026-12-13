@@ -7,11 +7,11 @@ Department of Finance, budget and procurement staff, and agencies responsible fo
 
 ## Financial operations and compliance
 
-Identify where purchases or vendor payments are waiting. Review collections, grant obligations, and outstanding audit findings with the responsible offices.
+Trace an overdue invoice from receipt to the last recorded step. Note where it waited longest. For collections, grants and audits, check upcoming deadlines with the responsible offices.
 
 ## Core management questions
 
-- Where are purchases or payments waiting for action?
+- Do other purchases or payments stall at the same step? Who can resolve the delay?
 - Which audit findings or grant obligations need follow-up?
 
 ## Related work

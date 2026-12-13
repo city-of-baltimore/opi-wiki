@@ -12,7 +12,7 @@ Compare crash and inspection records with requests for traffic calming, streetli
 ## Core management questions
 
 - Which corridors on the high-injury network need attention?
-- How do crash records, service requests, and field observations compare at a particular location?
+- If a streetlight inspection and a resident’s report disagree, did they cover the same location and time of day?
 
 ## Related work
 

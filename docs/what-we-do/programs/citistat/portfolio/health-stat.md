@@ -7,12 +7,12 @@ Baltimore City Health Department and its program partners.
 
 ## Program delivery
 
-Review environmental health and animal services, coordination on overdose prevention, and how staffing, contracts, and grants affect access to services.
+For one program, compare requests for help with services delivered. Include people still waiting. Check for changes in staffing, contracts or grant requirements during the same period.
 
 ## Core management questions
 
-- Who is experiencing delays or gaps in service?
-- Are staffing, contracts, or grant requirements affecting the delivery of a program?
+- Which requests were still open at the end of the review period? Which closed without service?
+- If staffing or contract coverage changed, did wait times for the same service change too?
 
 ## Related work
 

@@ -11,7 +11,7 @@ Track where vacant property, inspection, and rental licensing cases wait. Look s
 
 ## Core management questions
 
-- Where are inspections, licensing, or vacant property cases waiting for action?
+- After a vacant property inspection, how long does it take to reach the next step? Which cases are still waiting?
 - How easily can residents reach repair assistance through [LIGHT](https://www.baltimorecity.gov/dhcd/resources-for-homeowners)?
 
 ## Related work
