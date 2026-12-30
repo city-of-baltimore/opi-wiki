@@ -57,16 +57,6 @@ def _is_external_or_document_local(target: str) -> bool:
     return bool(parsed.scheme or parsed.netloc or stripped.startswith(("//", "#")))
 
 
-def _is_within(path: Path, root: Path) -> bool:
-    """Return whether a resolved candidate stays inside the built-site root."""
-
-    try:
-        path.relative_to(root)
-    except ValueError:
-        return False
-    return True
-
-
 def discover_site_base_path(site_dir: Path) -> str:
     """Return the deployment base shared by URLs in the generated sitemap."""
 
@@ -151,38 +141,28 @@ def parse_sitemap_locations(sitemap_text: str, *, source: str) -> list[str]:
     return locations
 
 
-def _candidate_paths(
-    html_file: Path,
-    site_dir: Path,
-    target_path: str,
-    base_path: str,
-) -> list[Path]:
-    """Resolve the built-file candidates represented by one internal URL path."""
+def _built_file(html_file: Path, site_dir: Path, target_path: str, base_path: str) -> Path | None:
+    """Resolve a served file, returning None for absolute paths outside the deployment."""
 
     if target_path.startswith("/"):
-        relative = target_path.lstrip("/")
-        candidates = [(site_dir / relative).resolve()]
-        target_parts = [part for part in relative.split("/") if part]
-        base_parts = [part for part in base_path.strip("/").split("/") if part]
-        if base_parts and target_parts[: len(base_parts)] == base_parts:
-            # The built directory is already the configured deployment base,
-            # so a matching site_url prefix is the only segment we may strip.
-            candidates.append((site_dir / Path(*target_parts[len(base_parts) :])).resolve())
-        return candidates
-    return [(html_file.parent / target_path).resolve()]
+        if not target_path.startswith(base_path):
+            return None
+        relative_path = target_path.removeprefix(base_path)
+        target = site_dir.joinpath(*relative_path.split("/")).resolve()
+    else:
+        target = (html_file.parent / target_path).resolve()
 
-
-def _candidate_exists(candidate: Path) -> bool:
-    """Return whether a candidate names a built file or pretty-URL directory."""
-
-    return candidate.exists() or (not candidate.suffix and (candidate / "index.html").exists())
+    if target.is_relative_to(site_dir) and (target_path.endswith("/") or target.is_dir()):
+        return (target / "index.html").resolve()
+    return target
 
 
 def find_broken_links(site_dir: Path, *, base_path: str | None = None) -> list[str]:
     """Return broken or root-escaping references across a built site."""
 
     resolved_site_dir = site_dir.resolve()
-    resolved_base_path = base_path or discover_site_base_path(site_dir)
+    base = (base_path or discover_site_base_path(site_dir)).strip("/")
+    resolved_base_path = f"/{base}/" if base else "/"
     broken: set[str] = set()
     for html_file in sorted(site_dir.rglob("*.html")):
         try:
@@ -196,21 +176,16 @@ def find_broken_links(site_dir: Path, *, base_path: str | None = None) -> list[s
                 continue
 
             path = unquote(urlsplit(raw).path)
-            if not path or not any(character.isalnum() for character in path):
+            if not path:
                 continue
 
-            candidates = _candidate_paths(
-                html_file,
-                resolved_site_dir,
-                path,
-                resolved_base_path,
-            )
-            source = html_file.relative_to(site_dir)
-            if any(not _is_within(candidate, resolved_site_dir) for candidate in candidates):
-                broken.add(f"{source}:{reference.line_number} -> {raw} [target escapes built site]")
-                continue
-            if any(_candidate_exists(candidate) for candidate in candidates):
-                continue
-            broken.add(f"{source}:{reference.line_number} -> {raw}")
+            target = _built_file(html_file, resolved_site_dir, path, resolved_base_path)
+            finding = f"{html_file.relative_to(site_dir)}:{reference.line_number} -> {raw}"
+            if target is None:
+                broken.add(f"{finding} [outside deployment base {resolved_base_path}]")
+            elif not target.is_relative_to(resolved_site_dir):
+                broken.add(f"{finding} [target escapes built site]")
+            elif not target.is_file():
+                broken.add(finding)
 
     return sorted(broken)

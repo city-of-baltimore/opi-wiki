@@ -62,22 +62,21 @@ def candidate_paths(source_file: Path, href: str, *, docs_dir: Path | None = Non
     if not clean_href:
         return []
 
+    resolution_root = docs_dir if docs_dir is not None else source_file.parent
     if clean_href.startswith("/"):
-        resolution_root = docs_dir if docs_dir is not None else source_file.parent
         target = (resolution_root / clean_href.lstrip("/")).resolve()
     else:
         target = (source_file.parent / clean_href).resolve()
 
-    if Path(clean_href).suffix:
+    if Path(clean_href).suffix and not clean_href.endswith("/"):
         return [target]
 
-    trimmed = clean_href.rstrip("/")
-    target_no_slash = (source_file.parent / trimmed).resolve()
-    return [
-        target / "index.md",
-        target_no_slash.with_suffix(".md"),
-        target_no_slash / "index.md",
-    ]
+    # Both pretty-URL layouts must use the same docs-relative target.
+    # Only the root has no sibling page inside the docs tree.
+    landing = (target / "index.md").resolve()
+    if not target.name or target == resolution_root.resolve():
+        return [landing]
+    return [landing, target.with_name(f"{target.name}.md").resolve()]
 
 
 def _is_within(path: Path, root: Path) -> bool:
@@ -113,7 +112,7 @@ def find_unresolved_html_links(docs_dir: Path) -> list[str]:
                     f"{relative_file}:{link.line_number}: raw HTML link escapes docs/ '{link.href}'"
                 )
                 continue
-            if any(path.exists() for path in candidates):
+            if any(path.is_file() for path in candidates):
                 continue
 
             errors.append(

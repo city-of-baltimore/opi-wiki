@@ -2,15 +2,19 @@
 
 The documentation site for Baltimore City's Mayor's Office of Performance and Innovation.
 
-Live site: <https://city-of-baltimore.github.io/opi-wiki/>
-Repo: this repository
-Maintainer: see [`MAINTAINERS.md`](MAINTAINERS.md)
+[OPI Foundations on GitHub Pages](https://city-of-baltimore.github.io/opi-wiki/) ·
+[Maintainer’s operating manual](MAINTAINERS.md)
+
+This repository describes the MkDocs edition. Its deployment instructions
+describe what a push or manual run can do. They grant no approval to publish,
+retire the site or redirect readers. Preserve existing links and the review
+requirements below until the owners authorize a transition.
 
 **Platform baseline:** `baltimore-patapsco==0.9.9`
 
 ## Which document answers which question
 
-Nine documents, each with one job. Start here rather than guessing.
+Use the table to find the relevant guide or section.
 
 | If you want to… | Read |
 | --- | --- |
@@ -48,7 +52,8 @@ not published pages.
 
 ## What this is
 
-A docs-as-code site, written in Markdown, rendered with [MkDocs Material](https://squidfunk.github.io/mkdocs-material/), version-controlled on GitHub, and auto-deployed via GitHub Actions.
+Contributors write Markdown in GitHub. [MkDocs Material](https://squidfunk.github.io/mkdocs-material/)
+renders the site. GitHub Actions checks the generated files before publication.
 
 This repository contains the source for the OPI Foundations website. Its Staff
 Guide covers onboarding, day-to-day working norms, performance expectations,
@@ -68,58 +73,46 @@ placement that automation cannot infer.
 
 ## Local development
 
-Requires Python 3.13 or 3.14 (3.14 is the default across the Baltimore civic
-platform) and [uv](https://docs.astral.sh/uv/). Editing the wiki does not
-require running anything locally — content contributions can go through the
-GitHub web editor and the checks run in CI.
-
-`Taskfile.yml` is the command surface, the same task names every repo in the
-family exposes. It needs [Task](https://taskfile.dev) and `uv`.
+For native development install Python 3.13 or 3.14, [uv](https://docs.astral.sh/uv/)
+and [Task](https://taskfile.dev). CI uses Python 3.14. A contributor can propose
+a change in the GitHub web editor. Pull-request CI runs static checks only.
+A maintainer should run `task prepush` on that revision before merging.
 
 ```bash
-# one-time: install dependencies and the pre-push hook
+# Install locked dependencies and the pre-push hook once per clone.
 task setup
 
-# preview the site locally, with live reload
+# Start live preview. Stop it with Ctrl+C when finished.
 task serve
 
-# build a static site
+# Build the static site with strict validation.
 task build
 
-# the pre-push pass: static checks + tests + strict build + built-site checks
-task prepush
-
-# the hosted-CI subset — static checks only. No tests, no site build.
-# Fast inner loop, and exactly what pull-request CI runs.
+# Run the same static checks as pull-request CI.
 task ci
 
-# the pre-deploy pass: browser interaction + full-route accessibility assurance
+# Include tests, the strict build and checks on the generated site.
+task prepush
+
+# Install Chromium for the locked Playwright version before validation.
+uv run playwright install chromium
 task validate
 
 # `task --list` shows the rest (fmt, lint, typecheck, test, security:snyk)
 ```
 
-`scripts/verify.py` is the runner the Taskfile calls. The thin
-`scripts/verify.sh` compatibility wrapper exposes the same flags if needed—for
-example `./scripts/verify.sh --json-output /tmp/opi-verify.json` writes a
-machine-readable report.
+Open <http://127.0.0.1:5208/opi-wiki/> for live preview. The loopback port
+belongs to registry slot 8 in [the app marker](.baltimore-lab-app.toml).
+The default in `mkdocs.yml` and the explicit address in `task serve` both
+use `127.0.0.1:5208`. Stop the native server before starting Compose.
 
-`task serve` runs at <http://127.0.0.1:5208> with live reload.
+The three verification tiers call [the Python runner](scripts/verify.py).
+For a machine-readable timing and failure report, run
+`./scripts/verify.sh --plan prepush --json-output /tmp/opi-verify.json`.
+The wrapper runs the selected plan directly. The three Task verification tiers
+also run the direct policy checks described in [How CI is split](#how-ci-is-split).
 
-That port is not arbitrary: this repo holds slot 8 in the Baltimore
-civic-platform port registry (`patapsco/contracts/ports.toml`), so its local
-preview never collides with a sibling app's stack. `mkdocs.yml` pins
-`dev_addr` to `127.0.0.1:5208` — loopback only, never `0.0.0.0`. See
-[`.baltimore-lab-app.toml`](.baltimore-lab-app.toml).
-
-Every tier delegates to `scripts/verify.py`, a structured runner that emits step
-timings and can optionally write a JSON report for CI or debugging.
-
-To use the optional browser checks locally, install Chromium once per machine:
-
-```bash
-uv run playwright install chromium
-```
+Install Chromium again if an updated Playwright version needs a different browser.
 
 `task validate` is the canonical, self-contained pre-deploy proof. It builds the
 site strictly, then has Chromium audit those exact generated files at the
@@ -162,7 +155,7 @@ No local Python or uv install required — preview the site in a container:
 docker compose up
 ```
 
-This serves the wiki at <http://127.0.0.1:5208> with live reload; edits to
+This serves the wiki at <http://127.0.0.1:5208/opi-wiki/> with live reload. Edits to
 `docs/` on the host refresh the browser. Production still deploys to GitHub
 Pages, not this image.
 
@@ -231,13 +224,13 @@ navigation. The reader-facing promise and the manual checks automation cannot
 replace are documented in
 [`docs/resources/accessibility.md`](docs/resources/accessibility.md).
 
-**Hosted CI runs `task ci` verbatim — no test suite, no site build, no
-browser.** That is deliberate, and it has a cost worth stating plainly: a broken
-test is caught at `git push`, not on the pull request. `task setup` installs the
-pre-push hook that is now the backstop.
+**Pull requests targeting `main` run `task ci`.** A maintainer can also
+dispatch that static workflow manually. The hook installed by `task setup`
+runs the `prepush` plan directly for local pushes that include an update.
+The separate Pages workflow runs the full `validate` tier before deployment.
 
 `scripts/check_hosted_ci_policy.py` enforces the boundary mechanically. It fails
-the build if a hosted workflow reaches a test suite, a site build, an image
+the check if the pull-request workflow reaches a test suite, a site build, an image
 build, or a browser suite — including transitively, through *both* indirection
 layers: it statically resolves the `Taskfile.yml` task graph and the `verify.py`
 plan the workflow asks for, and the two compose. It also fails a job that
@@ -308,12 +301,16 @@ not add one to a task `ci` reaches. Add checks to `build_steps()` in
 
 `./scripts/security_snyk.sh` runs an advisory Snyk source-code scan. It is
 manual and deliberately wired into no gate — Snyk plans cap scan counts. See
-`patapsco/docs/operations/snyk-scanning.md`.
+[the guide for the pinned platform release](https://github.com/city-of-baltimore/patapsco/blob/v0.9.9/docs/ship/snyk-scanning.md).
 
 ## Build platform note
 
-The exact rendering stack is `mkdocs==1.6.1`, `mkdocs-material==9.7.7`,
-`pymdown-extensions==11.0.1`, and `mkdocs-redirects==1.2.2`.
+[Project dependencies](pyproject.toml) pin MkDocs, Material, Awesome Pages,
+Macros, Redirects and PyMdown Extensions. [The lockfile](uv.lock) records the
+complete resolved environment that `task setup` installs. For a reproduction,
+use both files from the revision being checked. The dated decisions in
+[the operating manual](MAINTAINERS.md#recorded-decisions--build-platform)
+describe the versions in use when those decisions were made.
 
 Material 9.7.2 and later print an MkDocs 2.0 incompatibility warning during a
 build. This repository intentionally leaves that planning signal visible. It is
@@ -439,9 +436,9 @@ opi-foundations/
 
 Three-tier review:
 
-1. **Typo / small correction:** maintainer commits directly to `main`. Auto-deploys in ~2 minutes.
-2. **Substantive content edit:** maintainer opens a pull request. The section owner reviews it before merge.
-3. **New section / structural change:** ED/CDO sign-off is recorded before merge.
+1. **Typo or small correction.** A maintainer may commit directly to `main` under the existing review policy. This starts the Pages workflow.
+2. **Substantive content edit.** A maintainer opens a pull request. The section owner reviews it before merge.
+3. **New section or structural change.** Record ED/CDO sign-off before merging.
 
 See [`MAINTAINERS.md`](MAINTAINERS.md) for the full operating manual, and
 [`onboarding.md`](onboarding.md#how-a-change-reaches-the-website) for the same
@@ -449,9 +446,13 @@ path written as a narrative for content owners.
 
 ## Deployment
 
-`main` deploys automatically to the canonical GitHub Pages URL through
-`.github/workflows/deploy.yml`. No custom-domain `CNAME` is committed.
-
+[The Pages workflow](.github/workflows/deploy.yml) runs on pushes to `main`
+and supports manual dispatch. Both triggers can publish. The build job runs
+`task validate` against the selected revision and uploads the resulting
+`site/`. The deployment job uses that same artifact. A failed validation
+blocks publication. Check both jobs before reporting a change as deployed.
+The workflow has no post-deployment availability check or delivery-time
+guarantee. No custom-domain `CNAME` is committed.
 
 ## License
 

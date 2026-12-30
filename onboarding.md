@@ -111,8 +111,10 @@ as plain Markdown when it can be.
 4. Open a pull request for substantive or structural work and request the
    content owner's review. How much review a change needs depends on its kind —
    [`MAINTAINERS.md`](MAINTAINERS.md) is the operating manual that decides.
-5. Merge to `main` after the required review. The deploy workflow rebuilds the
-   site and publishes the generated artifact to GitHub Pages.
+5. Confirm any publication hold has been cleared before merging to `main`.
+   The Pages workflow validates the selected revision. If validation passes,
+   it uploads the site files for the separate deployment job. Check both jobs
+   before announcing a change.
 
 The repository uses three nested gates: `task ci` is the fast static pass,
 `task prepush` adds the tests and a strict site build, and `task validate` adds
@@ -124,8 +126,10 @@ lists exactly what each tier adds.
 
 ## Running it locally
 
-Editing the wiki does not require running anything. Content changes can go
-through the GitHub web editor, and the checks run for you.
+You can propose edits through GitHub without installing tools. Pull requests
+targeting `main` run the static checks. For a web edit, a maintainer should
+run `task prepush` on the proposed revision before merging. This checks the
+tests, the strict build and the generated links that a web edit cannot verify.
 
 To preview locally you need Python 3.13 or 3.14, `uv`, and
 [Task](https://taskfile.dev/):
@@ -135,10 +139,11 @@ task setup
 task serve
 ```
 
-Open <http://127.0.0.1:5208>. The server reloads when a source file changes.
-Before handing off a substantial change, run `task validate` — the pre-deploy
-proof. It needs Chromium once per machine
-(`uv run playwright install chromium`).
+Open <http://127.0.0.1:5208/opi-wiki/>. The server reloads when a source
+file changes. Press Ctrl+C to stop it. Before handing off a substantial
+change, install the matching browser with `uv run playwright install chromium`
+and run `task validate`. Validation serves its own generated files in the
+browser and does not require a running preview.
 
 [Local development](README.md#local-development) in the README is the full
 account: what `task validate` does and does not prove, the Docker Compose
