@@ -34,6 +34,65 @@ def test_resolving_relative_and_directory_links_pass(tmp_path: Path) -> None:
     assert find_broken_links(tmp_path) == []
 
 
+@pytest.mark.parametrize("href", ("team/", "team", "/opi-wiki/team/?mode=compact#work"))
+def test_directory_needs_its_own_landing_page(tmp_path: Path, href: str) -> None:
+    """A child page cannot satisfy the link to the parent section."""
+
+    _write(tmp_path, "index.html", f'<a href="{href}">Team</a>')
+    _write(tmp_path, "team/child/index.html", "<p>Child</p>")
+
+    assert find_broken_links(tmp_path, base_path="/opi-wiki/") == [f"index.html:1 -> {href}"]
+
+    _write(tmp_path, "team/index.html", "<p>Team</p>")
+    assert find_broken_links(tmp_path, base_path="/opi-wiki/") == []
+
+
+def test_parent_link_checks_the_landing_page(tmp_path: Path) -> None:
+    """A relative parent link needs an index even when its path contains only dots."""
+
+    _write(tmp_path, "section/child/index.html", '<a href="../">Back</a>')
+
+    assert find_broken_links(tmp_path) == ["section/child/index.html:1 -> ../"]
+
+    _write(tmp_path, "section/index.html", "<p>Section</p>")
+    assert find_broken_links(tmp_path) == []
+
+
+def test_file_cannot_satisfy_a_directory_url(tmp_path: Path) -> None:
+    """A trailing slash changes the request even when the asset exists."""
+
+    _write(tmp_path, "index.html", '<img src="logo.png"><img src="logo.png/">')
+    (tmp_path / "logo.png").write_bytes(b"png")
+
+    assert find_broken_links(tmp_path) == ["index.html:1 -> logo.png/"]
+
+
+def test_deploy_prefix_is_consumed_once(tmp_path: Path) -> None:
+    """A nested copy must not mask a missing landing page at the requested URL."""
+
+    _write(tmp_path, "index.html", '<a href="/opi-wiki/team/">Team</a>')
+    _write(tmp_path, "opi-wiki/team/index.html", "<p>Different page</p>")
+
+    broken = find_broken_links(tmp_path, base_path="/opi-wiki/")
+    assert broken == ["index.html:1 -> /opi-wiki/team/"]
+
+
+@pytest.mark.parametrize("href", ("/", "/team/", "/opi-wiki", "/opi-wiki-archive/team/"))
+def test_absolute_links_require_the_deployment_base(tmp_path: Path, href: str) -> None:
+    """A matching file in the build cannot serve a URL outside its deployment base."""
+
+    _write(tmp_path, "404.html", f'<a href="{href}">Link</a>')
+    _write(tmp_path, "index.html", "<p>Home</p>")
+    _write(tmp_path, "team/index.html", "<p>Team</p>")
+    _write(tmp_path, "opi-wiki/index.html", "<p>Nested home</p>")
+    _write(tmp_path, "opi-wiki-archive/team/index.html", "<p>Archive</p>")
+
+    assert find_broken_links(tmp_path, base_path="/") == []
+    assert find_broken_links(tmp_path, base_path="/opi-wiki/") == [
+        f"404.html:1 -> {href} [outside deployment base /opi-wiki/]"
+    ]
+
+
 def test_broken_relative_link_is_reported(tmp_path: Path) -> None:
     """A link to a missing page should be reported with source and target."""
 
@@ -90,9 +149,10 @@ def test_external_anchor_and_query_links_are_skipped(tmp_path: Path) -> None:
 
 
 def test_absolute_links_accept_the_pages_base_segment(tmp_path: Path) -> None:
-    """site_url-absolute links may carry the deploy base path (/opi-wiki/...)."""
+    """Absolute links can reach the deployment root and its child pages."""
 
     _write(tmp_path, "404.html", '<a href="/opi-wiki/resources/">Resources</a>')
+    _write(tmp_path, "index.html", '<a href="/opi-wiki/">Home</a>')
     _write(tmp_path, "resources/index.html", "<p>resources</p>")
     (tmp_path / "sitemap.xml").write_text(
         """<?xml version="1.0" encoding="UTF-8"?>

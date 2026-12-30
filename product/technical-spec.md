@@ -176,8 +176,25 @@ client-side search index; the product has no external search service.
 
 Adding, moving, renaming, or deleting a page requires the nearest `.pages`,
 landing cards, metadata, links, and any needed redirect to move in the same
-slice. A strict build and built-link crawl prove generated internal resolution.
-They do not prove the health of external destinations.
+slice. The [raw-link check](../scripts/repo_tools/html_links.py) resolves
+HTML links in Markdown against source files. For a pretty URL, `team/` can
+come from `team.md` or `team/index.md`. The source check treats a leading
+slash as the docs root. A link to `/` requires `docs/index.md`. Finding a
+source page does not establish that the same URL will work after deployment.
+
+After the strict build, the [built-link check](../scripts/repo_tools/built_links.py)
+reads the generated `href` and `src` paths, including links emitted by macros.
+Relative paths start at the generated page. A leading slash starts at the
+host root, so an absolute path must include the deployment base from the
+sitemap. On Pages, `/opi-wiki/team/` reaches `team/index.html` in the build.
+Both `/` and `/team/` fall outside `/opi-wiki/`. On a site deployed at `/`,
+`/team/` reaches the same file.
+
+The check strips the deployment prefix once. A directory link must resolve
+to an `index.html` file, even if the directory contains other pages. A trailing
+slash on a file URL fails. This check ignores query strings and fragments.
+It establishes file presence, leaving the destination section and any
+external sites for separate review.
 
 ## Build-time data and macros
 
@@ -256,9 +273,9 @@ runtime is unavailable; this is useful fallback, not full feature parity.
 
 ## Canonical URLs and local preview
 
-Production uses
-`https://city-of-baltimore.github.io/opi-wiki/`. Native local preview uses
-`http://127.0.0.1:5208`.
+Production uses `https://city-of-baltimore.github.io/opi-wiki/`. Both native
+and Compose previews use `http://127.0.0.1:5208/opi-wiki/` on the host.
+Run one preview at a time because they share the same port.
 
 `task serve` starts MkDocs on that registered loopback port. Slot 8 and port
 5208 are recorded in `.baltimore-lab-app.toml` and Patapsco's shared port
@@ -284,18 +301,18 @@ Pull-request CI installs pinned Python, uv, and Task tooling, then runs
 `task ci`. The hosted lane is intentionally source-only: no pytest, strict
 build, or browser process.
 
-A push to `main` starts the Pages workflow, in two jobs with a strict privilege
-split — only the second, environment-bound job holds the Pages write grants, and
-it cannot start until the first has passed:
+A push to `main` or manual dispatch starts the Pages workflow. Both can
+publish. The build job has read access. Only the second, environment-bound
+job has the Pages write grants, and it depends on a successful build.
 
-1. check out the merged commit;
-2. install the pinned toolchain, locked dependencies, and a browser;
-3. run `task validate` with the production `OPI_SITE_URL`;
-4. upload the resulting `site/` directory as the Pages artifact; and
-5. deploy that saved artifact through `actions/deploy-pages`.
+1. Check out the selected revision.
+2. Install the pinned toolchain, locked dependencies and a browser.
+3. Run `task validate` with the production `OPI_SITE_URL`.
+4. Upload the resulting `site/` directory as the Pages artifact.
+5. Deploy that saved artifact through `actions/deploy-pages`.
 
 The container is absent from this path. The workflow does not run a post-deploy
-browser smoke or an uptime check. It proves that the merged source passes the
+browser smoke or an uptime check. A successful build shows that the selected revision passes the
 full pre-mutation tier — everything `task prepush` asserts, plus browser
 interaction and the full-route accessibility matrix — and produces an uploadable
 artifact. It does not prove Pages uptime, DNS or TLS behavior, external-link
@@ -327,11 +344,11 @@ specification must not generalize it into permission for further duplication.
 Retire it only in a focused gate slice that proves one invocation preserves both
 direct-task and plan enforcement, and stays visible to the estate.
 
-The pre-push hook is the local backstop for tests and builds. Git permits a
-developer to bypass it with `--no-verify`; a web editor also cannot run it. The
-Pages workflow runs `task validate` — a strict superset of the pre-push plan —
-before publication, so the deployment artifact receives that proof even when the
-local hook did not.
+The [pre-push hook](../scripts/hooks/pre-push) runs
+`./scripts/verify.sh --plan prepush` directly for local pushes with updates.
+A deletion-only push exits early. Web edits never invoke local Git hooks.
+Run `task prepush` on the proposed revision to obtain the same plan plus
+the direct policy invocations. Pages runs `task validate` before publishing.
 
 ### What each layer does not prove
 
@@ -339,8 +356,8 @@ local hook did not.
   interaction.
 - Pytest proves repository automation contracts without launching the release
   browser suites.
-- Strict build and built-link checks prove the generated artifact and its
-  internal links, not external URLs.
+- The generated-file crawl checks local paths. A successful crawl can still
+  leave a broken section bookmark or an unreachable external site.
 - Automated accessibility checks do not prove screen-reader clarity, reading
   order quality, 200% or 400% zoom, custom text spacing, or useful alternative
   text.

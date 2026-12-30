@@ -73,10 +73,15 @@ Issue / Pull request / Email
          ▼
   Maintainer triage
          │
-         ├── Typo or small fix     → commit directly to main → auto-deploy
+         ├── Typo or small fix     → commit directly to main → Pages validation
          ├── Substantive change    → branch → PR → section owner review → merge
          └── New section or major  → ED/CDO sign-off before merge
 ```
+
+These are the normal review tiers. An outstanding publication or retirement
+hold remains in effect until the owner clears it. A push to `main` and a manual
+Pages run can both publish the selected revision after validation. Use
+[local preview](README.md#local-development) when the goal is review.
 
 ## Editorial voice
 
@@ -739,8 +744,7 @@ must pass before the change can be pushed or deployed.
   contract stays for those and its port assertions are now a corroborating
   second reading rather than the only one.
 
-**The practical consequence: a broken test or strict build is not caught on the
-PR; it surfaces at `git push` (via the hook) or on the deploy run after merge.**
+**Pull-request CI does not run pytest or the strict build.**
 
 Install the hook once per clone:
 
@@ -748,8 +752,18 @@ Install the hook once per clone:
 task setup
 ```
 
-`git push --no-verify` skips it entirely. With tests out of hosted CI, that flag
-is the one way a broken suite reaches `main` unnoticed — use it knowingly.
+The installed hook runs the `prepush` plan on a local push with updates.
+Web edits and pushes from clones without the hook can reach review without
+that evidence. Run `task prepush` on the proposed revision before merging.
+Check that a section homepage resolves to its own generated `index.html`.
+A directory can exist solely because a child page was generated. Check
+external destinations and section bookmarks separately.
+
+If the Pages build fails after merge, inspect the first failed step and
+reproduce it on the same revision with the locked dependencies. For a
+browser failure, install the matching Chromium and run `task validate`.
+A corrected change follows the same review process. A successful build
+still needs the deployment job before readers can receive the change.
 
 ### If a hosted run looks stuck
 
@@ -765,7 +779,7 @@ If a run still looks stuck, the last flushed `[n/m] <step>...` line names it.
 gate by design (Snyk plans cap scan counts), and it does not cover this repo's
 uv-managed Python dependencies. Confirm any server-side dependency integration
 in Snyk before relying on it; repository configuration alone does not prove
-that coverage. See `patapsco/docs/operations/snyk-scanning.md`.
+that coverage. See [the guide for the pinned platform release](https://github.com/city-of-baltimore/patapsco/blob/v0.9.9/docs/ship/snyk-scanning.md).
 
 ## Bus factor mitigation
 

@@ -119,6 +119,48 @@ def test_root_relative_link_resolves_from_docs_root(tmp_path: Path) -> None:
     assert find_unresolved_html_links(docs_dir) == []
 
 
+@pytest.mark.parametrize("page", ("team.md", "team/index.md"))
+def test_root_relative_pretty_link_uses_the_docs_root(tmp_path: Path, page: str) -> None:
+    """Both layouts for a pretty URL must resolve from the same root."""
+
+    docs_dir = tmp_path / "docs"
+    section = docs_dir / "section"
+    section.mkdir(parents=True)
+    (section / "page.md").write_text('<a href="/team/?a=1#work">Team</a>', encoding="utf-8")
+    (docs_dir / page).parent.mkdir(exist_ok=True)
+    (docs_dir / page).write_text("# Team", encoding="utf-8")
+
+    assert find_unresolved_html_links(docs_dir) == []
+
+
+def test_parent_and_root_links_require_the_docs_index(tmp_path: Path) -> None:
+    """Going home should never use a sibling Markdown file outside the docs tree."""
+
+    docs_dir = tmp_path / "docs"
+    section = docs_dir / "section"
+    section.mkdir(parents=True)
+    (section / "page.md").write_text('<a href="/">Home</a><a href="../">Back</a>', encoding="utf-8")
+
+    errors = find_unresolved_html_links(docs_dir)
+    assert len(errors) == 2
+    assert all("unresolved raw HTML link" in error for error in errors)
+
+    (docs_dir / "index.md").write_text("# Home", encoding="utf-8")
+    assert find_unresolved_html_links(docs_dir) == []
+
+
+def test_nested_parent_can_be_a_sibling_markdown_page(tmp_path: Path) -> None:
+    """Below the root, a file alongside the folder can supply the parent page."""
+
+    docs_dir = tmp_path / "docs"
+    child = docs_dir / "section" / "child"
+    child.mkdir(parents=True)
+    (child / "index.md").write_text('<a href="../">Parent</a>', encoding="utf-8")
+    (docs_dir / "section.md").write_text("# Section", encoding="utf-8")
+
+    assert find_unresolved_html_links(docs_dir) == []
+
+
 def test_unreadable_markdown_source_raises_a_contextual_error(
     tmp_path: Path,
     monkeypatch: pytest.MonkeyPatch,

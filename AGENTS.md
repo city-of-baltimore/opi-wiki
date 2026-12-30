@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Derived from [`patapsco/docs/agents-master.md`](https://github.com/city-of-baltimore/patapsco/blob/main/docs/agents-master.md).
+Derived from [the Patapsco agent guidance](https://github.com/city-of-baltimore/patapsco/blob/v0.9.9/docs/reference/agents-master.md).
 This file **adapts** the baseline; it never re-litigates it. Anything a machine
 can check lives in `platform-check`, not in prose here.
 
@@ -35,9 +35,9 @@ Those are standing guidance for editorial, structural, and governance decisions.
 `platform-check` (shipped in `baltimore-patapsco`) is the authority on the
 lean-CI rule, the task surface, naming, ports, and pins. It runs against this
 repo; read
-[`docs/app-consistency-standard.md`](https://github.com/city-of-baltimore/patapsco/blob/main/docs/app-consistency-standard.md)
+[the consistency standard](https://github.com/city-of-baltimore/patapsco/blob/v0.9.9/docs/reference/app-consistency-standard.md)
 for the contract and
-[`contracts/`](https://github.com/city-of-baltimore/patapsco/tree/main/contracts)
+[`contracts/`](https://github.com/city-of-baltimore/patapsco/tree/v0.9.9/contracts)
 for the machine-readable truth.
 
 If you believe a rule is wrong, **change the rule in Patapsco**. A local
@@ -62,7 +62,7 @@ counts).
 
 | Tier       | Command         | Where                         |
 | ---------- | --------------- | ----------------------------- |
-| `ci`       | `task ci`       | GitHub Actions, on every PR   |
+| `ci`       | `task ci`       | GitHub Actions on PRs targeting `main` and manual CI runs   |
 | `prepush`  | `task prepush`  | local pre-push hook                           |
 | `validate` | `task validate` | locally before a release, and the Pages deploy gate; adds the browser suite (`uv run playwright install chromium` first) |
 
@@ -102,11 +102,11 @@ restate its numbers here. The matrix is reproducible as
 only against a repository that already conforms, or every case fails for the
 wrong reason.
 
-Because tests live pre-push, **the hook is the only pre-merge backstop**. Run
-`./scripts/install-hooks.sh` after cloning. A broken test surfaces at
-`git push`, never on the pull request. If the hook is bypassed, the Pages
-`validate` gate still catches it — but only after the merge has landed, and it
-blocks publication rather than the merge.
+Run `task setup` after cloning to install the locked dependencies and hook.
+On a local push the hook runs `./scripts/verify.sh --plan prepush`. GitHub web
+edits cannot run this hook. Check the proposed revision with `task prepush`
+before merging. A failing test or strict build in the Pages workflow blocks
+publication after the change has already reached `main`.
 
 ## 3 · The excellence bar
 
@@ -159,7 +159,8 @@ Aim for work a senior reviewer would call excellent without qualification.
 
 Camden owns data mechanics. Patapsco owns runtime, wire behavior, and this
 baseline. Bromo owns presentation. This repo owns its content and its own
-publishing automation, and imports no foundation package.
+publishing automation. Patapsco supplies the development gate. The rendered
+site has no foundation package at runtime.
 
 ## 5 · Changing the baseline
 
@@ -268,8 +269,9 @@ conflicting memo variants.
 ## Runtime and deploy
 
 - GitHub Pages is the canonical production path
-  (`.github/workflows/deploy.yml`, on push to `main`). There is no container in
-  the deploy path.
+  (`.github/workflows/deploy.yml`, on push to `main` or manual dispatch). Both
+  triggers can publish after validation. Keep existing review and release
+  holds in force. The preview container stays local.
 - Preview locally with `task serve`, or `docker compose up` — both run the same
   uv-based `mkdocs serve` with live reload, both are developer conveniences
   only.
@@ -299,14 +301,14 @@ conflicting memo variants.
   `/livereload/` XHR so a route crawl cannot accumulate the server's 60-second
   polls; normal preview browsers keep live reload. Never use `networkidle` or a
   disk sitemap as the live-preview authority.
-- Both serve on <http://127.0.0.1:5208>: this repo's slot-8 pin in
+- Both serve <http://127.0.0.1:5208/opi-wiki/> on the slot-8 port from
   `patapsco/contracts/ports.toml`, recorded in `.baltimore-lab-app.toml`. Keep
   the binding on loopback, never `0.0.0.0`, and change the registry before
   changing the port.
-- Until Patapsco enforces ports for `docs-site`, the fast repository
-  browser-readiness contract pins every local seam: MkDocs, Task, Compose, the
-  container bind, and Docker startup and health. Do not weaken one path because
-  another remains correct.
+- Patapsco checks the registered slot and frontend port for `docs-site`.
+  The local browser-readiness contract checks how MkDocs, Task, Compose
+  and the container actually use them, including startup and health.
+  Keep both checks.
 - Do not edit generated `site/` output.
 
 ## Docs that move with structure
