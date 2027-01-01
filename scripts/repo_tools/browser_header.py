@@ -154,6 +154,9 @@ def _mobile_header_journey(page: Any, base_url: str) -> list[str]:
         "(scheme) => document.body.getAttribute('data-md-color-scheme') !== scheme",
         arg=original_scheme,
     )
+    # palette-controls.js transfers focus in the next animation frame. The
+    # scheme changes first, while the previous button is already hidden.
+    page.evaluate("() => new Promise(resolve => requestAnimationFrame(resolve))")
     if not _active_matches(page, _PALETTE_CONTROL):
         issues.append("Theme: focus did not follow the newly revealed palette button.")
     issues.extend(_focus_indicator_issues(page, _PALETTE_CONTROL, "Theme"))

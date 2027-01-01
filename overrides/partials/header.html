@@ -20,7 +20,7 @@
       {% set icon = config.theme.icon.menu or "material/menu" %}
       {% include ".icons/" ~ icon ~ ".svg" %}
     </button>
-    <a href="{{ config.extra.homepage | d(nav.homepage.url, true) | url }}" title="{{ config.site_name | e }} home" class="md-header__title md-header__lockup opi-header__brand" aria-label="{{ config.site_name }} home" data-md-component="header-title">
+    <a href="{{ config.extra.homepage | d(nav.homepage.url, true) | url }}" title="{{ config.site_name | e }} home" class="md-header__title md-header__lockup opi-header__brand" aria-label="City of Baltimore {{ config.site_name | e }} home" data-md-component="header-title">
       <span class="opi-header__seal" aria-hidden="true" data-md-component="logo">
         {% include "partials/logo.html" %}
       </span>

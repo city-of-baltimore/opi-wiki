@@ -93,8 +93,10 @@ def test_header_renders_one_native_semantic_control_system(enabled_header_html: 
     brand_index = html.index(brand_marker)
     brand_tag = html[html.rfind("<a", 0, brand_index) : html.index(">", brand_index) + 1]
     assert 'href="' in brand_tag
-    assert 'aria-label="OPI Foundations home"' in brand_tag
-    assert "City of Baltimore" in html
+    assert 'aria-label="City of Baltimore OPI Foundations home"' in brand_tag
+    brand = html[brand_index : html.index("</a>", brand_index)]
+    assert '<span class="md-header__wordmark">City of Baltimore</span>' in brand
+    assert '<span class="md-header__product">OPI Foundations</span>' in brand
 
     controlled_actions = {
         "data-opi-drawer-open": "opi-primary-navigation",
