@@ -57,3 +57,15 @@
     })
   </script>
 {% endblock %}
+
+{#- MkDocs escapes heading-derived titles before Material escapes them again
+    for the footer link name. Decode only the redundant ampersand layer on
+    adjacent titles, preserving the escaping of quotes and angle brackets. -#}
+{% block footer %}
+  {%- set footer = namespace(html=super()) -%}
+  {%- for neighbor in [page.previous_page, page.next_page] if neighbor and not neighbor.meta.title and "&amp;" in neighbor.title -%}
+    {%- set escaped = ': ' ~ (neighbor.title | e) ~ '"' -%}
+    {%- set footer.html = footer.html | replace(escaped, escaped | replace("&amp;amp;", "&amp;")) -%}
+  {%- endfor -%}
+  {{- footer.html -}}
+{% endblock %}

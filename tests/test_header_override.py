@@ -20,6 +20,7 @@ def _build_header_html(tmp_path: Path, *, search_enabled: bool) -> str:
     javascript_dir = docs_dir / "assets" / "javascripts"
     javascript_dir.mkdir(parents=True)
     (docs_dir / "index.md").write_text("# Home\n", encoding="utf-8")
+    (docs_dir / "second.md").write_text("# Maps & Data\n", encoding="utf-8")
     for script_name in ("header-controls.js", "palette-controls.js"):
         shutil.copyfile(
             REPO_ROOT / "docs" / "assets" / "javascripts" / script_name,
@@ -34,6 +35,8 @@ def _build_header_html(tmp_path: Path, *, search_enabled: bool) -> str:
                 f"site_dir: {site_dir.as_posix()}",
                 "theme:",
                 "  name: material",
+                "  features:",
+                "    - navigation.footer",
                 f"  custom_dir: {(REPO_ROOT / 'overrides').as_posix()}",
                 "  palette:",
                 "    - scheme: default",
@@ -82,6 +85,12 @@ def _button_tag(html: str, marker: str) -> str:
     start = html.rfind("<button", 0, marker_index)
     end = html.index(">", marker_index)
     return html[start : end + 1]
+
+
+def test_footer_preserves_ampersand_in_link_name(enabled_header_html: str) -> None:
+    """Material must only escape heading-derived ampersands once."""
+
+    assert 'aria-label="Next: Maps &amp; Data"' in enabled_header_html
 
 
 def test_header_renders_one_native_semantic_control_system(enabled_header_html: str) -> None:
